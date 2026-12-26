@@ -1,0 +1,15 @@
+B d800 El mismo codigo que en la cara A, 0x156 bytes mas abajo: esta parte necesita mas sitio para el programa y lleva sus marcas en otra direccion.
+D d988 0xd9eb resto_de_la_a restos del mismo codigo para la direccion de la cara A (0xDADE menos): nadie llega aqui
+D d9eb 0xd9ec hambre las ordenes dadas desde la ultima comida: a las 50 avisa y a las 60 mata. Debajo hay restos de la cara A
+D d9ec 0xd9ed descansos las veces que se ha descansado con la pierna mal: a las 9 mata
+D d9ed 0xd9ee dolor las ordenes desde la caida o el ultimo descanso: a las 15 avisa y a las 20 mata
+D d9ee 0xd9ef ingredientes los que se han echado al caldero
+D d9ef 0xda10 marcas las marcas de la aventura, una por bit: la marca M esta en el bit M y 7 del byte M / 8
+D da10 0xdf3e sitios la ficha de cada sitio: su numero y 19 parejas de objeto y peso, 39 bytes. Lo que viene en la cinta son restos de la cara A; 0x73F0 lo rehace
+F da10 39
+D df3e 0xdf3f hueco un byte entre las fichas y lo que llevas
+D df3f 0xdf53 llevas los objetos que llevas, uno por byte (19)
+D df53 0xdf54 peso lo que pesa lo que llevas
+D df54 0xdf55 sitio el sitio donde estas
+D df55 0xdf57 respuestas lo que el motor contesta al BASIC
+D df57 0xdf59 traslado que objeto se mueve y a que sitio

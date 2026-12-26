@@ -1,0 +1,565 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+D 0x4000 0x407a sitio_1 Sitio 1: Los libros polvorientos destacan en una estanteria situada hacia la izquierda. Una puerta abre el camino hacia el sur.
+F 0x4000 3,118,1
+D 0x407a 0x4121 sitio_2 Sitio 2: Tu habitacion es austera como corresponde a un hidalgo manchego del siglo XVI. Una escalera conecta tu habitacion con el piso inferior. Tambien puedes ir al norte.
+F 0x407a 3,163,1
+D 0x4121 0x41d2 sitio_3 Sitio 3: La tenue luz que penetra por la puerta permite vislumbrar un baul cuya superficie cubierta por el polvo de los siglos encubre recuerdos de tus antepasados. Puedes ir al sur.
+F 0x4121 3,173,1
+D 0x41d2 0x427a sitio_4 Sitio 4: En la antigua y acogedora cocina desnuda de todo lo que pueda recordar olorosas comidas queda una triste alacena. Hay una puerta hacia el sur y otra hacia el norte.
+F 0x41d2 3,164,1
+D 0x427a 0x42f1 sitio_5 Sitio 5: Estas en el zaguan una amplia escalera te facilita el acceso al piso superior. Puedes subir ir al norte sur y este.
+F 0x427a 3,115,1
+D 0x42f1 0x4390 sitio_6 Sitio 6: El portalon de tu casa iluminado por la luz de un candelabro te abrira las puertas de tu nueva vida. El portalon esta hacia el este pero hay otro al oeste.
+F 0x42f1 3,155,1
+D 0x4390 0x442c sitio_7 Sitio 7: Te encuentras en el comedor de tu casa. Rustico y sencillo gobernado por una mesa de madera. Algo cuelga de la pared. Una puerta conduce hacia el norte.
+F 0x4390 3,152,1
+D 0x442c 0x44dd sitio_32 Sitio 32: Argamansilla del Alba tu pueblo. Sus solitarias calles y piedras estan mudas ante ti. Que dira ese bando que hay en el muro? Hay una calle hacia el este y otra hacia el sur.
+F 0x442c 3,173,1
+D 0x44dd 0x4541 sitio_34 Sitio 34: En la lejania hacia el sur se ven los campos de la Mancha. Sera esta la ultima calle del pueblo?
+F 0x44dd 3,96,1
+D 0x4541 0x45c3 sitio_31 Sitio 31: Ya llegas al arco; el bosque esta ahi hacia el este esperandote siempre con su sombra acogedora y secreta. Puedes ir al oeste.
+F 0x4541 3,126,1
+D 0x45c3 0x463b sitio_44 Sitio 44: Bosque? selva? las mayores sorpresas pueden esperarte en estos lugares. Un camino te lleva al norte y otro al oeste.
+F 0x45c3 3,116,1
+D 0x463b 0x46e0 sitio_43 Sitio 43: Algo insolito en estos parajes: !un manzano! Que clase de bosque es este en el que salen a nuestro encuentro frutos tan sabrosos? El camino sigue de norte a sur.
+F 0x463b 3,161,1
+D 0x46e0 0x4760 sitio_42 Sitio 42: Continuas caminando por el bosque. En este caso un pinar. El suelo esta lleno de florecitas. Puedes ir al norte sur y oeste.
+F 0x46e0 3,124,1
+D 0x4760 0x47dd sitio_41 Sitio 41: Estas en un frondoso bosque. Una puerta lleva al este. Para penetrar en el bosque ves al sur. Tambien puedes ir al oeste.
+F 0x4760 3,121,1
+D 0x47dd 0x4837 sitio_22 Sitio 22: Estas en un camino bloqueado por un enorme muro de piedra. Puedes ir al este y al sur.
+F 0x47dd 3,86,1
+D 0x4837 0x48a7 sitio_21 Sitio 21: Has pasado al otro lado del muro. El camino se acaba hacia el sur. Si quieres volver tendras que ir al este.
+F 0x4837 3,108,1
+D 0x48a7 0x493c sitio_25 Sitio 25: Has penetrado en la Mancha. Esta zona esta vacia de todo tipo de vegetacion. Para entrar en el pueblo ves al norte otra salida es hacia el oeste.
+F 0x48a7 3,145,1
+D 0x493c 0x49ab sitio_26 Sitio 26: Sigues en la Mancha. La puerta de una venta se encentra hacia el oeste. Hay un camino que va de este a sur.
+F 0x493c 3,107,1
+D 0x49ab 0x4a22 sitio_27 Sitio 27: Sigues en la Mancha. Unas ovejas estan situadas hacia el este. Si quieres volver por donde has venido ves al norte.
+F 0x49ab 3,115,1
+D 0x4a22 0x4a91 sitio_45 Sitio 45: Un diminuto acantilado se encuentra ante ti. Creo que lo mejor es ir al este. El acantilado hacia el oeste.
+F 0x4a22 3,107,1
+D 0x4a91 0x4b03 sitio_46 Sitio 46: Genial has pasado el acantilado. Este lugar no tiene muy buena pinta. Lo mejor que puedes hacer es ir al este.
+F 0x4a91 3,110,1
+D 0x4b03 0x4b54 sitio_14 Sitio 14: Bonito dormitorio este. Una cama domina la habitacion. Puedes volver al este.
+F 0x4b03 3,77,1
+D 0x4b54 0x4bd3 sitio_15 Sitio 15: Estas en el primer rellano. Dos puertas visibles gracias a la luz de la antorcha te abren el paso hacia el este y el oeste.
+F 0x4b54 3,123,1
+D 0x4bd3 0x4c40 sitio_16 Sitio 16: Estas en la bodega de la posada. En un rincon puedes ver unas gigantescas odres. La salida esta al oeste.
+F 0x4bd3 3,105,1
+D 0x4c40 0x4ca1 sitio_17 Sitio 17: Una escalera gobierna la habitacion y un candelabro en la pared la ilumina. Puedes ir al sur.
+F 0x4c40 3,93,1
+D 0x4ca1 0x4d34 sitio_18 Sitio 18: Estas en el recibidor de la posada. Cuanta gente habra pasado aqui la noche?. La puerta principal esta hacia el oeste. Otra salida es el norte.
+F 0x4ca1 3,143,1
+D 0x4d34 0x4dc7 sitio_12 Sitio 12: Un acogedor recibidor iluminado por un candelabro te conducira a las distintas estancias de la venta. El este oeste y sur son salidas posibles.
+F 0x4d34 3,143,1
+D 0x4dc7 0x4e2e sitio_13 Sitio 13: Un comedor bastante solitario se encuentra ante ti. Ves tambien una mesa vacia. Puedes ir al norte.
+F 0x4dc7 3,99,1
+D 0x4e2e 0x4e82 sitio_9 Sitio 9: La luz de la antorcha te permite divisar dos puertas una al norte y otra al sur.
+F 0x4e2e 3,80,1
+D 0x4e82 0x4ef9 sitio_8 Sitio 8: Un dormitorio de la venta. Como es logico en este tipo de habitaciones puedes ver una cama. Para volver ves al sur.
+F 0x4e82 3,115,1
+D 0x4ef9 0x4f6b sitio_10 Sitio 10: Has salido al patio. Desde aqui ademas de la Luna no puedes ver mucha cosa mas. Hay una puerta hacia el norte.
+F 0x4ef9 3,110,1
+D 0x4f6b 0x4fb1 sitio_80 Sitio 80: Has caido en la laguna de Ruidera y como no sabes nadar te ahogas.
+F 0x4f6b 3,66,1
+D 0x4fb1 0x5008 sitio_33 Sitio 33: Otra calle; calles y mas calles. Hacia donde te dirigiras talvez al norte o al sur?
+F 0x4fb1 3,83,1
+D 0x5008 0x5009 fin_sitios el final de la lista
+D 0x5009 0x5013 mensaje_239 Mensaje 239: Llevas
+F 0x5009 3,6,1
+D 0x5013 0x5018 mensaje_240 Mensaje 240: >
+F 0x5013 3,1,1
+D 0x5018 0x5026 mensaje_241 Mensaje 241: No puedes.
+F 0x5018 3,10,1
+D 0x5026 0x5035 mensaje_242 Mensaje 242: Como dices?
+F 0x5026 3,11,1
+D 0x5035 0x504b mensaje_243 Mensaje 243: Pulsa una tecla...
+F 0x5035 3,18,1
+D 0x504b 0x505c mensaje_244 Mensaje 244: Estas seguro?
+F 0x504b 3,13,1
+D 0x505c 0x5072 mensaje_245 Mensaje 245: Esto ya lo tienes.
+F 0x505c 3,18,1
+D 0x5072 0x5088 mensaje_246 Mensaje 246: Esto no lo tienes.
+F 0x5072 3,18,1
+D 0x5088 0x509e mensaje_247 Mensaje 247: No puedo ver esto.
+F 0x5088 3,18,1
+D 0x509e 0x50ca mensaje_248 Mensaje 248: llevas demasiadas cosas para coger esto.
+F 0x509e 3,40,1
+D 0x50ca 0x50ec mensaje_251 Mensaje 251: Esta muy oscuro. No puedo ver.
+F 0x50ca 3,30,1
+D 0x50ec 0x5118 mensaje_252 Mensaje 252: No puedo encontrar esto por ningun lado.
+F 0x50ec 3,40,1
+D 0x5118 0x513b mensaje_253 Mensaje 253: Tambien puedes observar que hay
+F 0x5118 3,31,1
+D 0x513b 0x5148 mensaje_254 Mensaje 254: Muy bien.
+F 0x513b 3,9,1
+D 0x5148 0x5176 mensaje_1 Mensaje 1: SANCHO:"deberia facer una accion concreta"
+F 0x5148 3,42,1
+D 0x5176 0x5195 mensaje_5 Mensaje 5: Son particulas de suciedad.
+F 0x5176 3,27,1
+D 0x5195 0x51bd mensaje_6 Mensaje 6: Se trata de un libro de caballerias.
+F 0x5195 3,36,1
+D 0x51bd 0x51d6 mensaje_7 Mensaje 7: Esta llena de libros.
+F 0x51bd 3,21,1
+D 0x51d6 0x5201 mensaje_8 Mensaje 8: Esta cerrada de una manera muy curiosa.
+F 0x51d6 3,39,1
+D 0x5201 0x522f mensaje_9 Mensaje 9: No puedo ir hasta que empieze la aventura.
+F 0x5201 3,42,1
+D 0x522f 0x5261 mensaje_10 Mensaje 10: No se puede hacer sin hacer una accion previa.
+F 0x522f 3,46,1
+D 0x5261 0x5296 mensaje_11 Mensaje 11: Puedes ver que te encuentras en el piso superior.
+F 0x5261 3,49,1
+D 0x5296 0x52ca mensaje_12 Mensaje 12: Iluso a quien se le ocurre salir por la ventana!
+F 0x5296 3,48,1
+D 0x52ca 0x52e4 mensaje_13 Mensaje 13: La pared es de piedra.
+F 0x52ca 3,22,1
+D 0x52e4 0x52ff mensaje_14 Mensaje 14: El suelo es de mosaico.
+F 0x52e4 3,23,1
+D 0x52ff 0x5321 mensaje_15 Mensaje 15: Si llueve seguro que te mojas.
+F 0x52ff 3,30,1
+D 0x5321 0x5339 mensaje_16 Mensaje 16: Empieza la aventura.
+F 0x5321 3,20,1
+D 0x5339 0x5352 mensaje_17 Mensaje 17: Te pones la armadura.
+F 0x5339 3,21,1
+D 0x5352 0x536a mensaje_18 Mensaje 18: Ya la llevas puesta.
+F 0x5352 3,20,1
+D 0x536a 0x5380 mensaje_19 Mensaje 19: Parece muy comoda.
+F 0x536a 3,18,1
+D 0x5380 0x53a4 mensaje_20 Mensaje 20: No son horas de hacer tonterias.
+F 0x5380 3,32,1
+D 0x53a4 0x53b6 mensaje_21 Mensaje 21: Ya esta hecha.
+F 0x53a4 3,14,1
+D 0x53b6 0x53c6 mensaje_22 Mensaje 22: Son de seda.
+F 0x53b6 3,12,1
+D 0x53c6 0x53ea mensaje_23 Mensaje 23: Seria una pena deshacer la cama.
+F 0x53c6 3,32,1
+D 0x53ea 0x5420 mensaje_24 Mensaje 24: Entra las muchas anticuallas destaca una armadura.
+F 0x53ea 3,50,1
+D 0x5420 0x543f mensaje_25 Mensaje 25: No hay nada mas de interes.
+F 0x5420 3,27,1
+D 0x543f 0x5482 mensaje_26 Mensaje 26: Lo levantas del suelo pero pesa demasiado y lo vuelves a dejar.
+F 0x543f 3,63,1
+D 0x5482 0x54a6 mensaje_27 Mensaje 27: Esta demasiado oscuro para ver .
+F 0x5482 3,32,1
+D 0x54a6 0x54ca mensaje_28 Mensaje 28: Oyes unos ruidos en su interior.
+F 0x54a6 3,32,1
+D 0x54ca 0x54dc mensaje_29 Mensaje 29: Hay una llave.
+F 0x54ca 3,14,1
+D 0x54dc 0x54f8 mensaje_30 Mensaje 30: Ya lo has abierto antes.
+F 0x54dc 3,24,1
+D 0x54f8 0x5525 mensaje_31 Mensaje 31: Una rata salta y te muerde. Estas muerto.
+F 0x54f8 3,41,1
+D 0x5525 0x5595 mensaje_32 Mensaje 32: Una rata salta y te intenta morder pero gracias a la armadura lo unico que consigue es romperse los dientes.
+F 0x5525 3,108,1
+D 0x5595 0x55ed mensaje_33 Mensaje 33: Metes la cabeza en la chimenea y lo unico que ves es el ollin que te cae en la cara.
+F 0x5595 3,84,1
+D 0x55ed 0x560e mensaje_34 Mensaje 34: Hay un agujero para una rata.
+F 0x55ed 3,29,1
+D 0x560e 0x5629 mensaje_35 Mensaje 35: La puerta esta cerrada.
+F 0x560e 3,23,1
+D 0x5629 0x563a mensaje_36 Mensaje 36: Da mucha luz.
+F 0x5629 3,13,1
+D 0x563a 0x5658 mensaje_37 Mensaje 37: Es parte de la decoracion.
+F 0x563a 3,26,1
+D 0x5658 0x566c mensaje_38 Mensaje 38: Abres la puerta.
+F 0x5658 3,16,1
+D 0x566c 0x568c mensaje_39 Mensaje 39: Necesitas algun instrumento.
+F 0x566c 3,28,1
+D 0x568c 0x56bb mensaje_40 Mensaje 40: Una espada y un escudo cuelgan de la pared.
+F 0x568c 3,43,1
+D 0x56bb 0x56e1 mensaje_3 Mensaje 3: SANCHO:"deberia armarse caballero"
+F 0x56bb 3,34,1
+D 0x56e1 0x5702 mensaje_41 Mensaje 41: Un escudo cuelga de la pared.
+F 0x56e1 3,29,1
+D 0x5702 0x5721 mensaje_42 Mensaje 42: Es un escudo del siglo XII.
+F 0x5702 3,27,1
+D 0x5721 0x573a mensaje_43 Mensaje 43: Es de madera de pino.
+F 0x5721 3,21,1
+D 0x573a 0x5762 mensaje_44 Mensaje 44: Esta formada por escalones de 2'5 m.
+F 0x573a 3,36,1
+D 0x5762 0x577c mensaje_45 Mensaje 45: El cuarto esta suelto.
+F 0x5762 3,22,1
+D 0x577c 0x57a9 mensaje_46 Mensaje 46: Ahora la escalera tiene un escalon menos.
+F 0x577c 3,41,1
+D 0x57a9 0x581d mensaje_47 Mensaje 47: si cabllero te quieres armar las armas tendras que velar en una posada de este lugar desde la cual la Luna veras
+F 0x57a9 3,112,1
+D 0x581d 0x583b mensaje_48 Mensaje 48: Son de diferentes medidas.
+F 0x581d 3,26,1
+D 0x583b 0x5854 mensaje_49 Mensaje 49: Oscuras y solitarias.
+F 0x583b 3,21,1
+D 0x5854 0x5875 mensaje_50 Mensaje 50: Son las paredes de las casas.
+F 0x5854 3,29,1
+D 0x5875 0x5886 mensaje_51 Mensaje 51: Es de tierra.
+F 0x5875 3,13,1
+D 0x5886 0x589e mensaje_52 Mensaje 52: No eres un fantasma.
+F 0x5886 3,20,1
+D 0x589e 0x58b4 mensaje_53 Mensaje 53: Subes a la piedra.
+F 0x589e 3,18,1
+D 0x58b4 0x58c8 mensaje_54 Mensaje 54: Ya estas subido.
+F 0x58b4 3,16,1
+D 0x58c8 0x58d9 mensaje_55 Mensaje 55: No esta aqui.
+F 0x58c8 3,13,1
+D 0x58d9 0x58ef mensaje_56 Mensaje 56: Es demasiado alto.
+F 0x58d9 3,18,1
+D 0x58ef 0x5901 mensaje_57 Mensaje 57: Son muy altos.
+F 0x58ef 3,14,1
+D 0x5901 0x595e mensaje_58 Mensaje 58: Empiezas a escalarlo pero cuando estas llegando a la cima das un paso en falso y te caes.
+F 0x5901 3,89,1
+D 0x595e 0x5974 mensaje_59 Mensaje 59: Minima vegetacion.
+F 0x595e 3,18,1
+D 0x5974 0x5997 mensaje_60 Mensaje 60: Cuatro cardos y para de contar.
+F 0x5974 3,31,1
+D 0x5997 0x59bc mensaje_61 Mensaje 61: Lo intentas coger pero te pichas.
+F 0x5997 3,33,1
+D 0x59bc 0x59d6 mensaje_62 Mensaje 62: Te caes al acantilado.
+F 0x59bc 3,22,1
+D 0x59d6 0x59db mensaje_63 Mensaje 63: .
+F 0x59d6 3,1,1
+D 0x59db 0x5a39 mensaje_64 Mensaje 64: Dejas el tablon y este cae justo entre un lado y otro del acantilado haciendote de puente.
+F 0x59db 3,90,1
+D 0x5a39 0x5a50 mensaje_65 Mensaje 65: Es demasiado ancho.
+F 0x5a39 3,19,1
+D 0x5a50 0x5a72 mensaje_66 Mensaje 66: Mide unos 2'5 metros de ancho.
+F 0x5a50 3,30,1
+D 0x5a72 0x5a93 mensaje_67 Mensaje 67: Una de sus velas esta suelta.
+F 0x5a72 3,29,1
+D 0x5a93 0x5abb mensaje_68 Mensaje 68: El posadero abre la puerta y entras.
+F 0x5a93 3,36,1
+D 0x5abb 0x5ad6 mensaje_69 Mensaje 69: Esta cerrada con llave.
+F 0x5abb 3,23,1
+D 0x5ad6 0x5af1 mensaje_70 Mensaje 70: Has llenado la botella.
+F 0x5ad6 3,23,1
+D 0x5af1 0x5b01 mensaje_71 Mensaje 71: Son de vino.
+F 0x5af1 3,12,1
+D 0x5b01 0x5b1e mensaje_72 Mensaje 72: Rioja de antigua cosecha.
+F 0x5b01 3,25,1
+D 0x5b1e 0x5b38 mensaje_73 Mensaje 73: Te podrias emborrachar
+F 0x5b1e 3,22,1
+D 0x5b38 0x5b84 mensaje_74 Mensaje 74: El vino se esparce por la habitacion ya que no tienes ningun recipiente.
+F 0x5b38 3,72,1
+D 0x5b84 0x5bad mensaje_75 Mensaje 75: Piensa que tu crees que son bandidos.
+F 0x5b84 3,37,1
+D 0x5bad 0x5bc3 mensaje_76 Mensaje 76: Es demasiado alto.
+F 0x5bad 3,18,1
+D 0x5bc3 0x5be9 mensaje_77 Mensaje 77: Puedes ver una amanita phalloides.
+F 0x5bc3 3,34,1
+D 0x5be9 0x5bff mensaje_78 Mensaje 78: Ya esta arrancada.
+F 0x5be9 3,18,1
+D 0x5bff 0x5c19 mensaje_79 Mensaje 79: Puedes ver un niscalo.
+F 0x5bff 3,22,1
+D 0x5c19 0x5c2d mensaje_80 Mensaje 80: Cae una manzana.
+F 0x5c19 3,16,1
+D 0x5c2d 0x5c40 mensaje_81 Mensaje 81: Tiene manzanas.
+F 0x5c2d 3,15,1
+D 0x5c40 0x5c57 mensaje_82 Mensaje 82: Ya no cae nada mas.
+F 0x5c40 3,19,1
+D 0x5c57 0x5ca5 mensaje_83 Mensaje 83: Has acabado la primera parte. La frase clave es:"EL BALSAMO DE FIERABRAS".
+F 0x5c57 3,74,1
+D 0x5ca5 0x5cbf mensaje_84 Mensaje 84: Las ovejas se apartan.
+F 0x5ca5 3,22,1
+D 0x5cbf 0x5ce3 mensaje_85 Mensaje 85: El pastor se enfada y te apalea.
+F 0x5cbf 3,32,1
+D 0x5ce3 0x5d05 mensaje_86 Mensaje 86: Tu piensas que es un ejercito.
+F 0x5ce3 3,30,1
+D 0x5d05 0x5d53 mensaje_87 Mensaje 87: Ahora solo te queda venir con un objeto que puedas necesitar mas adelante.
+F 0x5d05 3,74,1
+D 0x5d53 0x5d68 mensaje_88 Mensaje 88: Pura lana virgen.
+F 0x5d53 3,17,1
+D 0x5d68 0x5d8a mensaje_89 Mensaje 89: Tiene la cerradura estropeada.
+F 0x5d68 3,30,1
+D 0x5d8a 0x5db1 mensaje_90 Mensaje 90: Quizas se arregle de un buen golpe.
+F 0x5d8a 3,35,1
+D 0x5db1 0x5dcf mensaje_91 Mensaje 91: Ya eres todo un caballero.
+F 0x5db1 3,26,1
+D 0x5dcf 0x5de9 mensaje_92 Mensaje 92: Ya lo has hecho antes.
+F 0x5dcf 3,22,1
+D 0x5de9 0x5e3a mensaje_93 Mensaje 93: Intentas velar las armas pero te entra un gran cansancio y te quedas dormido.
+F 0x5de9 3,77,1
+D 0x5e3a 0x5e6b mensaje_94 Mensaje 94: Un buen caballero no se puede quedar dormido.
+F 0x5e3a 3,45,1
+D 0x5e6b 0x5e89 mensaje_95 Mensaje 95: No tengo armas para velar.
+F 0x5e6b 3,26,1
+D 0x5e89 0x5ea3 mensaje_96 Mensaje 96: Ves un bonito paisaje.
+F 0x5e89 3,22,1
+D 0x5ea3 0x5ebf mensaje_97 Mensaje 97: Es la puerta de tu casa.
+F 0x5ea3 3,24,1
+D 0x5ebf 0x5edb mensaje_98 Mensaje 98: Es el limite del pueblo.
+F 0x5ebf 3,24,1
+D 0x5edb 0x5ef8 mensaje_99 Mensaje 99: Ves las casas por dentro.
+F 0x5edb 3,25,1
+D 0x5ef8 0x5f18 mensaje_100 Mensaje 100: Las colinas estan muy lejos.
+F 0x5ef8 3,28,1
+D 0x5f18 0x5f33 mensaje_101 Mensaje 101: Es un camino de carros.
+F 0x5f18 3,23,1
+D 0x5f33 0x5f49 mensaje_102 Mensaje 102: Se trata de pinos.
+F 0x5f33 3,18,1
+D 0x5f49 0x5f83 mensaje_103 Mensaje 103: Empiezas a subir pero con tan mala suerte que te caes.
+F 0x5f49 3,54,1
+D 0x5f83 0x5f96 mensaje_104 Mensaje 104: Son de colores.
+F 0x5f83 3,15,1
+D 0x5f96 0x5fa8 mensaje_105 Mensaje 105: Es una posada.
+F 0x5f96 3,14,1
+D 0x5fa8 0x5fc5 mensaje_106 Mensaje 106: Conduce al piso superior.
+F 0x5fa8 3,25,1
+D 0x5fc5 0x5fd5 mensaje_107 Mensaje 107: Es una seta.
+F 0x5fc5 3,12,1
+D 0x5fd5 0x6011 mensaje_4 Mensaje 4: SANCHO:"busca algun objeto para el balsamo de fierabras"
+F 0x5fd5 3,56,1
+D 0x6011 0x601d mensaje_108 Mensaje 108: Es roja.
+F 0x6011 3,8,1
+D 0x601d 0x602b mensaje_109 Mensaje 109: Esta seco.
+F 0x601d 3,10,1
+D 0x602b 0x603c mensaje_110 Mensaje 110: Es de hierro.
+F 0x602b 3,13,1
+D 0x603c 0x604c mensaje_111 Mensaje 111: Quiquiriqui.
+F 0x603c 3,12,1
+D 0x604c 0x605b mensaje_112 Mensaje 112: Es calcita.
+F 0x604c 3,11,1
+D 0x605b 0x606a mensaje_113 Mensaje 113: Esta vacia.
+F 0x605b 3,11,1
+D 0x606a 0x6081 mensaje_114 Mensaje 114: Esta llena de vino.
+F 0x606a 3,19,1
+D 0x6081 0x609a mensaje_115 Mensaje 115: La hoja esta afilada.
+F 0x6081 3,21,1
+D 0x609a 0x60bd mensaje_116 Mensaje 116: Esto pruebalo en otra aventura.
+F 0x609a 3,31,1
+D 0x60bd 0x60cf mensaje_117 Mensaje 117: Esta plantada.
+F 0x60bd 3,14,1
+D 0x60cf 0x60e6 mensaje_118 Mensaje 118: Cuelga de un arbol.
+F 0x60cf 3,19,1
+D 0x60e6 0x613e mensaje_119 Mensaje 119: Caen muchas manzanas y una te da en la cabeza. No querias caldo pues toma dos tazas.
+F 0x60e6 3,84,1
+D 0x613e 0x6153 mensaje_120 Mensaje 120: Esto lo seras tu.
+F 0x613e 3,17,1
+D 0x6153 0x6160 mensaje_121 Mensaje 121: Anochece.
+F 0x6153 3,9,1
+D 0x6160 0x616c mensaje_122 Mensaje 122: Amanece.
+F 0x6160 3,8,1
+D 0x616c 0x618c mensaje_123 Mensaje 123: Empiezas a estar hambriento.
+F 0x616c 3,28,1
+D 0x618c 0x61aa mensaje_124 Mensaje 124: No aguantas mas sin comer.
+F 0x618c 3,26,1
+D 0x61aa 0x61c6 mensaje_125 Mensaje 125: No veo nada en especial.
+F 0x61aa 3,24,1
+D 0x61c6 0x61e4 mensaje_126 Mensaje 126: No puedo luchar sin armas.
+F 0x61c6 3,26,1
+D 0x61e4 0x6205 mensaje_127 Mensaje 127: No eres todavia un caballero.
+F 0x61e4 3,29,1
+D 0x6205 0x6226 mensaje_128 Mensaje 128: No puedo ir en esa direccion.
+F 0x6205 3,29,1
+D 0x6226 0x6234 mensaje_129 Mensaje 129: Esquisito.
+F 0x6226 3,10,1
+D 0x6234 0x6249 mensaje_207 Mensaje 207: El tiempo pasa...
+F 0x6234 3,17,1
+D 0x6249 0x625e mensaje_156 Mensaje 156: No seas impudico.
+F 0x6249 3,17,1
+D 0x625e 0x6270 mensaje_157 Mensaje 157: No seas bruto!
+F 0x625e 3,14,1
+D 0x6270 0x6271 fin_mensajes el final de la lista
+B 0x4000 Las descripciones de los sitios. Cada ficha: el numero, el largo (dos bytes), el texto y un 0.
+B 0x5009 Los mensajes, con el mismo formato.
+D 0x6271 0x644b letra La letra: 60 dibujos de 8 x 8, del espacio (0x20) en adelante, que se copian a la VRAM en 0x1000
+F 0x6271 8
+D 0x644b 0x645c nombre_1 Nombre 1: CURRUSCO, PAN
+F 0x644b 3,13,1
+D 0x645c 0x6468 nombre_2 Nombre 2: MANZANA
+F 0x645c 3,8,1
+D 0x6468 0x647a nombre_3 Nombre 3: GALLINA, POLLO
+F 0x6468 3,14,1
+D 0x647a 0x6486 nombre_4 Nombre 4: NISCALO
+F 0x647a 3,8,1
+D 0x6486 0x64a3 nombre_5 Nombre 5: AMANITA, PHALLOIDES, SETAS
+F 0x6486 3,25,1
+D 0x64a3 0x64b4 nombre_6 Nombre 6: LIBROS, TOMOS
+F 0x64a3 3,13,1
+D 0x64b4 0x64c7 nombre_7 Nombre 7: ARMADURA, TRAJE
+F 0x64b4 3,15,1
+D 0x64c7 0x64d1 nombre_8 Nombre 8: LLAVE
+F 0x64c7 3,6,1
+D 0x64d1 0x64ed nombre_9 Nombre 9: ESCALONES, ESCALO, TABLON
+F 0x64d1 3,24,1
+D 0x64ed 0x64fe nombre_10 Nombre 10: ARMAS, ESPADA
+F 0x64ed 3,13,1
+D 0x64fe 0x650a nombre_11 Nombre 11: BOTELLA
+F 0x64fe 3,8,1
+D 0x650a 0x6513 nombre_12 Nombre 12: VELA
+F 0x650a 3,5,1
+D 0x6513 0x6531 nombre_13 Nombre 13: HERRAMIENTA, MARTILLO, MAZO
+F 0x6513 3,26,1
+D 0x6531 0x653f nombre_14 Nombre 14: RASTRILLO
+F 0x6531 3,10,1
+D 0x653f 0x6553 nombre_15 Nombre 15: PEDRUSCO, PIEDRA
+F 0x653f 3,16,1
+D 0x6553 0x6564 nombre_21 Nombre 21: POLVORIENTOS
+F 0x6553 3,13,1
+D 0x6564 0x6573 nombre_22 Nombre 22: BIBLIOTECA
+F 0x6564 3,11,1
+D 0x6573 0x658e nombre_23 Nombre 23: PORTALON, PUERTA, TIMBRE
+F 0x6573 3,23,1
+D 0x658e 0x659b nombre_24 Nombre 24: ESCALERA
+F 0x658e 3,9,1
+D 0x659b 0x65f0 nombre_25 Nombre 25: BOSQUE, CALLES, COCINA, COMEDOR, DORMITORIO, HABITACION, MANCHA, PINAR, RECIBIDOR, ZAGUAN
+F 0x659b 3,81,1
+D 0x65f0 0x65f9 nombre_26 Nombre 26: CAMA
+F 0x65f0 3,5,1
+D 0x65f9 0x6605 nombre_28 Nombre 28: CARCOMA
+F 0x65f9 3,8,1
+D 0x6605 0x660e nombre_29 Nombre 29: MESA
+F 0x6605 3,5,1
+D 0x660e 0x6618 nombre_30 Nombre 30: PARED
+F 0x660e 3,6,1
+D 0x6618 0x6624 nombre_31 Nombre 31: COMIDAS
+F 0x6618 3,8,1
+D 0x6624 0x6638 nombre_32 Nombre 32: ALACENA, ARMARIO
+F 0x6624 3,16,1
+D 0x6638 0x664f nombre_33 Nombre 33: CHIMENEA, ESTRACTOR
+F 0x6638 3,19,1
+D 0x664f 0x6663 nombre_34 Nombre 34: BAUL, CAJA, COFRE
+F 0x664f 3,16,1
+D 0x6663 0x666b nombre_35 Nombre 35: LUZ
+F 0x6663 3,4,1
+D 0x666b 0x6675 nombre_36 Nombre 36: SUELO
+F 0x666b 3,6,1
+D 0x6675 0x667f nombre_37 Nombre 37: TECHO
+F 0x6675 3,6,1
+D 0x667f 0x668b nombre_38 Nombre 38: VENTANA
+F 0x667f 3,8,1
+D 0x668b 0x6697 nombre_39 Nombre 39: SABANAS
+F 0x668b 3,8,1
+D 0x6697 0x66a2 nombre_40 Nombre 40: ESCUDO
+F 0x6697 3,7,1
+D 0x66a2 0x66bb nombre_41 Nombre 41: BANDO, CARTEL, MENSAJE
+F 0x66a2 3,21,1
+D 0x66bb 0x66c7 nombre_42 Nombre 42: PIEDRAS
+F 0x66bb 3,8,1
+D 0x66c7 0x66d0 nombre_43 Nombre 43: MURO
+F 0x66c7 3,5,1
+D 0x66d0 0x66da nombre_44 Nombre 44: CALES
+F 0x66d0 3,6,1
+D 0x66da 0x66ee nombre_45 Nombre 45: ARBOLES, ARBOL
+F 0x66da 3,16,1
+D 0x66ee 0x66fd nombre_46 Nombre 46: VEGETACION
+F 0x66ee 3,11,1
+D 0x66fd 0x6710 nombre_47 Nombre 47: CARDOS, PLANTAS
+F 0x66fd 3,15,1
+D 0x6710 0x6727 nombre_48 Nombre 48: ACANTILADO, AGUJERO
+F 0x6710 3,19,1
+D 0x6727 0x6736 nombre_49 Nombre 49: CANDELABRO
+F 0x6727 3,11,1
+D 0x6736 0x6740 nombre_50 Nombre 50: ODRES
+F 0x6736 3,6,1
+D 0x6740 0x6749 nombre_51 Nombre 51: VINO
+F 0x6740 3,5,1
+D 0x6749 0x6754 nombre_52 Nombre 52: OVEJAS
+F 0x6749 3,7,1
+D 0x6754 0x6762 nombre_53 Nombre 53: CERRADURA
+F 0x6754 3,10,1
+D 0x6762 0x6771 nombre_60 Nombre 60: ESTANTERIA
+F 0x6762 3,11,1
+D 0x6771 0x677e nombre_61 Nombre 61: CORTINAS
+F 0x6771 3,9,1
+D 0x677e 0x678d nombre_62 Nombre 62: BARANDILLA
+F 0x677e 3,11,1
+D 0x678d 0x6796 nombre_63 Nombre 63: ARCO
+F 0x678d 3,5,1
+D 0x6796 0x67a2 nombre_64 Nombre 64: COLINAS
+F 0x6796 3,8,1
+D 0x67a2 0x67ad nombre_65 Nombre 65: CAMINO
+F 0x67a2 3,7,1
+D 0x67ad 0x67c3 nombre_70 Nombre 70: FLORECITAS, FLORES
+F 0x67ad 3,18,1
+D 0x67c3 0x67d9 nombre_71 Nombre 71: CASA, POSADA, VENTA
+F 0x67c3 3,18,1
+D 0x67d9 0x67e6 nombre_73 Nombre 73: ANTORCHA
+F 0x67d9 3,9,1
+D 0x67e6 0x67f0 nombre_74 Nombre 74: HACHA
+F 0x67e6 3,6,1
+D 0x67f0 0x67f9 nombre_80 Nombre 80: LUNA
+F 0x67f0 3,5,1
+D 0x67f9 0x6802 nombre_81 Nombre 81: POZO
+F 0x67f9 3,5,1
+D 0x6802 0x680d nombre_100 Nombre 100: CAMISA
+F 0x6802 3,7,1
+D 0x680d 0x680e fin_nombres el final de la lista
+D 0x680e 0x681a verbo_1 Verbo 1: N, NORTE
+F 0x680e 3,8,1
+D 0x681a 0x6824 verbo_2 Verbo 2: S, SUR
+F 0x681a 3,6,1
+D 0x6824 0x6837 verbo_3 Verbo 3: DERECHA, E, ESTE
+F 0x6824 3,15,1
+D 0x6837 0x6843 verbo_4 Verbo 4: O, OESTE
+F 0x6837 3,8,1
+D 0x6843 0x6854 verbo_5 Verbo 5: ARRIBA, SUBIR
+F 0x6843 3,13,1
+D 0x6854 0x6866 verbo_6 Verbo 6: ABAJO, B, BAJAR
+F 0x6854 3,14,1
+D 0x6866 0x6870 verbo_7 Verbo 7: COGER
+F 0x6866 3,6,1
+D 0x6870 0x6880 verbo_8 Verbo 8: DEJAR, TIRAR
+F 0x6870 3,12,1
+D 0x6880 0x688c verbo_9 Verbo 9: M, MIRAR
+F 0x6880 3,8,1
+D 0x688c 0x68a4 verbo_10 Verbo 10: I, INVENTARIO, LISTAR
+F 0x688c 3,20,1
+D 0x68a4 0x68af verbo_11 Verbo 11: ACABAR
+F 0x68a4 3,7,1
+D 0x68af 0x68b8 verbo_12 Verbo 12: MODO
+F 0x68af 3,5,1
+D 0x68b8 0x68c8 verbo_14 Verbo 14: GRABAR, SAVE
+F 0x68b8 3,12,1
+D 0x68c8 0x68d8 verbo_15 Verbo 15: CARGAR, LOAD
+F 0x68c8 3,12,1
+D 0x68d8 0x68f9 verbo_16 Verbo 16: CONTEMPLAR, EXAMINAR, OBSERVAR
+F 0x68d8 3,29,1
+D 0x68f9 0x6904 verbo_17 Verbo 17: AYUDAR
+F 0x68f9 3,7,1
+D 0x6904 0x690f verbo_18 Verbo 18: ENTRAR
+F 0x6904 3,7,1
+D 0x690f 0x6918 verbo_19 Verbo 19: LEER
+F 0x690f 3,5,1
+D 0x6918 0x6922 verbo_20 Verbo 20: ABRIR
+F 0x6918 3,6,1
+D 0x6922 0x692c verbo_21 Verbo 21: PONER
+F 0x6922 3,6,1
+D 0x692c 0x6937 verbo_22 Verbo 22: ROMPER
+F 0x692c 3,7,1
+D 0x6937 0x6942 verbo_23 Verbo 23: LUCHAR
+F 0x6937 3,7,1
+D 0x6942 0x6952 verbo_24 Verbo 24: FACER, HACER
+F 0x6942 3,12,1
+D 0x6952 0x695c verbo_25 Verbo 25: COMER
+F 0x6952 3,6,1
+D 0x695c 0x6966 verbo_26 Verbo 26: BEBER
+F 0x695c 3,6,1
+D 0x6966 0x6983 verbo_27 Verbo 27: DESCANSAR, DORMIR, ESPERAR
+F 0x6966 3,25,1
+D 0x6983 0x698d verbo_28 Verbo 28: VELAR
+F 0x6983 3,6,1
+D 0x698d 0x699a verbo_29 Verbo 29: ENCENDER
+F 0x698d 3,9,1
+D 0x699a 0x69a8 verbo_30 Verbo 30: ATRAVESAR
+F 0x699a 3,10,1
+D 0x69a8 0x69c5 verbo_31 Verbo 31: CERDO, IDIOTA, MIERDA, PUTA
+F 0x69a8 3,25,1
+D 0x69c5 0x69d9 verbo_32 Verbo 32: ARRANCAR, CORTAR
+F 0x69c5 3,16,1
+D 0x69d9 0x69e4 verbo_33 Verbo 33: APAGAR
+F 0x69d9 3,7,1
+D 0x69e4 0x69f0 verbo_35 Verbo 35: ESCALAR
+F 0x69e4 3,8,1
+D 0x69f0 0x69fd verbo_36 Verbo 36: ARREGLAR
+F 0x69f0 3,9,1
+D 0x69fd 0x6a05 verbo_37 Verbo 37: DAR
+F 0x69fd 3,4,1
+D 0x6a05 0x6a20 verbo_41 Verbo 41: APEDREAR, GOLPEAR, MOVER
+F 0x6a05 3,23,1
+D 0x6a20 0x6a2b verbo_42 Verbo 42: SALTAR
+F 0x6a20 3,7,1
+D 0x6a2b 0x6a3c verbo_43 Verbo 43: LLAMAR, PICAR
+F 0x6a2b 3,13,1
+D 0x6a3c 0x6a48 verbo_50 Verbo 50: APARTAR
+F 0x6a3c 3,8,1
+D 0x6a48 0x6a49 fin_verbos el final de la lista
+B 0x644b Las palabras que no son verbos: el numero, cuantas hay, el largo, las palabras con una coma detras de cada una y un 0.
+B 0x680e Los verbos, con el mismo formato.

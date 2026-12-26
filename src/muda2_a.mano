@@ -1,0 +1,11 @@
+B d3ef Los dibujos van a la RAM que queda detras del BASIC: casi todos a la pagina 0, y dos en los huecos de la 1.
+L d3ef muda_dibujos
+d3f2 los dibujos, donde los deja la cinta
+d3f5 a la pagina 0
+d3f8 lo que ocupan
+d3fd el de los campos y los acantilados
+d400 entre las palabras y el motor
+d403 lo que ocupa
+d408 el de la cocina
+d40b detras del motor
+d40e lo que ocupa

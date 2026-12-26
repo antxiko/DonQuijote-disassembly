@@ -1,0 +1,8 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+D 0x8000 0x8001 cero el 0 que va delante de un programa en BASIC
+D 0x8001 0x801f linea_1 1 CLEAR200,&HD750:COLOR15,1,1:SCREEN2:POKE&HFCAB,1  ==> El BASIC, por debajo del que dibuja; 0xFCAB a 1: mayusculas
+D 0x801f 0x8035 linea_2 2 BLOAD"cas:":BLOAD"cas:",R  ==> Carga MENU sin arrancarlo, y SLOT, que busca donde esta la RAM y la deja en 0xDFCC
+D 0x8035 0x80b4 linea_3 3 A=INP(&HA8):C=A:A=INT(A/2):A=INT(A/2):A=(A AND 12) OR C:POKE&HDFC9,A:POKE&HDFCB,C:A=NOT(PEEK(-1)AND255):A=(A AND 192)/64:A=A*64+A*16+A*4+A:POKE-1,A:POKE&HDFCA,A  ==> Prepara lo mismo a mano, en 0xDFC9-0xDFCB: las ranuras con la RAM delante y las que hay ahora
+D 0x80b4 0x80e0 linea_4 4 BLOAD"cas:",R:BLOAD"cas:",R:BLOAD"cas:",R:BLOAD"cas:",R  ==> La pantalla, los textos, los dibujos y la aventura
+D 0x80e0 0x80e2 fin_del_programa el enlace a 0 que acaba el programa
+D 0x80e2 0x80e3 detras un byte de mas

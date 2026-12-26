@@ -1,0 +1,463 @@
+B 7000 El motor de la aventura: escribe, lee la frase, reconoce las palabras y lleva los objetos. El programa en BASIC lo llama por los puentes de 0xDF59.
+B 7000 Estos once bytes son la copia de los textos que ya hace muda1; aqui no los llama nadie.
+L 7000 copia_vieja
+7000 donde la cinta deja los textos
+7003 su sitio
+7006 lo que ocupan
+B 700b Prepara el tercio de abajo de la pantalla, que es la ventana de texto: la borra, carga la letra y pone los colores.
+L 700b prepara_la_ventana
+700b las ocho filas de abajo
+700e 256 cuadros
+7015 la letra
+7018 los dibujos del tercer tercio
+701b 60 letras de 8 bytes
+7021 los colores del tercer tercio
+7027 blanco sobre negro
+B 702d Escribe el texto de HL letra a letra en la ultima fila, hasta un 0. El 8 borra hacia atras y cualquier otro codigo menor de 14 salta de linea.
+L 702d escribe
+= 702d ||el 0: se acabo|||de 14 en adelante es una letra||
+= 703a |||ya esta en la primera columna|una menos||
+L 7045 es_letra
+= 7045 |ya es mayuscula|de minuscula a mayuscula
+L 704b mayuscula
+704b la letra 0 es el espacio
+704e la ultima fila de la pantalla
+= 7051 |mas la columna|||
+= 705a |||32 columnas||||
+L 7066 salto_de_linea
+7066 la columna 0
+L 7071 apunta_la_columna
+L 7074 letra_siguiente
+B 7079 Sube una linea las siete filas de arriba de la ventana y borra la ultima.
+L 7079 sube_la_ventana
+7079 la segunda fila de la ventana
+707c la primera
+707f siete filas
+L 7081 una_fila
+7082 32 columnas
+L 7084 un_cuadro
+= 7084 |lo lee|HL y DE se turnan: BIOS escribe donde diga HL|||||||
+7096 la ultima fila, en blanco
+D 709e 0x70a0 cursor la columna donde toca escribir y la fila
+B 70a0 Escribe una ficha sin partir palabras al final de la linea: mide cada palabra y, si no cabe, salta antes.
+L 70a0 escribe_un_sitio
+L 70a3 escribe_ficha
+L 70a6 escribe_sin_partir
+70a7 todavia no es la ultima palabra
+L 70aa una_palabra
+70ac se guarda donde empieza
+L 70ad mide_la_palabra
+= 70ad ||hasta un espacio||o hasta el final||||
+L 70b9 medida
+70bc es la ultima
+L 70c1 medida_lista
+= 70c1 |||un espacio detras de otro
+70c5 un espacio
+L 70cf cabe
+= 70cf |lo que va escrito mas la palabra|mas de 32: no cabe||
+70d9 un 0 detras para escribir solo la palabra
+= 70da ||||||
+70e1 y vuelve el espacio
+L 70e4 no_cabe
+70e9 el salto de linea
+70f2 y ahora la palabra
+70f6 y vuelve el espacio
+L 70f7 otra_palabra
+70fb queda texto
+B 70fe Busca la ficha que empieza por A. La direccion de la lista se cambia dentro de la propia instruccion: las descripciones o los mensajes (0x711F).
+L 70fe busca_ficha
+70fe por defecto, las descripciones de los sitios
+L 7101 mira_ficha
+= 7101 ||es esta|||0xFF: no esta, y HL se queda en ese byte|||
+= 710c |el largo del texto|||el 0 del final|||a la ficha siguiente
+L 7115 ficha_encontrada
+7115 se salta el numero y el largo
+L 7119 no_hay_ficha
+L 711f escribe_mensaje
+D 711a 0x711b ultima_palabra si la palabra que se escribe es la ultima del texto
+D 711b 0x711d un_espacio un espacio y un 0
+D 711d 0x711f un_salto un salto de linea y un 0
+711f la lista de los mensajes
+7122 la mete en la instruccion de 0x70FE
+7128 y vuelve a dejar la de los sitios
+B 712f Lee la frase del jugador, con un cursor que es la letra 0x3E de la tabla. Al apretar RETURN la parte en tres: la primera palabra, la segunda y la ultima.
+L 712f lee_frase
+712f el cursor
+7135 un paso atras, encima del cursor
+L 713b lee_tecla
+= 713b |||
+7143 13 o menos: RETURN o borrar
+= 7147 de la Z en adelante, no vale: hay que escribir en mayusculas||
+= 714c |la linea esta llena||||
+7157 la letra, detras de las demas
+715c un 0 al final
+L 7162 pinta_el_cursor
+7162 cambia el 32 de 0x705F por 33: el cursor no salta de linea al llegar al borde
+716d vuelve a ser 32
+L 717a borrar_o_return
+= 717a |no es borrar|||no queda nada que borrar
+7189 quita la ultima letra
+718d otra vez 33 columnas
+7192 un espacio encima del cursor
+7198 y otra vez 32
+719d tres pasos: a la letra, al cursor y otra vez a la letra
+L 71b7 return
+71b7 RETURN
+71bb borra el cursor
+71c1 y salta de linea
+71cb un 0 al final de la frase
+= 71d0 ||cuantas letras|
+71d7 para la frase siguiente se escribe otra vez desde el principio
+= 71da borra las tres palabras de antes||||
+L 71ec quita_espacios
+= 71ec |||no hay espacios delante||||||
+L 7201 mira_el_final
+= 7201 ||||un espacio detras|||||
+7217 lo quita
+L 721b separa_el_verbo
+L 7221 cuenta_el_verbo
+= 7221 ||hasta el primer espacio|||||
+L 722d copia_el_verbo
+= 7230 |||16 letras o mas no caben||||a la primera palabra
+L 7240 separa_la_ultima
+= 7240 ||el final de la frase||
+L 724c cuenta_la_ultima
+= 724c ||hacia atras hasta un espacio|||||||||
+L 7262 copia_la_ultima
+726e la ultima palabra
+L 7270 separa_la_segunda
+L 7273 desde_aqui
+L 7276 cuenta_la_segunda
+= 7276 ||||||||||donde acaba la frase|||||
+L 7290 mira_si_es_corta
+= 7290 ||menos de cuatro letras|EL, LA, DEL o CON: se salta y mira la siguiente|
+L 7297 copia_la_segunda
+= 7297 |la segunda palabra que cuenta||
+L 72a5 borra_palabra
+= 72a5 ||||15 bytes mas|
+B 72b0 Prueba los numeros de palabra de 100 a 1 hasta que uno case con lo escrito. A devuelve el numero, o 0.
+L 72b0 que_verbo
+72b0 del 100 al 1
+L 72b2 prueba_verbo
+72b3 la lista de los verbos
+L 72c2 ninguna
+L 72c7 esta_es
+L 72cd que_ultima
+72cd del 100 al 1
+L 72cf prueba_ultima
+72d0 la lista de las demas palabras
+L 72e2 que_segunda
+72e2 del 100 al 1
+L 72e4 prueba_segunda
+72e5 la lista de las demas palabras
+B 72f7 Compara lo escrito (DE) con todas las palabras del numero B. Vale si coinciden enteras; en las de cinco letras o mas sobra con que falle la ultima.
+B 72f7 EXAMINA vale por EXAMINAR, y MIRA por MIRAR.
+L 72f7 busca_palabra
+72f8 se guarda dentro de la instruccion de 0x734A
+L 72fc mira_numero
+= 72fc |el numero|es este|||0xFF: no queda ninguna
+= 7306 ||el largo||||a la siguiente
+L 730e numero_encontrado
+= 730e ||cuantas letras se han escrito||||cuantas palabras tiene
+L 7319 compara_palabra
+= 7319 |A' cuenta las letras de la lista||C, las que coinciden
+L 731e compara_letra
+= 731e ||la coma: fin de la palabra||||iguales
+7327 distintas: cambia el inc c de debajo por un nop y ya no se cuenta ninguna mas
+L 732b cuenta_letra
+732b esta instruccion la cambia el propio programa
+= 732c ||||||
+L 7333 fin_de_palabra
+7333 repone el inc c
+= 7338 |||||menos de cinco letras: tienen que coincidir todas|
+7340 las que han fallado
+L 7345 cuantas_fallan
+= 7345 |como mucho una
+L 7349 palabra_siguiente
+734a lo escrito, otra vez desde el principio
+L 734f no_es_ninguna
+L 7354 mira_el_largo
+= 7354 |tampoco puede sobrar mas de una letra||
+L 735c largo_bueno
+7360 si es
+L 7366 palabra_corta
+L 736b cuenta_escrito
+L 736d otra_escrita
+L 7375 escrito_contado
+L 737a corta_igual
+737a y lo escrito tiene que medir lo mismo
+D 7382 0x7384 reconocida las letras de la palabra escrita y el numero encontrado
+D 7384 0x7386 texto_cursor el cursor
+D 7386 0x7388 texto_atras un paso atras
+D 7388 0x7390 punteros por donde va el reparto, cuantas letras hay, donde va la siguiente y donde empieza la frase
+F 7388 w1
+D 7390 0x73b3 frase la frase escrita, desde 0x7391
+D 73b3 0x73e3 palabras la primera palabra, la ultima y la segunda, 16 bytes cada una
+F 73b3 16
+D 73e3 0x73f0 relleno trece bytes sin uso
+B 73f0 Pone cada objeto en su sitio. En la memoria cada sitio tiene una ficha: su numero y parejas de objeto y peso.
+L 73f0 empieza_la_partida
+= 73f0 las fichas de los sitios||||las borra
+= 73fd lo que llevas||||lo borra
+740a la lista de los sitios
+7410 cuantas fichas hay, con la del sitio 0, que es <<ninguna parte>>
+L 7412 ficha_de_sitio
+= 7412 |el numero, al principio de su ficha||a la ficha siguiente|||||
+741e donde empieza cada objeto
+L 7421 un_objeto
+= 7421 ||0xFF: ya estan todos||
+L 7429 hueco_en_el_sitio
+= 7429 ||hay algo: al hueco siguiente||el objeto||||y su peso||
+L 7437 hueco_ocupado
+L 743b acaba_de_poner
+743b el sitio 1
+L 7448 busca_sitio
+L 744b mira_sitio
+= 744b |||lo que ocupa una ficha||
+L 7455 sitio_encontrado
+7455 donde empiezan sus objetos
+L 7457 describe
+745b todavia no se ha escrito ningun objeto
+7463 los huecos de la ficha
+L 7465 un_hueco
+L 746e hueco_siguiente
+= 746e |||
+7474 un paso atras, encima de la ultima coma
+747a y salta de linea
+B 7481 Escribe el nombre del objeto A. Antes del primero dice el mensaje 253 (<<Tambien puedes observar que hay>>); la lista de lo que llevas cambia ese numero.
+L 7481 escribe_objeto
+= 7481 ||||ya se ha dicho
+7488 el mensaje 253; 0x75B9 lo cambia por el 239 dentro de esta instruccion
+L 7496 busca_el_nombre
+7497 los nombres de los objetos
+L 749a mira_nombre
+L 749f salta_nombre
+L 74a6 fin_del_nombre
+L 74aa nombre_encontrado
+74ae una coma
+B 74ba Escribe una cadena del BASIC: USR deja en 0xF7F8 la direccion de su ficha, que es el largo y donde esta.
+L 74ba escribe_cadena
+= 74ba |el largo||||donde estan las letras|||
+= 74c6 el byte de detras de la cadena||se cambia por un 0||||||||
+74d7 y se repone
+L 74d9 esta_aqui
+74d9 el objeto
+74dd el sitio donde estas
+L 74ec respuesta_aqui
+L 74f0 busca_en_la_ficha
+74f0 los huecos de la ficha
+L 74f2 mira_hueco
+= 74f2 |||||
+L 74fb hueco_encontrado
+L 74fc aqui_o_contigo
+7503 esta aqui
+L 7506 lo_llevas
+750d lo llevas
+L 7512 ya_esta
+L 7513 si_lo_llevas
+L 7519 busca_en_lo_que_llevas
+751c los huecos
+L 751e mira_lo_que_llevas
+L 7527 lo_lleva
+L 752a orden_verbo
+L 7531 orden_segunda
+L 7538 orden_ultima
+L 753f orden_describe
+B 7546 Pasa el objeto 0xDF57 al sitio 0xDF58, este donde este: lo quita del sitio donde lo encuentre, o de lo que llevas.
+L 7546 traslada
+7549 los sitios, uno a uno
+L 754e mira_en_este_sitio
+= 754e ||||su ficha|||||aqui esta
+7564 no esta en ningun sitio: a ver si lo llevas
+756a ni eso: no hace nada, y el objeto no aparece
+L 756b quita_del_sitio
+756b el hueco, libre
+= 756d ||se guarda el peso|||
+L 7577 quita_de_encima
+7577 HL apunta al hueco, y queda libre
+757c su peso, de la lista de los objetos
+= 757f ||||se descuenta|
+L 758a pon_en_el_sitio
+758d la ficha de ese sitio; la primera es la del 0, que es <<ninguna parte>>
+7590 los huecos
+L 7592 busca_hueco
+= 7592 ||libre||||||
+L 759a hueco_libre
+759d el objeto
+75a2 y su peso
+L 75a4 busca_peso
+75a4 la lista de los objetos
+75a7 cuantos hay
+L 75a9 mira_peso
+75a9 se salta el sitio
+L 75b3 peso_encontrado
+B 75b9 La orden INVENTARIO: la misma lista que la de un sitio, pero con el mensaje 239 (<<Llevas>>).
+L 75b9 orden_inventario
+75bd el mensaje 239
+75bf lo mete en la instruccion de 0x7488
+75c5 los huecos
+L 75c7 una_cosa
+L 75d0 cosa_siguiente
+75d5 un paso atras, encima de la ultima coma
+75e1 y vuelve a dejar el 253
+B 75e7 COGER: el objeto tiene que estar en el sitio y no puedes pasar de 110 de peso.
+L 75e7 coge
+75ea los huecos
+L 75ef ya_lo_llevas
+= 75ef ||lo llevas ya|||||
+L 7600 busca_aqui
+= 7600 ||aqui esta||||
+7608 no esta aqui
+L 760a a_ver_si_cabe
+= 760a ||su peso||mas lo que llevas|110|es demasiado|
+= 7618 |||deja libre el hueco del sitio||||
+7625 los huecos de lo que llevas
+L 7627 hueco_encima
+762e estan todos ocupados: el objeto se pierde
+L 762f a_la_bolsa
+7633 el 254 (<<Muy bien>>): se carga y no se dice, porque donde iba la llamada hay tres nop
+L 7639 mensaje_ya_lo_tienes
+7639 el 245
+L 763f mensaje_no_esta
+763f el 252
+L 7645 mensaje_demasiado
+7645 el 248
+B 764b DEJAR: lo contrario que COGER.
+L 764b deja
+7651 los huecos
+L 7653 busca_encima
+765a el 246: no lo tienes
+L 7660 suelta
+7660 el hueco, libre
+= 7663 ||||se descuenta|
+7674 la ficha de este sitio
+7677 los huecos
+L 7679 hueco_para_dejar
+7681 no cabe nada mas en este sitio: el objeto se pierde
+L 7682 deja_aqui
+768b el 254, que tampoco se dice
+L 7691 di_mensaje
+L 7694 mensaje_y_salto
+D 769e 0x76a1 texto_punto un paso atras y un punto: tapa la ultima coma
+D 76a1 0x76a3 texto_coma una coma
+D 76a3 0x76a6 sueltas si ya se ha escrito algo de la lista, un 1 que no lee nadie y el peso del ultimo objeto
+7011 el cuadro 0: el espacio
+7024 los 2048 bytes del tercio
+7031 HL va y vuelve de la pila con cada letra
+7036 borrar
+7038 cualquier otro codigo bajo: linea nueva
+7043 sin escribir nada
+704d la letra
+7055 el numero de columna siempre cabe
+7057 el numero de cuadro es el de la letra
+7061 era la ultima
+706c la columna 0, para despues
+7078 fin del texto
+7093 siete veces
+7095 HL, la ultima fila
+70aa las letras de la palabra
+70b9 un 0
+70ba no: era un espacio
+70c8 lo escribe
+70cb donde estaba
+70cd sigue
+70d5 no cabe en la linea
+70d7 lo que habia
+70db se guarda
+70e2 a por otra
+70e4 lo que habia
+70e6 el 0 para cortar
+70f0 el principio de la palabra
+7105 A se guarda en B
+710b y vuelve
+713f un pitido por tecla
+7145 no es una letra
+714b la letra, a A'
+7153 y vuelve
+715e la letra recien puesta
+7178 a por otra
+7187 una atras
+71b5 a por otra tecla
+71b9 ninguna otra vale
+71d0 sin acarreo
+71e0 la ultima
+71e6 y la segunda
+71ff mira otra vez
+7206 la ultima letra
+7210 no queda nada
+7219 mira otra vez
+721e la cuenta, a 0
+7232 no hay nada
+7236 demasiado larga
+7249 la cuenta, a 0
+725d compara HL con el principio
+725e ya se ha pasado del principio
+7264 no hay nada
+7268 demasiado larga
+726a HL, su primera letra
+726b detras de la primera
+7273 la cuenta, a 0
+727c hasta el final
+728b compara HL con el final
+728c no queda mas frase: vale la que haya, aunque sea corta
+7296 el final de la palabra
+7297 su primera letra
+729e la primera letra de la frase
+72a6 el primer byte
+72bc el numero que se probaba
+72be esa es
+72c0 el siguiente
+72c7 el numero
+72db esa es
+72dd el siguiente
+72df ninguna vale
+72f0 esa es
+72f2 el siguiente
+72f4 ninguna vale
+7303 si era 0xFF, ahora es 0
+730b se salta el 0
+7325 una mas
+732f una letra mas en la palabra de la lista
+7331 la siguiente
+7338 las letras de la palabra de la lista
+733c cinco
+7341 no puede salir negativo
+734d la siguiente palabra del mismo numero
+735e se ha escrito de mas o de menos
+7367 enteras
+736b la cuenta, a 0
+737e si, vale
+73f8 1088 bytes
+7405 y quince mas
+742f al primer hueco libre
+7433 al lado
+7444 no llevas nada
+744d es este
+7453 la siguiente
+7469 vacio
+7486 no es el primero
+749c es este
+74c4 HL, las letras
+74cd se guardan la letra y las direcciones
+74e8 no esta: 0
+74ea esta: 1
+74f4 es ese
+74fa no esta
+7504 ya no hace falta mirar lo que llevas
+7520 lo llevas
+7525 no lo llevas
+7527 1: si
+754e se guardan la lista, la cuenta y el objeto
+7568 lo llevas
+756c se quita
+7573 y su peso
+7582 lo que pesa
+75ac es este
+75b4 su peso
+75cb un hueco vacio
+7629 un hueco
+7632 ahi se queda
+7655 lo llevas
+7669 lo que pesa
+767b un hueco
+7685 ahi se queda

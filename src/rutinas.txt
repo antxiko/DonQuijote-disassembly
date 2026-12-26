@@ -1,0 +1,42 @@
+# Que hace cada rutina
+0x700b prepara la ventana de texto y carga la letra
+0x702d escribe el texto de HL, hasta el 0
+0x7079 sube una linea la ventana de texto
+0x70a0 escribe la descripcion del sitio
+0x70a3 escribe la ficha numero A
+0x70a6 escribe el texto de HL sin partir palabras
+0x70fe busca la ficha numero A
+0x711f escribe el mensaje
+0x72a5 borra los 16 bytes de una palabra
+0x72b0 que verbo es
+0x72cd que nombre es la ultima palabra
+0x72e2 que nombre es la segunda palabra
+0x72f7 busca la palabra con el numero B
+0x736b cuenta las letras escritas
+0x7448 busca la ficha del sitio A
+0x7457 describe el sitio y lo que hay
+0x7481 escribe el nombre de un objeto de la lista
+0x74d9 mira si el objeto esta en este sitio
+0x74f0 busca el objeto A en la ficha del sitio
+0x7506 mira si llevas el objeto
+0x7519 busca el objeto A en lo que llevas
+0x75a4 busca cuanto pesa el objeto A
+0x7691 escribe el mensaje numero A
+0xda76 lee un numero del dibujo y lo deja como lo escribe el BASIC
+0xda88 lee un byte del dibujo
+0xda92 pone la RAM en las paginas 0 y 1
+0xdf66 salta a HL
+0xdf67 pone la RAM del motor en la pagina 1
+0xdf73 vuelve a poner el BASIC
+0x74fc mira si el objeto esta aqui o lo llevas
+0x75e7 coge un objeto
+0x764b deja un objeto
+0x7694 escribe un mensaje y salta de linea
+0x74ba escribe la cadena que manda el BASIC
+0x8831 pasa un trozo de pantalla del Spectrum al MSX
+0x59c5 BASIC: la orden PAINT
+0x4b0e BASIC: la orden LINE
+0x7980 BASIC: la orden COLOR
+0x5b11 BASIC: la orden CIRCLE
+0x57ea BASIC: la orden PSET
+0x73ac BASIC: pone en marcha el programa que hay en 0x8000

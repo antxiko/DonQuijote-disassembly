@@ -1,0 +1,14 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0xd3ef Los dibujos van a la RAM que queda detras del BASIC: casi todos a la pagina 0, y dos en los huecos de la 1.
+L 0xd3ef muda_dibujos
+C 0xd3f2 los dibujos, donde los deja la cinta
+C 0xd3f5 a la pagina 0
+C 0xd3f8 lo que ocupan
+C 0xd3fd el de los campos y los acantilados
+C 0xd400 entre las palabras y el motor
+C 0xd403 lo que ocupa
+C 0xd408 el de la cocina
+C 0xd40b detras del motor
+C 0xd40e lo que ocupa
+C 0xd3ef pone la RAM en las paginas 0 y 1
+C 0xd413 vuelve a poner el BASIC

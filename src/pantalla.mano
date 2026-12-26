@@ -1,0 +1,58 @@
+B 8800 La pantalla de carga esta guardada como la de un Spectrum: 6144 bytes de puntos y 768 de colores. Se copia a 0x4000, que es donde la tiene el
+B 8800 Spectrum, y desde ahi se pasa al VDP, primero los puntos y luego los colores.
+L 8800 pinta_la_pantalla
+8804 la RAM que ha encontrado SLOT, en las paginas 0 y 1
+8806 la pantalla, donde la deja la cinta
+8809 donde esta la pantalla en un Spectrum
+880c 6912 bytes
+8811 los puntos
+8814 y su direccion de Spectrum
+8817 6144
+881d los colores
+8820 desde el primero
+8823 768
+= 8829 |las paginas 0 y 1, otra vez con el BASIC|||
+B 8831 Pasa BC bytes de pantalla de Spectrum (HL, donde estan; DE, su direccion alli) a la VRAM.
+L 8831 a_la_vram
+= 8831 |por debajo de la pantalla, nada||y por encima, tampoco||de 0x5800 en adelante son colores|
+= 883d ||el tercio de la pantalla||el cuadro dentro del tercio, por ocho lineas|||||||||
+884d la direccion de la VRAM, la mitad baja
+8850 y la alta: aqui se lee, no se escribe, pero la VRAM tambien se puede escribir detras
+L 8852 un_cuadro
+8853 las ocho lineas del cuadro
+L 8855 una_linea
+= 8855 ||en el Spectrum la linea de debajo esta 256 bytes mas alla|||||||
+L 8862 otro_cuadro
+= 8862 el cuadro de la derecha|||el tercio siguiente|||se han acabado los tres|
+L 886d acaba_los_puntos
+L 886f los_colores
+= 886f |||de 0x5800 a la fila y columna||||ocho lineas por cuadro
+= 8877 ||||la tabla de colores del VDP empieza en 0x2000||
+L 8880 otro_color
+= 8880 un cuadro de color||||los tres bits de la tinta|||||
+= 888d |||los tres del papel||||||
+= 889a |tinta y papel juntos|las ocho lineas del mismo color
+L 889e ocho_lineas
+889e un byte a la VRAM
+88a0 da tiempo al VDP
+88a5 el cuadro siguiente
+D 88ac 0x88b4 tintas los ocho colores del Spectrum en el MSX, en la mitad alta: 1, 4, 6, 13, 2, 7, 10 y 15
+D 88b4 0x88bc papeles los mismos, en la mitad baja
+D 88bc 0x8900 resto_de_codigo 68 bytes de otro programa, con direcciones de otro sitio (0x8036, 0x8080): no llega nadie
+D 8900 0xa100 puntos los 6144 bytes de puntos, en el orden de la pantalla del Spectrum
+F 8900 32
+D a100 0xa400 colores los 768 colores, uno por cuadro de 8 x 8
+F a100 32
+D a400 0xa402 detras dos bytes de mas
+8800 sin interrupciones: se va la BIOS
+881a los pasa
+8826 y los pasa
+885c ya estan todos
+8863 256 cuadros por tercio
+886b quedan
+8882 el color entero
+8885 la tinta
+888b su sitio en la tabla
+8893 el papel
+88a2 ocho veces
+88a9 quedan cuadros

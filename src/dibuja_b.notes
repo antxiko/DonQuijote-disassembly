@@ -1,0 +1,158 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0xd800 Dibuja lo que diga la lista que empieza en la direccion que manda el BASIC (USR9). En vez de llevar rutinas propias, escribe detras de cada orden los
+B 0xd800 numeros como los guardaria el BASIC en una linea de programa, <<(x,y)-(x,y),,BF>>, y llama a la rutina del BASIC que la ejecuta.
+L 0xd800 dibuja
+L 0xd803 otra_orden
+L 0xd819 vuelve_a_por_otra
+D 0xd81c 0xd828 rutinas las seis ordenes: PAINT, LINE de punto a punto, LINE hasta un punto, COLOR, CIRCLE y PSET
+F 0xd81c w1
+L 0xd828 orden_paint
+L 0xd841 orden_line
+L 0xd86d pinta_la_raya
+L 0xd882 raya
+L 0xd88b caja
+L 0xd890 orden_line_hasta
+L 0xd8ae pinta_hasta
+L 0xd8c4 raya_hasta
+L 0xd8cd caja_hasta
+L 0xd8d2 orden_color
+L 0xd8e5 orden_circle
+L 0xd906 orden_pset
+L 0xd920 numero
+L 0xd92c cifra
+L 0xd932 lee_byte
+B 0xd932 El dibujo esta en la RAM que tapa el BASIC: se cambia de memoria para leer cada byte y se vuelve.
+L 0xd93c pon_la_ram
+D 0xd949 0xd951 linea_paint lo que se ejecuta con PAINT: (x,y)
+D 0xd951 0xd965 linea_line lo que se ejecuta con LINE: (x,y)-(x,y),,BF
+D 0xd965 0xd972 linea_line_hasta lo mismo desde el ultimo punto: -(x,y),,BF
+D 0xd972 0xd975 linea_color el numero de COLOR
+D 0xd975 0xd980 linea_circle lo que se ejecuta con CIRCLE: (x,y),radio
+D 0xd980 0xd988 linea_pset lo que se ejecuta con PSET: (x,y)
+B 0xdf59 Los puentes entre el BASIC y el motor. El motor esta en la RAM de la pagina 1, debajo del BASIC: cada puente la pone, llama y vuelve a dejar el BASIC.
+L 0xdf59 puente_usr0
+B 0xdf59 USR0: llama a la direccion que se le mande.
+L 0xdf66 salta_a_hl
+L 0xdf67 pon_el_motor
+L 0xdf73 pon_el_basic
+L 0xdf79 puente_usr6
+L 0xdf83 puente_usr8
+L 0xdf8d puente_usr7
+L 0xdf97 puente_usr4
+L 0xdfa1 puente_usr3
+L 0xdfab puente_usr5
+L 0xdfb5 puente_usr2
+L 0xdfbf puente_usr1
+D 0xdfc9 0xdfcd ranuras las ranuras con la RAM, sus secundarias, las del BASIC y las que encontro SLOT: las escriben el cargador y SLOT
+L 0xdfcd borra_el_dibujo
+B 0xd800 El mismo codigo que en la cara A, 0x156 bytes mas abajo: esta parte necesita mas sitio para el programa y lleva sus marcas en otra direccion.
+D 0xd988 0xd9eb resto_de_la_a restos del mismo codigo para la direccion de la cara A (0xDADE menos): nadie llega aqui
+D 0xd9eb 0xd9ec hambre las ordenes dadas desde la ultima comida: a las 50 avisa y a las 60 mata. Debajo hay restos de la cara A
+D 0xd9ec 0xd9ed descansos las veces que se ha descansado con la pierna mal: a las 9 mata
+D 0xd9ed 0xd9ee dolor las ordenes desde la caida o el ultimo descanso: a las 15 avisa y a las 20 mata
+D 0xd9ee 0xd9ef ingredientes los que se han echado al caldero
+D 0xd9ef 0xda10 marcas las marcas de la aventura, una por bit: la marca M esta en el bit M y 7 del byte M / 8
+D 0xda10 0xdf3e sitios la ficha de cada sitio: su numero y 19 parejas de objeto y peso, 39 bytes. Lo que viene en la cinta son restos de la cara A; 0x73F0 lo rehace
+F 0xda10 39
+D 0xdf3e 0xdf3f hueco un byte entre las fichas y lo que llevas
+D 0xdf3f 0xdf53 llevas los objetos que llevas, uno por byte (19)
+D 0xdf53 0xdf54 peso lo que pesa lo que llevas
+D 0xdf54 0xdf55 sitio el sitio donde estas
+D 0xdf55 0xdf57 respuestas lo que el motor contesta al BASIC
+D 0xdf57 0xdf59 traslado que objeto se mueve y a que sitio
+C 0xd806 0xFF: el dibujo se ha acabado
+C 0xd80b las ordenes empiezan en la 1
+C 0xd80f dos bytes por orden
+C 0xd818 a la rutina de esa orden
+C 0xd829 donde se vuelca
+C 0xd830 la X
+C 0xd837 el BASIC lee la linea desde HL
+C 0xd845 la X de salida
+C 0xd84c la Y de salida
+C 0xd853 la X de llegada
+C 0xd85a la Y de llegada
+C 0xd85e el modo
+C 0xd864 una raya
+C 0xd868 una caja
+C 0xd86a las letras B y F: una caja llena
+C 0xd878 dos comas: no se dice el color
+C 0xd882 nada detras del parentesis
+C 0xd88b la letra B y el final
+C 0xd894 la X
+C 0xd89b la Y
+C 0xd89f el modo
+C 0xd8a5 una raya
+C 0xd8a9 una caja
+C 0xd8ab las letras B y F: una caja llena
+C 0xd8b9 dos comas: no se dice el color
+C 0xd8c4 nada detras del parentesis
+C 0xd8cd la letra B y el final
+C 0xd8d6 el numero
+C 0xd8e9 la X
+C 0xd8f0 la Y
+C 0xd8f7 el radio
+C 0xd90a la X
+C 0xd911 la Y
+C 0xd924 hasta 9, el BASIC gasta un solo byte
+C 0xd928 la marca de un numero de un byte
+C 0xd92c 0x11 es el 0
+C 0xd92e un espacio para llenar el sitio que sobra
+C 0xd935 el byte
+C 0xd93c sin interrupciones mientras no este la BIOS
+C 0xdf5c la direccion que manda el BASIC
+C 0xdfcd los dos tercios de arriba
+C 0xdfd8 ni un punto
+C 0xdfdb los colores
+C 0xdfe1 blanco sobre negro
+C 0xd800 el numero que manda el BASIC con USR
+C 0xd83b BASIC: la orden PAINT
+C 0xd875 BASIC: la orden LINE
+C 0xd8b6 BASIC: la orden LINE
+C 0xd8de BASIC: la orden COLOR
+C 0xd8ff BASIC: la orden CIRCLE
+C 0xd919 BASIC: la orden PSET
+C 0xd937 vuelve a poner el BASIC
+C 0xd93d las ranuras con toda la RAM, que las encontro SLOT
+C 0xd942 las ranuras secundarias con la RAM delante
+C 0xd945 guarda las ranuras secundarias
+C 0xdf59 pone la RAM del motor en la pagina 1
+C 0xdf5f salta a HL
+C 0xdf62 vuelve a poner el BASIC
+C 0xdf67 las ranuras con la RAM delante
+C 0xdf6c las ranuras secundarias con la RAM delante
+C 0xdf6f guarda las ranuras secundarias
+C 0xdf73 las ranuras con el BASIC delante
+C 0xdf79 pone la RAM del motor en la pagina 1
+C 0xdf7c mira si el objeto esta aqui o lo llevas
+C 0xdf7f vuelve a poner el BASIC
+C 0xdf83 pone la RAM del motor en la pagina 1
+C 0xdf86 mira si llevas el objeto
+C 0xdf89 vuelve a poner el BASIC
+C 0xdf8d pone la RAM del motor en la pagina 1
+C 0xdf90 escribe la descripcion del sitio
+C 0xdf93 vuelve a poner el BASIC
+C 0xdf97 pone la RAM del motor en la pagina 1
+C 0xdf9a deja un objeto
+C 0xdf9d vuelve a poner el BASIC
+C 0xdfa1 pone la RAM del motor en la pagina 1
+C 0xdfa4 coge un objeto
+C 0xdfa7 vuelve a poner el BASIC
+C 0xdfab pone la RAM del motor en la pagina 1
+C 0xdfae mira si el objeto esta en este sitio
+C 0xdfb1 vuelve a poner el BASIC
+C 0xdfb5 pone la RAM del motor en la pagina 1
+C 0xdfb8 escribe un mensaje y salta de linea
+C 0xdfbb vuelve a poner el BASIC
+C 0xdfbf pone la RAM del motor en la pagina 1
+C 0xdfc2 escribe la cadena que manda el BASIC
+C 0xdfc5 vuelve a poner el BASIC
+C 0xd810 las seis ordenes
+C 0xd838 lo que se ejecuta con PAINT
+C 0xd872 lo que se ejecuta con LINE
+C 0xd8b3 lo mismo desde el ultimo punto
+C 0xd8db el numero de COLOR
+C 0xd8fc lo que se ejecuta con CIRCLE
+C 0xd916 lo que se ejecuta con PSET
+C 0xd940 las ranuras primarias
+C 0xdf6a las ranuras primarias
+C 0xdf76 las ranuras primarias

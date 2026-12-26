@@ -1,0 +1,58 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0x9000 Busca que ranuras tienen RAM en las paginas 0 y 1 probando a cambiar un byte, y las deja en 0xDFCC. Empieza por la ranura 0; si en la ranura no
+B 0x9000 aparece, prueba sus cuatro ranuras secundarias.
+L 0x9000 busca_la_ram
+L 0x9011 otra_ranura
+L 0x901e otra_secundaria
+L 0x9043 hay_ram_en_la_0
+L 0x9048 otra_ranura_1
+L 0x9056 otra_secundaria_1
+L 0x907f hay_ram
+C 0x9000 sin interrupciones: se quita la BIOS de en medio
+C 0x9004 se guardan para el final
+C 0x9005 las ranuras de ahora
+C 0x9008 la ranura de la pagina 2 sigue igual
+C 0x900b las paginas 2 y 3
+C 0x900d el primer inc la deja en 0
+C 0x900e un byte de la pagina 0
+C 0x9011 la ranura siguiente en la pagina 0
+C 0x9012 cambia de ranura
+C 0x9014 se guarda en C
+C 0x9016 se le da la vuelta a todos los bits
+C 0x9018 ha quedado cambiado: es RAM
+C 0x901a hay RAM
+C 0x901c la primera secundaria
+C 0x901f esa misma ranura, a la pagina 3, que es donde se ve 0xFFFF
+C 0x9023 con la de la pagina 2
+C 0x9026 las secundarias se leen del reves
+C 0x902c la de la pagina 0
+C 0x9030 la ranura que se prueba
+C 0x9031 vuelve la pagina 3 de antes
+C 0x9038 ahora si es RAM
+C 0x903e quedan secundarias
+C 0x9040 la misma ranura
+C 0x9041 ninguna: la siguiente
+C 0x9043 a la ranura siguiente
+C 0x9045 lo mismo con la pagina 1, de 4 en 4
+C 0x9048 la ranura siguiente en la pagina 1
+C 0x904a cambia de ranura
+C 0x904c se guarda en C
+C 0x9052 hay RAM
+C 0x905b esa ranura, a la pagina 3
+C 0x9066 la secundaria de la pagina 1
+C 0x9072 ahora si es RAM
+C 0x9075 de 4 en 4
+C 0x9078 cuatro secundarias
+C 0x907a quedan secundarias
+C 0x907c la misma ranura
+C 0x907d ninguna: la siguiente
+C 0x9080 las ranuras como estaban
+C 0x9083 la que ha servido
+C 0x902d guarda las ranuras secundarias
+C 0x9060 las ranuras secundarias
+C 0x9067 guarda las ranuras secundarias
+C 0x9001 las ranuras primarias
+C 0x9009 las ranuras primarias
+C 0x9024 las ranuras primarias
+C 0x905e las ranuras primarias
+C 0x906b las ranuras primarias

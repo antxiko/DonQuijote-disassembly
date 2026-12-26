@@ -1,0 +1,108 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3462",
+   "info": "META TSX.RIPPER = makeTSX v0.8.4b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d452020202020204d000000446f6e205175696a6f746520283139383729284176656e7475726173204144202d2044696e616d6963292845532928536964652042295b215d5b52554e274341532d275d5b76302e382e34625d",
+   "info": "META TOSEC.NAME = Don Quijote (1987)(Aventuras AD - Dinamic)(ES)(Side B)[!][RUN'CAS-'][v0.8.4b]"
+  },
+  {
+   "id": 50,
+   "head": "400009000b446f6e205175696a6f7465010744696e616d6963020b4176656e7475617320414403043139383704026573050467616d65060007000806536964652042",
+   "info": "ARCHIVE 0x00=Don Quijote | 0x01=Dinamic | 0x02=Aventuas AD | 0x03=1987 | 0x04=es | 0x05=game | 0x06= | 0x07= | 0x08=Side B"
+  },
+  {
+   "id": 75,
+   "head": "c304c7029e778e05c7022454",
+   "info": "KCS  pause=1219ms pilot=30622x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "3e03c702fe1d8e05c7022454",
+   "info": "KCS  pause=830ms pilot=7678x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7504c702fe778e05c7022454",
+   "info": "KCS  pause=1141ms pilot=30718x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "3d05c802ff1d9005c8022454",
+   "info": "KCS  pause=1341ms pilot=7679x712T bit0=1424T bit1=712T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7504c80200789005c8022454",
+   "info": "KCS  pause=1141ms pilot=30720x712T bit0=1424T bit1=712T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "4005c902ff1d9205c9022454",
+   "info": "KCS  pause=1344ms pilot=7679x713T bit0=1426T bit1=713T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7304c702fe778e05c7022454",
+   "info": "KCS  pause=1139ms pilot=30718x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "3805c802ff1d9005c8022454",
+   "info": "KCS  pause=1336ms pilot=7679x712T bit0=1424T bit1=712T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7404c802fe779005c8022454",
+   "info": "KCS  pause=1140ms pilot=30718x712T bit0=1424T bit1=712T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "3805c702ff1d8e05c7022454",
+   "info": "KCS  pause=1336ms pilot=7679x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7404c702fe778e05c7022454",
+   "info": "KCS  pause=1140ms pilot=30718x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "3805c702ff1d8e05c7022454",
+   "info": "KCS  pause=1336ms pilot=7679x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7704c702fe778e05c7022454",
+   "info": "KCS  pause=1143ms pilot=30718x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "3605c702fe1d8e05c7022454",
+   "info": "KCS  pause=1334ms pilot=7678x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7704c90200789205c9022454",
+   "info": "KCS  pause=1143ms pilot=30720x713T bit0=1426T bit1=713T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "0000ca02ff1d9405ca022454",
+   "info": "KCS  pause=0ms pilot=7679x714T bit0=1428T bit1=714T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  }
+ ]
+}

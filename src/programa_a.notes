@@ -1,0 +1,343 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+D 0x8000 0x8001 cero el 0 que va delante de un programa en BASIC
+D 0x8001 0x800a linea_1 1 GOTO9  ==> Empieza por la 9
+D 0x800a 0x8013 linea_2 2 GOTO100  ==> No la usa nadie
+D 0x8013 0x801c linea_3 3 GOTO1400  ==> El salto a la tabla del sitio: la 90 escribe aqui el numero de linea, sitio x 100
+D 0x801c 0x8027 linea_4 4 RESTORE7101:RETURN  ==> Pone el DATA en el dibujo del sitio: la 7000 escribe aqui el numero, 7100 + sitio
+D 0x8027 0x8043 linea_9 9 POKE&HFBB1,1:CLEAR200,&HD900:ON ERROR GOTO7300  ==> 0xFBB1 a 1 deja sin efecto CTRL+STOP; si algo falla, a la linea de los errores
+D 0x8043 0x80a2 linea_10 10 COLOR15,1,1:SCREEN2:DEFUSR0=&HDF59:DEFUSR1=&HDFBF:DEFUSR2=&HDFB5:DEFUSR3=&HDFA1:DEFUSR4=&HDF97:DEFUSR5=&HDFAB:DEFUSR6=&HDF79:DEFUSR7=&HDF8D:DEFUSR8=&HDF83:DEFUSR9=&HD956  ==> La pantalla y las diez USR, que son los puentes del listado dibuja
+D 0x80a2 0x80ca linea_25 25 PV%=0:A=USR0(&H700B):A=USR0(&H73F0):A=USR0(&HDFCD)  ==> Prepara la letra y los sitios, y borra el hueco del dibujo
+D 0x80ca 0x81b4 linea_30 30 A$="      DON QUIJOTE PARTE I"+CHR$(13):A$=USR1(A$):A$="        PROGRAMA:EGROJ"+CHR$(13):A$=USR1(A$):A$="   VERSION MSX:MARCOS JOURON"+CHR$(13):A$=USR1(A$):A$="    GRAFICOS:PABLO Y EGROJ"+CHR$(13):A$=USR1(A$):A$="COPYRIGHT DINAMIC SOFTWARE 1987"  ==> El titulo, linea a linea
+D 0x81b4 0x81ef linea_31 31 A$=A$+CHR$(13):A$=USR1(A$):FORN=1TO2000:IF INKEY$<>""THENN=2000:NEXTN:ELSE NEXTN  ==> Espera un rato o una tecla
+D 0x81ef 0x820d linea_32 32 POKE&HDADE,0:FORN=&HDADFTO&HDAFF:POKEN,0:NEXTN  ==> Borra las marcas y el hambre
+D 0x820d 0x8220 linea_33 33 A=USR0(&H753F):GOSUB7000  ==> Describe el sitio y lo dibuja
+D 0x8220 0x822a linea_35 35 GOSUB 90  ==> Apunta la linea 3 a la tabla del sitio
+D 0x822a 0x8234 linea_36 36 GOTO 5000  ==> Vuelta: primero lo que pasa solo
+D 0x8234 0x828c linea_37 37 A=USR0(&H712F):A=USR0(&H752A):FL%=&HDF55:VE%=PEEK(FL%):A=USR0(&H7531):N1%=PEEK(FL%):A=USR0(&H7538):AD%=PEEK(FL%)  ==> Lee una frase y saca el verbo (VE), la segunda palabra (N1) y la ultima (AD)
+D 0x828c 0x8296 linea_38 38 GOTO 3  ==> A la tabla del sitio
+D 0x8296 0x82a0 linea_39 39 GOTO 6000  ==> Nada del sitio vale: a las ordenes que valen en todas partes
+D 0x82a0 0x82a9 linea_40 40 GOTO36  ==> Otra orden
+D 0x82a9 0x82cb linea_70 70 A$="NOMBRE? ":A$=USR1(A$):B$=""  ==> Pide el nombre para grabar o cargar
+D 0x82cb 0x82f6 linea_71 71 A$=INKEY$:IF A$<>""THENIF ASC(A$)>13GOTO73:ELSEELSEGOTO71  ==> Espera una tecla
+D 0x82f6 0x8364 linea_72 72 IFASC(A$)=8ANDLEN(B$)>0THEN B$=LEFT$(B$,LEN(B$)-1):A$=CHR$(8)+" "+CHR$(8):A$=USR1(A$):GOTO71:ELSEIF ASC(A$)=13THENA$=USR1(A$):RETURN:ELSEGOTO71  ==> Borrar y RETURN
+D 0x8364 0x83a1 linea_73 73 IFLEN(B$)<6THENIFASC(A$)>31 AND ASC(A$)<123THENB$=B$+A$:A$=USR1(A$):GOTO71  ==> Hasta seis letras
+D 0x83a1 0x83aa linea_74 74 GOTO71  ==> Otra tecla
+D 0x83aa 0x83c3 linea_75 75 BSAVE"CAS:"+B$,&HDADF,&HDF54:RETURN  ==> Graba en la cinta las marcas, los sitios, lo que llevas y donde estas
+D 0x83c3 0x83d4 linea_76 76 BLOAD"CAS:"+B$:RETURN  ==> Carga una partida
+D 0x83d4 0x83f6 linea_77 77 POKE&HDF57,OB%:POKE&HDF58,RD%:A=USR0(&H7546):RETURN  ==> El objeto OB pasa al sitio RD
+D 0x83f6 0x8408 linea_80 80 POKE&HDF54,HA%:GOTO33  ==> Cambia de sitio
+D 0x8408 0x8441 linea_90 90 A%=PEEK(&HDF54):LI%=A%*100:GOSUB91:POKE&H8019,L%:POKE&H801A,H%:POKE&H8018,&HE:RETURN  ==> Escribe en la linea 3 el numero de linea del sitio (0x8018-0x801A)
+D 0x8441 0x8464 linea_91 91 H%=INT(LI%/256):L%=LI%-H%*256:RETURN  ==> Parte un numero en dos bytes
+D 0x8464 0x8499 linea_92 92 A=USR2(243):FORN=1TO900:IFINKEY$<>""THENN=900:NEXTN:GOTO25:ELSENEXTN:GOTO25  ==> Se acaba: <<pulsa una tecla>> y vuelta al titulo
+D 0x8499 0x84e3 linea_93 93 MR%=&HDADF:OF%=INT(M%/8):A%=M% AND &HF8:A%=M%-A%:M%=PEEK(MR%+OF%):M%=M%AND2^A%:RETURN  ==> M = la marca M
+D 0x84e3 0x8539 linea_94 94 MR%=&HDADF:OF%=INT(M%/8):A%=M% AND &HF8:A%=M%-A%:M%=PEEK(MR%+OF%):M%=M%OR2^A%:POKEMR%+OF%,M%:RETURN  ==> Pone la marca M
+D 0x8539 0x8594 linea_95 95 MR%=&HDADF:OF%=INT(M%/8):A%=M% AND &HF8:A%=M%-A%:M%=PEEK(MR%+OF%):M%=M%AND(255XOR2^A%):POKEMR%+OF%,M%:RETURN  ==> Quita la marca M
+D 0x8594 0x85ac linea_96 96 FORN=1TO300:A%=A%:NEXTN:RETURN  ==> Una pausa
+D 0x85ac 0x85c7 linea_97 97 A=USR5(OB%):H%=PEEK(&HDF55):RETURN  ==> H = si el objeto esta aqui
+D 0x85c7 0x85f6 linea_98 98 A=USR6(OB%):A%=0:IFPEEK(&HDF55)ORPEEK(&HDF56)THENA%=1:RETURN:ELSERETURN  ==> A = si el objeto esta aqui o lo llevas
+D 0x85f6 0x8618 linea_99 99 POKE&HDF56,0:A=USR8(OB%):C%=PEEK(&HDF56):RETURN  ==> C = si llevas el objeto
+D 0x8618 0x8642 linea_100 100 IFVE%=16 AND N1%=6 AND AD%=21THENA=USR2(5):GOTO36  ==> [La biblioteca] Si EXAMINAR y LIBROS y la ultima palabra es POLVORIENTOS: dice el mensaje 5 <<Son particulas de suciedad.>>
+D 0x8642 0x8661 linea_101 101 IFVE%=16ANDN1%=6THENA=USR2(6):GOTO36  ==> [La biblioteca] Si EXAMINAR y LIBROS: dice el mensaje 6 <<Se trata de un libro de caballerias.>>
+D 0x8661 0x8688 linea_102 102 IFVE%=16ANDN1%=22ORN1%=60THENA=USR2(7):GOTO36  ==> [La biblioteca] Si EXAMINAR y BIBLIOTECA o ESTANTERIA: dice el mensaje 7 <<Esta llena de libros.>>
+D 0x8688 0x86b7 linea_103 103 M%=8:GOSUB93:IFVE%=16ANDN1%=23ANDM%=0THENA=USR2(8):GOTO36  ==> [La biblioteca] Si EXAMINAR y PORTALON y no la marca 8 (la aventura ha empezado): dice el mensaje 8 <<Esta cerrada de una manera muy curiosa.>>
+D 0x86b7 0x86e3 linea_104 104 IF(VE%=18 OR VE%=42)ANDN1%=38THENA=USR2(12):GOTO92  ==> [La biblioteca] Si (ENTRAR o SALTAR) y VENTANA: dice el mensaje 12 <<Iluso a quien se le ocurre salir por la ventana!>>; se acaba la partida
+D 0x86e3 0x8706 linea_105 105 IFVE%=16 AND N1%=38THENA=USR2(11):GOTO36  ==> [La biblioteca] Si EXAMINAR y VENTANA: dice el mensaje 11 <<Puedes ver que te encuentras en el piso superior.>>
+D 0x8706 0x8753 linea_106 106 M%=8:GOSUB93:IF VE%=19 AND N1%=6 AND M%=0THENA=USR2(16):M%=8:GOSUB94:M%=4:GOSUB94:GOSUB96:GOTO36  ==> [La biblioteca] Si LEER y LIBROS y no la marca 8 (la aventura ha empezado): dice el mensaje 16 <<Empieza la aventura.>>; pone la marca 8 (la aventura ha empezado); pone la marca 4 (el libro leido (pista de Sancho)); espera
+D 0x8753 0x8777 linea_107 107 M%=8:GOSUB93:IFVE%=2 ANDM%THENHA%=2:GOTO80  ==> [La biblioteca] Si SUR y la marca 8 (la aventura ha empezado): va al sitio 2
+D 0x8777 0x8798 linea_108 108 IF VE%=2 AND M%=0 THENA=USR2(9):GOTO36  ==> [La biblioteca] Si SUR y no la marca 8 (la aventura ha empezado): dice el mensaje 9 <<No puedo ir hasta que empieze la aventura.>>
+D 0x8798 0x87c0 linea_109 109 IFVE%=20 AND N1%=23ANDM%=0THENA=USR2(10):GOTO36  ==> [La biblioteca] Si ABRIR y PORTALON y no la marca 8 (la aventura ha empezado): dice el mensaje 10 <<No se puede hacer sin hacer una accion previa.>>
+D 0x87c0 0x87c9 linea_110 110 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x87c9 0x87ea linea_200 200 IFVE%=16ANDN1%=26THENA=USR2(19):GOTO36  ==> [Tu habitacion] Si EXAMINAR y CAMA: dice el mensaje 19 <<Parece muy comoda.>>
+D 0x87ea 0x880b linea_201 201 IFVE%=18ANDN1%=26THENA=USR2(20):GOTO36  ==> [Tu habitacion] Si ENTRAR y CAMA: dice el mensaje 20 <<No son horas de hacer tonterias.>>
+D 0x880b 0x882c linea_202 202 IFVE%=24ANDN1%=26THENA=USR2(21):GOTO36  ==> [Tu habitacion] Si HACER y CAMA: dice el mensaje 21 <<Ya esta hecha.>>
+D 0x882c 0x884d linea_203 203 IFVE%=16ANDN1%=39THENA=USR2(23):GOTO36  ==> [Tu habitacion] Si EXAMINAR y SABANAS: dice el mensaje 23 <<Seria una pena deshacer la cama.>>
+D 0x884d 0x886e linea_204 204 IFVE%=16ANDN1%=32THENA=USR2(35):GOTO36  ==> [Tu habitacion] Si EXAMINAR y ALACENA: dice el mensaje 35 <<La puerta esta cerrada.>>
+D 0x886e 0x888e linea_205 205 IFVE%=7ANDN1%=39THENA=USR2(23):GOTO36  ==> [Tu habitacion] Si COGER y SABANAS: dice el mensaje 23 <<Seria una pena deshacer la cama.>>
+D 0x888e 0x88af linea_206 206 IFVE%=16ANDN1%=61THENA=USR2(22):GOTO36  ==> [Tu habitacion] Si EXAMINAR y CORTINAS: dice el mensaje 22 <<Son de seda.>>
+D 0x88af 0x88cf linea_207 207 IFVE%=7ANDN1%=61THENA=USR2(37):GOTO36  ==> [Tu habitacion] Si COGER y CORTINAS: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x88cf 0x88e5 linea_208 208 IFVE%=1THENHA%=1:GOTO80  ==> [Tu habitacion] Si NORTE: va al sitio 1
+D 0x88e5 0x88fb linea_209 209 IFVE%=6THENHA%=5:GOTO80  ==> [Tu habitacion] Si BAJAR: va al sitio 5
+D 0x88fb 0x8904 linea_210 210 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x8904 0x8951 linea_300 300 M%=10:GOSUB93:IFVE%=16ANDN1%=34ANDM%=0THENOB%=7:RD%=3:GOSUB77:A=USR2(24):M%=10:GOSUB94:GOTO36  ==> [El baul] Si EXAMINAR y BAUL y no la marca 10 (el baul visto): UNA ARMADURA pasa a el sitio 3; dice el mensaje 24 <<Entra las muchas anticuallas destaca una armadura.>>; pone la marca 10 (el baul visto)
+D 0x8951 0x8980 linea_301 301 M%=10:GOSUB93:IFVE%=16ANDN1%=34ANDM%THENA=USR2(25):GOTO36  ==> [El baul] Si EXAMINAR y BAUL y la marca 10 (el baul visto): dice el mensaje 25 <<No hay nada mas de interes.>>
+D 0x8980 0x89a0 linea_302 302 IFVE%=7ANDN1%=34THENA=USR2(26):GOTO36  ==> [El baul] Si COGER y BAUL: dice el mensaje 26 <<Lo levantas del suelo pero pesa demasiado y lo vuelves a dejar.>>
+D 0x89a0 0x89c1 linea_303 303 IFVE%=16ANDN1%=25THENA=USR2(27):GOTO36  ==> [El baul] Si EXAMINAR y BOSQUE: dice el mensaje 27 <<Esta demasiado oscuro para ver .>>
+D 0x89c1 0x89d7 linea_304 304 IFVE%=2THENHA%=4:GOTO80  ==> [El baul] Si SUR: va al sitio 4
+D 0x89d7 0x89e0 linea_305 305 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x89e0 0x8a11 linea_400 400 M%=11:GOSUB93:IFVE%=16ANDN1%=32ANDM%=0THENA=USR2(28):GOTO36  ==> [La cocina] Si EXAMINAR y ALACENA y no la marca 11 (la alacena abierta): dice el mensaje 28 <<Oyes unos ruidos en su interior.>>
+D 0x8a11 0x8a7e linea_401 401 M%=12:GOSUB93:M1%=M%:M%=11:GOSUB93:IFVE%=16ANDN1%=32ANDM%ANDM1%=0THENM%=12:GOSUB94:M%=5:GOSUB94:OB%=8:RD%=4:GOSUB77:A=USR2(29):GOTO36  ==> [La cocina] Si EXAMINAR y ALACENA y la marca 11 (la alacena abierta) y no la marca 12 (la llave ha salido): pone la marca 12 (la llave ha salido); pone la marca 5 (la llave vista (pista)); UNA LLAVE pasa a el sitio 4; dice el mensaje 29 <<Hay una llave.>>
+D 0x8a7e 0x8aad linea_402 402 M%=11:GOSUB93:IFVE%=20ANDN1%=32ANDM%THENA=USR2(30):GOTO36  ==> [La cocina] Si ABRIR y ALACENA y la marca 11 (la alacena abierta): dice el mensaje 30 <<Ya lo has abierto antes.>>
+D 0x8aad 0x8af5 linea_403 403 M%=9:GOSUB93:M1%=M%:M%=11:GOSUB93:IFVE%=20ANDN1%=32ANDM%=0ANDM1%=0THENA=USR2(31):GOTO92  ==> [La cocina] Si ABRIR y ALACENA y no la marca 11 (la alacena abierta) y no la marca 9 (con la armadura puesta): dice el mensaje 31 <<Una rata salta y te muerde. Estas muerto.>>; se acaba la partida
+D 0x8af5 0x8b47 linea_404 404 M%=10:GOSUB93:M1%=M%:M%=11:GOSUB93:IFVE%=20ANDN1%=32ANDM%=0ANDM1%THENM%=11:GOSUB94:A=USR2(32):GOTO36  ==> [La cocina] Si ABRIR y ALACENA y no la marca 11 (la alacena abierta) y la marca 10 (el baul visto): pone la marca 11 (la alacena abierta); dice el mensaje 32 <<Una rata salta y te intenta morder pero gracias a la armadura lo unico que consigue es romperse los dientes.>>
+D 0x8b47 0x8b76 linea_405 405 OB%=8:GOSUB97:IFVE%=16ANDN1%=32ANDH%THENA=USR2(29):GOTO36  ==> [La cocina] Si EXAMINAR y ALACENA y aqui hay UNA LLAVE: dice el mensaje 29 <<Hay una llave.>>
+D 0x8b76 0x8b97 linea_406 406 IFVE%=16ANDN1%=33THENA=USR2(33):GOTO36  ==> [La cocina] Si EXAMINAR y CHIMENEA: dice el mensaje 33 <<Metes la cabeza en la chimenea y lo unico que ves es el ollin que te cae en la cara.>>
+D 0x8b97 0x8bb8 linea_407 407 IFVE%=16ANDN1%=30THENA=USR2(34):GOTO36  ==> [La cocina] Si EXAMINAR y PARED: dice el mensaje 34 <<Hay un agujero para una rata.>>
+D 0x8bb8 0x8bce linea_408 408 IFVE%=1THENHA%=3:GOTO80  ==> [La cocina] Si NORTE: va al sitio 3
+D 0x8bce 0x8be4 linea_409 409 IFVE%=2THENHA%=5:GOTO80  ==> [La cocina] Si SUR: va al sitio 5
+D 0x8be4 0x8bed linea_410 410 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x8bed 0x8c0e linea_500 500 IFVE%=16ANDN1%=24THENA=USR2(44):GOTO36  ==> [El zaguan] Si EXAMINAR y ESCALERA: dice el mensaje 44 <<Esta formada por escalones de 2'5 m.>>
+D 0x8c0e 0x8c5a linea_501 501 M%=15:GOSUB93:IFVE%=16ANDN1%=9ANDM%=0THENA=USR2(45):OB%=9:RD%=5:GOSUB77:M%=255:GOSUB94:GOTO36  ==> [El zaguan] Si EXAMINAR y ESCALONES y no la marca 15 (el tablon cogido): dice el mensaje 45 <<El cuarto esta suelto.>>; UN TABLON pasa a el sitio 5; pone la marca 255 (el escalon visto)
+D 0x8c5a 0x8cb8 linea_502 502 M%=255:GOSUB93:M1%=M%:M%=15:GOSUB93:IF(VE%=7 ANDN1%=9)AND M%=0 AND M1%THENA=USR3(9):A=USR2(46):M%=15:GOSUB94:GOTO36  ==> [El zaguan] Si (COGER y ESCALONES) y no la marca 15 (el tablon cogido) y la marca 255 (el escalon visto): coge UN TABLON; dice el mensaje 46 <<Ahora la escalera tiene un escalon menos.>>; pone la marca 15 (el tablon cogido)
+D 0x8cb8 0x8cd8 linea_503 503 IFVE%=16ANDN1%=9THENA=USR2(46):GOTO36  ==> [El zaguan] Si EXAMINAR y ESCALONES: dice el mensaje 46 <<Ahora la escalera tiene un escalon menos.>>
+D 0x8cd8 0x8cf9 linea_504 504 IFVE%=16ANDN1%=62THENA=USR2(43):GOTO36  ==> [El zaguan] Si EXAMINAR y BARANDILLA: dice el mensaje 43 <<Es de madera de pino.>>
+D 0x8cf9 0x8d0f linea_505 505 IFVE%=1THENHA%=4:GOTO80  ==> [El zaguan] Si NORTE: va al sitio 4
+D 0x8d0f 0x8d25 linea_506 506 IFVE%=3THENHA%=6:GOTO80  ==> [El zaguan] Si ESTE: va al sitio 6
+D 0x8d25 0x8d3b linea_507 507 IFVE%=5THENHA%=2:GOTO80  ==> [El zaguan] Si ARRIBA: va al sitio 2
+D 0x8d3b 0x8d51 linea_508 508 IFVE%=2THENHA%=7:GOTO80  ==> [El zaguan] Si SUR: va al sitio 7
+D 0x8d51 0x8d5a linea_509 509 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x8d5a 0x8d83 linea_600 600 M%=14:GOSUB93:IFVE%=3ANDM%=0THENA=USR2(35):GOTO36  ==> [El portalon] Si ESTE y no la marca 14 (el porton abierto): dice el mensaje 35 <<La puerta esta cerrada.>>
+D 0x8d83 0x8da8 linea_601 601 M%=14:GOSUB93:IFVE%=3ANDM%THENHA%=32:GOTO80  ==> [El portalon] Si ESTE y la marca 14 (el porton abierto): va al sitio 32
+D 0x8da8 0x8dc9 linea_602 602 IFVE%=16ANDN1%=49THENA=USR2(36):GOTO36  ==> [El portalon] Si EXAMINAR y CANDELABRO: dice el mensaje 36 <<Da mucha luz.>>
+D 0x8dc9 0x8de9 linea_603 603 IFVE%=7ANDN1%=49THENA=USR2(37):GOTO36  ==> [El portalon] Si COGER y CANDELABRO: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x8de9 0x8e33 linea_604 604 M%=14:GOSUB93:OB%=8:GOSUB98:IFVE%=20ANDN1%=23ANDM%=0ANDA%THENA=USR2(38):M%=14:GOSUB94:GOTO36  ==> [El portalon] Si ABRIR y PORTALON y no la marca 14 (el porton abierto) y tienes o ves UNA LLAVE: dice el mensaje 38 <<Abres la puerta.>>; pone la marca 14 (el porton abierto)
+D 0x8e33 0x8e62 linea_605 605 M%=14:GOSUB93:IFVE%=20ANDN1%=23ANDM%THENA=USR2(30):GOTO36  ==> [El portalon] Si ABRIR y PORTALON y la marca 14 (el porton abierto): dice el mensaje 30 <<Ya lo has abierto antes.>>
+D 0x8e62 0x8e98 linea_606 606 OB%=8:GOSUB98:IFVE%=20ANDN1%=23ANDM%=0ANDA%=0THENA=USR2(39):GOTO36  ==> [El portalon] Si ABRIR y PORTALON y no la marca 14 (el porton abierto) y no tienes o ves UNA LLAVE: dice el mensaje 39 <<Necesitas algun instrumento.>>
+D 0x8e98 0x8eae linea_607 607 IFVE%=4THENHA%=5:GOTO80  ==> [El portalon] Si OESTE: va al sitio 5
+D 0x8eae 0x8eb7 linea_608 608 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x8eb7 0x8f05 linea_700 700 M%=13:GOSUB93:IFVE%=16ANDN1%=30ANDM%=0THENM%=13:GOSUB94:A=USR2(40):OB%=10:RD%=7:GOSUB77:GOTO36  ==> [El comedor] Si EXAMINAR y PARED y no la marca 13 (la espada ha salido): pone la marca 13 (la espada ha salido); dice el mensaje 40 <<Una espada y un escudo cuelgan de la pared.>>; UNA ESPADA pasa a el sitio 7
+D 0x8f05 0x8f34 linea_701 701 M%=13:GOSUB93:IFVE%=16ANDN1%=30ANDM%THENA=USR2(41):GOTO36  ==> [El comedor] Si EXAMINAR y PARED y la marca 13 (la espada ha salido): dice el mensaje 41 <<Un escudo cuelga de la pared.>>
+D 0x8f34 0x8f55 linea_702 702 IFVE%=16ANDN1%=40THENA=USR2(42):GOTO36  ==> [El comedor] Si EXAMINAR y ESCUDO: dice el mensaje 42 <<Es un escudo del siglo XII.>>
+D 0x8f55 0x8f76 linea_703 703 IFVE%=16ANDN1%=29THENA=USR2(43):GOTO36  ==> [El comedor] Si EXAMINAR y MESA: dice el mensaje 43 <<Es de madera de pino.>>
+D 0x8f76 0x8f96 linea_704 704 IFVE%=7ANDN1%=40THENA=USR2(37):GOTO36  ==> [El comedor] Si COGER y ESCUDO: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x8f96 0x8fac linea_705 705 IFVE%=1THENHA%=5:GOTO80  ==> [El comedor] Si NORTE: va al sitio 5
+D 0x8fac 0x8fb5 linea_706 706 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x8fb5 0x8fd6 linea_800 800 IFVE%=16ANDN1%=26THENA=USR2(19):GOTO36  ==> [Dormitorio de la venta] Si EXAMINAR y CAMA: dice el mensaje 19 <<Parece muy comoda.>>
+D 0x8fd6 0x8ff7 linea_801 801 IFVE%=16ANDN1%=61THENA=USR2(22):GOTO36  ==> [Dormitorio de la venta] Si EXAMINAR y CORTINAS: dice el mensaje 22 <<Son de seda.>>
+D 0x8ff7 0x900d linea_802 802 IFVE%=2THENHA%=9:GOTO80  ==> [Dormitorio de la venta] Si SUR: va al sitio 9
+D 0x900d 0x9016 linea_803 803 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9016 0x9049 linea_900 900 M%=26:GOSUB93:IFVE%=2ANDM%THENA=USR2(121):GOSUB96:HA%=10:GOTO80  ==> [Pasillo de la antorcha] Si SUR y la marca 26 (la cerradura arreglada): dice el mensaje 121 <<Anochece.>>; espera; va al sitio 10
+D 0x9049 0x9067 linea_901 901 IFVE%=2ANDM%=0THENA=USR2(35):GOTO36  ==> [Pasillo de la antorcha] Si SUR y no la marca 26 (la cerradura arreglada): dice el mensaje 35 <<La puerta esta cerrada.>>
+D 0x9067 0x9098 linea_902 902 M%=26:GOSUB93:IFVE%=20ANDN1%=23ANDM%=0THENA=USR2(89):GOTO36  ==> [Pasillo de la antorcha] Si ABRIR y PORTALON y no la marca 26 (la cerradura arreglada): dice el mensaje 89 <<Tiene la cerradura estropeada.>>
+D 0x9098 0x90be linea_903 903 IFVE%=16ANDN1%=53ANDM%=0THENA=USR2(90):GOTO36  ==> [Pasillo de la antorcha] Si EXAMINAR y CERRADURA y no la marca 26 (la cerradura arreglada): dice el mensaje 90 <<Quizas se arregle de un buen golpe.>>
+D 0x90be 0x9109 linea_904 904 M%=26:GOSUB93:OB%=13:GOSUB98:IFVE%=36AND(N1%=23ORN1%=53)ANDM%=0ANDA%=0THENA=USR2(39):GOTO36  ==> [Pasillo de la antorcha] Si ARREGLAR y (PORTALON o CERRADURA) y no la marca 26 (la cerradura arreglada) y no tienes o ves UN MARTILLO: dice el mensaje 39 <<Necesitas algun instrumento.>>
+D 0x9109 0x9146 linea_905 905 IFVE%=36AND(N1%=23ORN1%=53)ANDM%=0ANDA%THENM%=26:GOSUB94:A=USR2(38):GOTO36  ==> [Pasillo de la antorcha] Si ARREGLAR y (PORTALON o CERRADURA) y no la marca 26 (la cerradura arreglada) y tienes o ves UN MARTILLO: pone la marca 26 (la cerradura arreglada); dice el mensaje 38 <<Abres la puerta.>>
+D 0x9146 0x917e linea_906 906 M%=26:GOSUB93:IFVE%=36AND(N1%=23ORN1%=53)ANDM%THENA=USR2(38):GOTO36  ==> [Pasillo de la antorcha] Si ARREGLAR y (PORTALON o CERRADURA) y la marca 26 (la cerradura arreglada): dice el mensaje 38 <<Abres la puerta.>>
+D 0x917e 0x919f linea_907 907 IFVE%=16ANDN1%=73THENA=USR2(36):GOTO36  ==> [Pasillo de la antorcha] Si EXAMINAR y ANTORCHA: dice el mensaje 36 <<Da mucha luz.>>
+D 0x919f 0x91bf linea_908 908 IFVE%=7ANDN1%=73THENA=USR2(37):GOTO36  ==> [Pasillo de la antorcha] Si COGER y ANTORCHA: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x91bf 0x91d5 linea_909 909 IFVE%=1THENHA%=8:GOTO80  ==> [Pasillo de la antorcha] Si NORTE: va al sitio 8
+D 0x91d5 0x91ec linea_910 910 IFVE%=3THENHA%=12:GOTO80  ==> [Pasillo de la antorcha] Si ESTE: va al sitio 12
+D 0x91ec 0x91f5 linea_911 911 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x91f5 0x920f linea_1000 1000 IFVE%=16THENA=USR2(251):GOTO36  ==> [El patio] Si EXAMINAR: dice el mensaje 251 <<Esta muy oscuro. No puedo ver.>>
+D 0x920f 0x927b linea_1001 1001 M%=23:GOSUB93:OB%=10:GOSUB98:A1%=A%:OB%=12:GOSUB98:IFVE%=28ANDN1%=10ANDM%=0ANDA%ANDA1%THENM%=6:GOSUB94:M%=23:GOSUB94:A=USR2(91):GOTO36  ==> [El patio] Si VELAR y ARMAS y no la marca 23 (armado caballero) y tienes o ves UNA VELA y tienes o ves UNA ESPADA: pone la marca 6 (armado caballero (pista)); pone la marca 23 (armado caballero); dice el mensaje 91 <<Ya eres todo un caballero.>>
+D 0x927b 0x92a3 linea_1002 1002 M%=23:GOSUB93:IFVE%=28ANDM%THENA=USR2(92):GOTO36  ==> [El patio] Si VELAR y la marca 23 (armado caballero): dice el mensaje 92 <<Ya lo has hecho antes.>>
+D 0x92a3 0x92db linea_1003 1003 IFVE%=28ANDN1%=10ANDM%=0ANDA1%ANDA%=0THENA=USR2(93):A=USR2(94):GOTO92  ==> [El patio] Si VELAR y ARMAS y no la marca 23 (armado caballero) y tienes o ves UNA ESPADA y no A% (la linea 93 lo acaba de dejar en 7): dice el mensaje 93 <<Intentas velar las armas pero te entra un gran cansancio y te quedas dormido.>>; dice el mensaje 94 <<Un buen caballero no se puede quedar dormido.>>; se acaba la partida
+D 0x92db 0x92f5 linea_1004 1004 IFVE%=27THENA=USR2(94):GOTO92  ==> [El patio] Si DORMIR: dice el mensaje 94 <<Un buen caballero no se puede quedar dormido.>>; se acaba la partida
+D 0x92f5 0x9324 linea_1005 1005 IFVE%=28ANDN1%=10ANDM%=0ANDA1%=0ANDA%THENA=USR2(95):GOTO36  ==> [El patio] Si VELAR y ARMAS y no la marca 23 (armado caballero) y no tienes o ves UNA ESPADA y A% (la linea 93 lo acaba de dejar en 7): dice el mensaje 95 <<No tengo armas para velar.>>
+D 0x9324 0x9348 linea_1006 1006 IFVE%=1THENA=USR2(122):GOSUB96:HA%=9:GOTO80  ==> [El patio] Si NORTE: dice el mensaje 122 <<Amanece.>>; espera; va al sitio 9
+D 0x9348 0x9351 linea_1007 1007 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9351 0x9372 linea_1200 1200 IFVE%=16ANDN1%=49THENA=USR2(36):GOTO36  ==> [Recibidor de la venta] Si EXAMINAR y CANDELABRO: dice el mensaje 36 <<Da mucha luz.>>
+D 0x9372 0x9392 linea_1201 1201 IFVE%=7ANDN1%=49THENA=USR2(37):GOTO36  ==> [Recibidor de la venta] Si COGER y CANDELABRO: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x9392 0x93a9 linea_1202 1202 IFVE%=2THENHA%=13:GOTO80  ==> [Recibidor de la venta] Si SUR: va al sitio 13
+D 0x93a9 0x93c0 linea_1203 1203 IFVE%=3THENHA%=26:GOTO80  ==> [Recibidor de la venta] Si ESTE: va al sitio 26
+D 0x93c0 0x93d6 linea_1204 1204 IFVE%=4THENHA%=9:GOTO80  ==> [Recibidor de la venta] Si OESTE: va al sitio 9
+D 0x93d6 0x93df linea_1205 1205 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x93df 0x9400 linea_1300 1300 IFVE%=16ANDN1%=29THENA=USR2(43):GOTO36  ==> [Comedor de la venta] Si EXAMINAR y MESA: dice el mensaje 43 <<Es de madera de pino.>>
+D 0x9400 0x9417 linea_1301 1301 IFVE%=1THENHA%=12:GOTO80  ==> [Comedor de la venta] Si NORTE: va al sitio 12
+D 0x9417 0x9420 linea_1302 1302 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9420 0x9441 linea_1400 1400 IFVE%=16ANDN1%=26THENA=USR2(19):GOTO36  ==> [Dormitorio de la posada] Si EXAMINAR y CAMA: dice el mensaje 19 <<Parece muy comoda.>>
+D 0x9441 0x9462 linea_1401 1401 IFVE%=16ANDN1%=61THENA=USR2(22):GOTO36  ==> [Dormitorio de la posada] Si EXAMINAR y CORTINAS: dice el mensaje 22 <<Son de seda.>>
+D 0x9462 0x9483 linea_1402 1402 IFVE%=16ANDN1%=40THENA=USR2(42):GOTO36  ==> [Dormitorio de la posada] Si EXAMINAR y ESCUDO: dice el mensaje 42 <<Es un escudo del siglo XII.>>
+D 0x9483 0x94ac linea_1403 1403 IFVE%=7AND(N1%=40ORN1%=74)THENA=USR2(37):GOTO36  ==> [Dormitorio de la posada] Si COGER y (ESCUDO o HACHA): dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x94ac 0x94c3 linea_1404 1404 IFVE%=3THENHA%=15:GOTO80  ==> [Dormitorio de la posada] Si ESTE: va al sitio 15
+D 0x94c3 0x94cc linea_1405 1405 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x94cc 0x94ed linea_1500 1500 IFVE%=16ANDN1%=73THENA=USR2(36):GOTO36  ==> [El rellano] Si EXAMINAR y ANTORCHA: dice el mensaje 36 <<Da mucha luz.>>
+D 0x94ed 0x950d linea_1501 1501 IFVE%=7ANDN1%=73THENA=USR2(37):GOTO36  ==> [El rellano] Si COGER y ANTORCHA: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x950d 0x9524 linea_1502 1502 IFVE%=6THENHA%=17:GOTO80  ==> [El rellano] Si BAJAR: va al sitio 17
+D 0x9524 0x953b linea_1503 1503 IFVE%=3THENHA%=16:GOTO80  ==> [El rellano] Si ESTE: va al sitio 16
+D 0x953b 0x9552 linea_1504 1504 IFVE%=4THENHA%=14:GOTO80  ==> [El rellano] Si OESTE: va al sitio 14
+D 0x9552 0x955b linea_1505 1505 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x955b 0x95b9 linea_1600 1600 M%=22:GOSUB93:M1%=M%:M%=23:GOSUB93:OB%=11:GOSUB98:IFVE%=23ANDN1%=50ANDA%ANDM1%=0THENM%=22:GOSUB94:A=USR2(70):GOTO36  ==> [La bodega] Si LUCHAR y ODRES y tienes o ves UNA BOTELLA y no la marca 22 (la botella llena): pone la marca 22 (la botella llena); dice el mensaje 70 <<Has llenado la botella.>>
+D 0x95b9 0x95da linea_1601 1601 IFVE%=16ANDN1%=50THENA=USR2(71):GOTO36  ==> [La bodega] Si EXAMINAR y ODRES: dice el mensaje 71 <<Son de vino.>>
+D 0x95da 0x95fb linea_1602 1602 IFVE%=16ANDN1%=51THENA=USR2(72):GOTO36  ==> [La bodega] Si EXAMINAR y VINO: dice el mensaje 72 <<Rioja de antigua cosecha.>>
+D 0x95fb 0x961c linea_1603 1603 IFVE%=26ANDN1%=51THENA=USR2(73):GOTO36  ==> [La bodega] Si BEBER y VINO: dice el mensaje 73 <<Te podrias emborrachar>>
+D 0x961c 0x965c linea_1604 1604 M%=23:GOSUB93:OB%=11:GOSUB98:IFVE%=23ANDN1%=50ANDM%ANDA%=0THENA=USR2(74):GOTO36  ==> [La bodega] Si LUCHAR y ODRES y la marca 23 (armado caballero) y no tienes o ves UNA BOTELLA: dice el mensaje 74 <<El vino se esparce por la habitacion ya que no tienes ningun recipiente.>>
+D 0x965c 0x967d linea_1605 1605 IFVE%=22ANDN1%=50THENA=USR2(75):GOTO36  ==> [La bodega] Si ROMPER y ODRES: dice el mensaje 75 <<Piensa que tu crees que son bandidos.>>
+D 0x967d 0x9694 linea_1606 1606 IFVE%=4THENHA%=15:GOTO80  ==> [La bodega] Si OESTE: va al sitio 15
+D 0x9694 0x969d linea_1607 1607 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x969d 0x96ce linea_1700 1700 M%=21:GOSUB93:IFVE%=16ANDN1%=49ANDM%=0THENA=USR2(67):GOTO36  ==> [La escalera] Si EXAMINAR y CANDELABRO y no la marca 21 (la vela cogida): dice el mensaje 67 <<Una de sus velas esta suelta.>>
+D 0x96ce 0x971a linea_1701 1701 IFVE%=7ANDN1%=12ANDM%=0THENOB%=12:RD%=17:GOSUB77:M%=21:GOSUB94:A=USR3(12):A=USR2(254):GOTO36  ==> [La escalera] Si COGER y VELA y no la marca 21 (la vela cogida): UNA VELA pasa a el sitio 17; pone la marca 21 (la vela cogida); coge UNA VELA; dice el mensaje 254 <<Muy bien.>>
+D 0x971a 0x973a linea_1702 1702 IFVE%=7ANDN1%=49THENA=USR2(37):GOTO36  ==> [La escalera] Si COGER y CANDELABRO: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x973a 0x975b linea_1704 1704 IFVE%=16ANDN1%=12THENA=USR2(36):GOTO36  ==> [La escalera] Si EXAMINAR y VELA: dice el mensaje 36 <<Da mucha luz.>>
+D 0x975b 0x977c linea_1705 1705 IFVE%=16ANDN1%=24THENA=USR2(106):GOTO36  ==> [La escalera] Si EXAMINAR y ESCALERA: dice el mensaje 106 <<Conduce al piso superior.>>
+D 0x977c 0x9793 linea_1706 1706 IFVE%=2THENHA%=18:GOTO80  ==> [La escalera] Si SUR: va al sitio 18
+D 0x9793 0x97aa linea_1707 1707 IFVE%=5THENHA%=15:GOTO80  ==> [La escalera] Si ARRIBA: va al sitio 15
+D 0x97aa 0x97b3 linea_1708 1708 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x97b3 0x97d4 linea_1800 1800 IFVE%=16ANDN1%=49THENA=USR2(36):GOTO36  ==> [Recibidor de la posada] Si EXAMINAR y CANDELABRO: dice el mensaje 36 <<Da mucha luz.>>
+D 0x97d4 0x97f4 linea_1801 1801 IFVE%=7ANDN1%=49THENA=USR2(37):GOTO36  ==> [Recibidor de la posada] Si COGER y CANDELABRO: dice el mensaje 37 <<Es parte de la decoracion.>>
+D 0x97f4 0x980b linea_1802 1802 IFVE%=4THENHA%=41:GOTO80  ==> [Recibidor de la posada] Si OESTE: va al sitio 41
+D 0x980b 0x9822 linea_1803 1803 IFVE%=1THENHA%=17:GOTO80  ==> [Recibidor de la posada] Si NORTE: va al sitio 17
+D 0x9822 0x982b linea_1804 1804 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x982b 0x9842 linea_2100 2100 IFVE%=3THENHA%=22:GOTO80  ==> [Detras del muro] Si ESTE: va al sitio 22
+D 0x9842 0x985c linea_2101 2101 IFVE%=2THENHA=USR7(80):GOTO92  ==> [Detras del muro] Si SUR: dice la descripcion del sitio 80; se acaba la partida
+D 0x985c 0x9865 linea_2102 2102 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9865 0x9886 linea_2200 2200 IFVE%=16ANDN1%=43THENA=USR2(13):GOTO36  ==> [El muro] Si EXAMINAR y MURO: dice el mensaje 13 <<La pared es de piedra.>>
+D 0x9886 0x98a7 linea_2201 2201 IFVE%=30ANDN1%=43THENA=USR2(13):GOTO36  ==> [El muro] Si ATRAVESAR y MURO: dice el mensaje 13 <<La pared es de piedra.>>
+D 0x98a7 0x98fb linea_2202 2202 M%=150:GOSUB93:OB%=15:GOSUB98:GOSUB99:IFVE%=5ANDN1%=15ANDA%ANDC%=0ANDM%=0THENA=USR2(53):M%=150:GOSUB94:GOTO36  ==> [El muro] Si ARRIBA y PEDRUSCO y tienes o ves UN PEDRUSCO y no llevas UN PEDRUSCO y no la marca 150 (subido al pedrusco): dice el mensaje 53 <<Subes a la piedra.>>; pone la marca 150 (subido al pedrusco)
+D 0x98fb 0x9929 linea_2203 2203 M%=150:GOSUB93:IFVE%=5ANDN1%=15ANDM%THENA=USR2(54):GOTO36  ==> [El muro] Si ARRIBA y PEDRUSCO y la marca 150 (subido al pedrusco): dice el mensaje 54 <<Ya estas subido.>>
+D 0x9929 0x9956 linea_2204 2204 IFVE%=35ANDN1%=43ANDM%THENM%=150:GOSUB95:HA%=21:GOTO80  ==> [El muro] Si ESCALAR y MURO y la marca 150 (subido al pedrusco): quita la marca 150 (subido al pedrusco); va al sitio 21
+D 0x9956 0x9987 linea_2205 2205 M%=150:GOSUB93:IFVE%=35ANDN1%=43ANDM%=0THENA=USR2(56):GOTO36  ==> [El muro] Si ESCALAR y MURO y no la marca 150 (subido al pedrusco): dice el mensaje 56 <<Es demasiado alto.>>
+D 0x9987 0x99ac linea_2206 2206 IFVE%=3ANDM%THENM%=150:GOSUB95:HA%=41:GOTO80  ==> [El muro] Si ESTE y la marca 150 (subido al pedrusco): quita la marca 150 (subido al pedrusco); va al sitio 41
+D 0x99ac 0x99c3 linea_2207 2207 IFVE%=3THENHA%=41:GOTO80  ==> [El muro] Si ESTE: va al sitio 41
+D 0x99c3 0x9a04 linea_2208 2208 M%=150:GOSUB93:OB%=15:GOSUB98:IFVE%=5ANDN1%=42ANDA%=0ANDM%=0THENA=USR2(55):GOTO36  ==> [El muro] Si ARRIBA y PIEDRAS y no tienes o ves UN PEDRUSCO y no la marca 150 (subido al pedrusco): dice el mensaje 55 <<No esta aqui.>>
+D 0x9a04 0x9a1d linea_2209 2209 IFVE%=2THENA=USR7(80):GOTO92  ==> [El muro] Si SUR: dice la descripcion del sitio 80; se acaba la partida
+D 0x9a1d 0x9a26 linea_2210 2210 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9a26 0x9a3d linea_2500 2500 IFVE%=4THENHA%=26:GOTO80  ==> [La Mancha] Si OESTE: va al sitio 26
+D 0x9a3d 0x9a54 linea_2501 2501 IFVE%=1THENHA%=34:GOTO80  ==> [La Mancha] Si NORTE: va al sitio 34
+D 0x9a54 0x9a5d linea_2502 2502 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9a5d 0x9a74 linea_2600 2600 IFVE%=4THENHA%=12:GOTO80  ==> [La venta] Si OESTE: va al sitio 12
+D 0x9a74 0x9a8b linea_2601 2601 IFVE%=3THENHA%=25:GOTO80  ==> [La venta] Si ESTE: va al sitio 25
+D 0x9a8b 0x9aa2 linea_2602 2602 IFVE%=2THENHA%=27:GOTO80  ==> [La venta] Si SUR: va al sitio 27
+D 0x9aa2 0x9aab linea_2603 2603 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9aab 0x9ada linea_2700 2700 M%=24:GOSUB93:IFVE%=23ANDN1%=52ANDM%THENA=USR2(85):GOTO92  ==> [Las ovejas] Si LUCHAR y OVEJAS y la marca 24 (las ovejas se han apartado): dice el mensaje 85 <<El pastor se enfada y te apalea.>>; se acaba la partida
+D 0x9ada 0x9b0b linea_2701 2701 IFVE%=23ANDN1%=52ANDM%=0THENA=USR2(84):M%=24:GOSUB94:GOTO36  ==> [Las ovejas] Si LUCHAR y OVEJAS y no la marca 24 (las ovejas se han apartado): dice el mensaje 84 <<Las ovejas se apartan.>>; pone la marca 24 (las ovejas se han apartado)
+D 0x9b0b 0x9b2c linea_2702 2702 IFVE%=50ANDN1%=52THENA=USR2(86):GOTO36  ==> [Las ovejas] Si APARTAR y OVEJAS: dice el mensaje 86 <<Tu piensas que es un ejercito.>>
+D 0x9b2c 0x9b64 linea_2703 2703 M%=24:GOSUB93:OB%=11:GOSUB98:IFVE%=3ANDM%ANDA%=0THENA=USR2(87):GOTO36  ==> [Las ovejas] Si ESTE y la marca 24 (las ovejas se han apartado) y no tienes o ves UNA BOTELLA: dice el mensaje 87 <<Ahora solo te queda venir con un objeto que puedas necesitar mas adelante.>>
+D 0x9b64 0x9b83 linea_2704 2704 IFVE%=3ANDM%ANDA%THENA=USR2(83):GOTO92  ==> [Las ovejas] Si ESTE y la marca 24 (las ovejas se han apartado) y tienes o ves UNA BOTELLA: dice el mensaje 83 <<Has acabado la primera parte. La frase clave es:"EL BALSAMO DE FIERABRAS".>>; se acaba la partida
+D 0x9b83 0x9ba4 linea_2705 2705 IFVE%=16ANDN1%=52THENA=USR2(88):GOTO36  ==> [Las ovejas] Si EXAMINAR y OVEJAS: dice el mensaje 88 <<Pura lana virgen.>>
+D 0x9ba4 0x9bbb linea_2706 2706 IFVE%=1THENHA%=26:GOTO80  ==> [Las ovejas] Si NORTE: va al sitio 26
+D 0x9bbb 0x9bc4 linea_2707 2707 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9bc4 0x9be5 linea_3100 3100 IFVE%=16ANDN1%=63THENA=USR2(98):GOTO36  ==> [El arco] Si EXAMINAR y ARCO: dice el mensaje 98 <<Es el limite del pueblo.>>
+D 0x9be5 0x9bfc linea_3101 3101 IFVE%=3THENHA%=44:GOTO80  ==> [El arco] Si ESTE: va al sitio 44
+D 0x9bfc 0x9c13 linea_3102 3102 IFVE%=4THENHA%=32:GOTO80  ==> [El arco] Si OESTE: va al sitio 32
+D 0x9c13 0x9c1c linea_3103 3103 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9c1c 0x9c46 linea_3200 3200 IF(VE%=16ORVE%=19)ANDN1%=41THENA=USR2(47):GOTO36  ==> [Argamasilla: el bando] Si (EXAMINAR o LEER) y BANDO: dice el mensaje 47 <<si cabllero te quieres armar las armas tendras que velar en una posada de este lugar desde la cual la Luna veras>>
+D 0x9c46 0x9c67 linea_3201 3201 IFVE%=16ANDN1%=42THENA=USR2(48):GOTO36  ==> [Argamasilla: el bando] Si EXAMINAR y PIEDRAS: dice el mensaje 48 <<Son de diferentes medidas.>>
+D 0x9c67 0x9c88 linea_3202 3202 IFVE%=16ANDN1%=23THENA=USR2(97):GOTO36  ==> [Argamasilla: el bando] Si EXAMINAR y PORTALON: dice el mensaje 97 <<Es la puerta de tu casa.>>
+D 0x9c88 0x9c9e linea_3203 3203 IFVE%=4THENHA%=6:GOTO80  ==> [Argamasilla: el bando] Si OESTE: va al sitio 6
+D 0x9c9e 0x9cb5 linea_3204 3204 IFVE%=2THENHA%=33:GOTO80  ==> [Argamasilla: el bando] Si SUR: va al sitio 33
+D 0x9cb5 0x9ccc linea_3205 3205 IFVE%=3THENHA%=31:GOTO80  ==> [Argamasilla: el bando] Si ESTE: va al sitio 31
+D 0x9ccc 0x9cd5 linea_3206 3206 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9cd5 0x9cec linea_3300 3300 IFVE%=1THENHA%=32:GOTO80  ==> [Calles] Si NORTE: va al sitio 32
+D 0x9cec 0x9d03 linea_3301 3301 IFVE%=2THENHA%=34:GOTO80  ==> [Calles] Si SUR: va al sitio 34
+D 0x9d03 0x9d0c linea_3302 3302 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9d0c 0x9d2d linea_3400 3400 IFVE%=16ANDN1%=64THENA=USR2(100):GOTO36  ==> [Fin del pueblo] Si EXAMINAR y COLINAS: dice el mensaje 100 <<Las colinas estan muy lejos.>>
+D 0x9d2d 0x9d4e linea_3401 3401 IFVE%=16ANDN1%=65THENA=USR2(101):GOTO36  ==> [Fin del pueblo] Si EXAMINAR y CAMINO: dice el mensaje 101 <<Es un camino de carros.>>
+D 0x9d4e 0x9d65 linea_3402 3402 IFVE%=1THENHA%=33:GOTO80  ==> [Fin del pueblo] Si NORTE: va al sitio 33
+D 0x9d65 0x9d7c linea_3403 3403 IFVE%=2THENHA%=25:GOTO80  ==> [Fin del pueblo] Si SUR: va al sitio 25
+D 0x9d7c 0x9d93 linea_3404 3404 IFVE%=4THENHA%=45:GOTO80  ==> [Fin del pueblo] Si OESTE: va al sitio 45
+D 0x9d93 0x9d9c linea_3405 3405 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9d9c 0x9dc9 linea_4100 4100 IFVE%=43ANDN1%=23THENA=USR2(68):GOSUB96:HA%=18:GOTO80  ==> [La posada] Si LLAMAR y PORTALON: dice el mensaje 68 <<El posadero abre la puerta y entras.>>; espera; va al sitio 18
+D 0x9dc9 0x9dea linea_4101 4101 IFVE%=20ANDN1%=23THENA=USR2(69):GOTO36  ==> [La posada] Si ABRIR y PORTALON: dice el mensaje 69 <<Esta cerrada con llave.>>
+D 0x9dea 0x9e03 linea_4102 4102 IFVE%=3THENA=USR2(35):GOTO36  ==> [La posada] Si ESTE: dice el mensaje 35 <<La puerta esta cerrada.>>
+D 0x9e03 0x9e24 linea_4103 4103 IFVE%=16ANDN1%=23THENA=USR2(43):GOTO36  ==> [La posada] Si EXAMINAR y PORTALON: dice el mensaje 43 <<Es de madera de pino.>>
+D 0x9e24 0x9e3b linea_4104 4104 IFVE%=4THENHA%=22:GOTO80  ==> [La posada] Si OESTE: va al sitio 22
+D 0x9e3b 0x9e52 linea_4105 4105 IFVE%=2THENHA%=42:GOTO80  ==> [La posada] Si SUR: va al sitio 42
+D 0x9e52 0x9e5b linea_4106 4106 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9e5b 0x9e8c linea_4200 4200 M%=17:GOSUB93:IFVE%=16ANDN1%=36ANDM%=0THENA=USR2(77):GOTO36  ==> [El pinar] Si EXAMINAR y SUELO y no la marca 17 (la amanita cortada): dice el mensaje 77 <<Puedes ver una amanita phalloides.>>
+D 0x9e8c 0x9ed9 linea_4201 4201 IFVE%=32ANDN1%=5ANDM%=0THENM%=123:GOSUB94:M%=17:GOSUB94:OB%=5:RD%=42:GOSUB77:A=USR2(254):GOTO36  ==> [El pinar] Si ARRANCAR y AMANITA y no la marca 17 (la amanita cortada): pone la marca 123 (la amanita ha salido); pone la marca 17 (la amanita cortada); UNA AMANITA PHALLOIDES pasa a el sitio 42; dice el mensaje 254 <<Muy bien.>>
+D 0x9ed9 0x9f07 linea_4202 4202 M%=17:GOSUB93:IFVE%=32ANDN1%=5ANDM%THENA=USR2(78):GOTO36  ==> [El pinar] Si ARRANCAR y AMANITA y la marca 17 (la amanita cortada): dice el mensaje 78 <<Ya esta arrancada.>>
+D 0x9f07 0x9f28 linea_4203 4203 IFVE%=16ANDN1%=70THENA=USR2(104):GOTO36  ==> [El pinar] Si EXAMINAR y FLORECITAS: dice el mensaje 104 <<Son de colores.>>
+D 0x9f28 0x9f57 linea_4204 4204 M%=123:GOSUB93:IFVE%=7ANDN1%=5ANDM%=0THENA=USR2(117):GOTO36  ==> [El pinar] Si COGER y AMANITA y no la marca 123 (la amanita ha salido): dice el mensaje 117 <<Esta plantada.>>
+D 0x9f57 0x9f6e linea_4205 4205 IFVE%=1THENHA%=41:GOTO80  ==> [El pinar] Si NORTE: va al sitio 41
+D 0x9f6e 0x9f85 linea_4206 4206 IFVE%=2THENHA%=43:GOTO80  ==> [El pinar] Si SUR: va al sitio 43
+D 0x9f85 0x9f9e linea_4207 4207 IFVE%=4THENA=USR7(80):GOTO92  ==> [El pinar] Si OESTE: dice la descripcion del sitio 80; se acaba la partida
+D 0x9f9e 0x9fa7 linea_4208 4208 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0x9fa7 0x9fc8 linea_4300 4300 IFVE%=16ANDN1%=47THENA=USR2(61):GOTO36  ==> [El manzano] Si EXAMINAR y CARDOS: dice el mensaje 61 <<Lo intentas coger pero te pichas.>>
+D 0x9fc8 0xa016 linea_4301 4301 M%=18:GOSUB93:IFVE%=41ANDN1%=45ANDM%=0THENM%=18:GOSUB94:A=USR2(80):OB%=2:RD%=43:GOSUB77:GOTO36  ==> [El manzano] Si GOLPEAR y ARBOLES y no la marca 18 (la manzana caida): pone la marca 18 (la manzana caida); dice el mensaje 80 <<Cae una manzana.>>; UNA MANZANA pasa a el sitio 43
+D 0xa016 0xa045 linea_4302 4302 M%=18:GOSUB93:IFVE%=41ANDN1%=45ANDM%THENA=USR2(119):GOTO92  ==> [El manzano] Si GOLPEAR y ARBOLES y la marca 18 (la manzana caida): dice el mensaje 119 <<Caen muchas manzanas y una te da en la cabeza. No querias caldo pues toma dos tazas.>>; se acaba la partida
+D 0xa045 0xa069 linea_4303 4303 IFVE%=7ANDN1%=2ANDM%=0THENA=USR2(118):GOTO36  ==> [El manzano] Si COGER y MANZANA y no la marca 18 (la manzana caida): dice el mensaje 118 <<Cuelga de un arbol.>>
+D 0xa069 0xa080 linea_4304 4304 IFVE%=1THENHA%=42:GOTO80  ==> [El manzano] Si NORTE: va al sitio 42
+D 0xa080 0xa097 linea_4305 4305 IFVE%=2THENHA%=44:GOTO80  ==> [El manzano] Si SUR: va al sitio 44
+D 0xa097 0xa0a0 linea_4306 4306 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0xa0a0 0xa0d1 linea_4400 4400 M%=19:GOSUB93:IFVE%=16ANDN1%=36ANDM%=0THENA=USR2(79):GOTO36  ==> [El bosque] Si EXAMINAR y SUELO y no la marca 19 (el niscalo ha salido): dice el mensaje 79 <<Puedes ver un niscalo.>>
+D 0xa0d1 0xa11e linea_4401 4401 IFVE%=32ANDN1%=4ANDM%=0THENM%=19:GOSUB94:M%=16:GOSUB94:OB%=4:RD%=44:GOSUB77:A=USR2(254):GOTO36  ==> [El bosque] Si ARRANCAR y NISCALO y no la marca 19 (el niscalo ha salido): pone la marca 19 (el niscalo ha salido); pone la marca 16 (el niscalo cortado); UN NISCALO pasa a el sitio 44; dice el mensaje 254 <<Muy bien.>>
+D 0xa11e 0xa14c linea_4402 4402 M%=19:GOSUB93:IFVE%=32ANDN1%=4ANDM%THENA=USR2(78):GOTO36  ==> [El bosque] Si ARRANCAR y NISCALO y la marca 19 (el niscalo ha salido): dice el mensaje 78 <<Ya esta arrancada.>>
+D 0xa14c 0xa17b linea_4403 4403 M%=16:GOSUB93:IFVE%=7ANDN1%=4ANDM%=0THENA=USR2(117):GOTO36  ==> [El bosque] Si COGER y NISCALO y no la marca 16 (el niscalo cortado): dice el mensaje 117 <<Esta plantada.>>
+D 0xa17b 0xa192 linea_4404 4404 IFVE%=1THENHA%=43:GOTO80  ==> [El bosque] Si NORTE: va al sitio 43
+D 0xa192 0xa1a9 linea_4405 4405 IFVE%=4THENHA%=31:GOTO80  ==> [El bosque] Si OESTE: va al sitio 31
+D 0xa1a9 0xa1b2 linea_4406 4406 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0xa1b2 0xa1db linea_4500 4500 M%=20:GOSUB93:IFVE%=4ANDM%=0THENA=USR2(62):GOTO92  ==> [El acantilado] Si OESTE y no la marca 20 (el tablon hace de puente): dice el mensaje 62 <<Te caes al acantilado.>>; se acaba la partida
+D 0xa1db 0xa1f5 linea_4501 4501 IFVE%=4ANDM%THENHA%=46:GOTO80  ==> [El acantilado] Si OESTE y la marca 20 (el tablon hace de puente): va al sitio 46
+D 0xa1f5 0xa23f linea_4502 4502 OB%=9:GOSUB98:GOSUB99:IFVE%=7ANDN1%=9ANDA%ANDC%=0THENA=USR3(9):M%=20:GOSUB95:A=USR2(254):GOTO36  ==> [El acantilado] Si COGER y ESCALONES y tienes o ves UN TABLON y no llevas UN TABLON: coge UN TABLON; quita la marca 20 (el tablon hace de puente); dice el mensaje 254 <<Muy bien.>>
+D 0xa23f 0xa274 linea_4503 4503 IFVE%=8ANDN1%=9ANDC%THENA=USR4(9):A=USR2(64):M%=20:GOSUB94:GOTO36  ==> [El acantilado] Si DEJAR y ESCALONES y llevas UN TABLON: deja UN TABLON; dice el mensaje 64 <<Dejas el tablon y este cae justo entre un lado y otro del acantilado haciendote de puente.>>; pone la marca 20 (el tablon hace de puente)
+D 0xa274 0xa295 linea_4504 4504 IFVE%=42ANDN1%=48THENA=USR2(65):GOTO36  ==> [El acantilado] Si SALTAR y ACANTILADO: dice el mensaje 65 <<Es demasiado ancho.>>
+D 0xa295 0xa2b6 linea_4505 4505 IFVE%=16ANDN1%=48THENA=USR2(66):GOTO36  ==> [El acantilado] Si EXAMINAR y ACANTILADO: dice el mensaje 66 <<Mide unos 2'5 metros de ancho.>>
+D 0xa2b6 0xa2cd linea_4506 4506 IFVE%=3THENHA%=34:GOTO80  ==> [El acantilado] Si ESTE: va al sitio 34
+D 0xa2cd 0xa2d6 linea_4507 4507 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0xa2d6 0xa2ed linea_4600 4600 IFVE%=3THENHA%=45:GOTO80  ==> [Al otro lado] Si ESTE: va al sitio 45
+D 0xa2ed 0xa2f6 linea_4601 4601 GOTO39  ==> Nada de este sitio vale: a las ordenes de todas partes
+D 0xa2f6 0xa315 linea_5000 5000 RO%=PEEK(&HDF54):IF RO%=80 THENGOTO92  ==> Si sitio = 80: RO%=PEEK(&HDF54); se acaba la partida
+D 0xa315 0xa351 linea_5001 5001 IF RO%=1 AND PV%=0THENPOKE&HDF57,100:POKE&HDF58,1:A=USR0(&H7546):PV%=1:A=USR3(100)  ==> Si sitio = 1 y PV%=0: POKE&HDF57,100; POKE&HDF58,1; A=USR0(&H7546); PV%=1; coge UNA CAMISA
+D 0xa351 0xa36c linea_5002 5002 FU%=&HDADE:POKEFU%,PEEK(FU%)+1
+D 0xa36c 0xa38b linea_5003 5003 IFPEEK(FU%)=40 THENA=USR2(123):GOTO36  ==> Si contador FU% = 40: dice el mensaje 123 <<Empiezas a estar hambriento.>>
+D 0xa38b 0xa3aa linea_5004 5004 IFPEEK(FU%)=50 THENA=USR2(124):GOTO92  ==> Si contador FU% = 50: dice el mensaje 124 <<No aguantas mas sin comer.>>; se acaba la partida
+D 0xa3aa 0xa3b4 linea_5005 5005 GOTO 37
+D 0xa3b4 0xa3cf linea_6000 6000 IFVE%=9 THENA=USR0(&H753F):GOTO36  ==> Si MIRAR: A=USR0(&H753F)
+D 0xa3cf 0xa3ea linea_6001 6001 IFVE%=10THENA=USR0(&H75B9):GOTO36  ==> Si INVENTARIO: A=USR0(&H75B9)
+D 0xa3ea 0xa3fb linea_6002 6002 IFVE%=11THENGOTO92  ==> Si ACABAR: se acaba la partida
+D 0xa3fb 0xa435 linea_6003 6003 M%=100:GOSUB93:IFVE%=12 AND M%THENM%=100:GOSUB95:A=USR2(254):GOSUB7000:GOTO36  ==> Si MODO y la marca 100 (sin dibujos (MODO)): quita la marca 100 (sin dibujos (MODO)); dice el mensaje 254 <<Muy bien.>>; GOSUB7000
+D 0xa435 0xa476 linea_6004 6004 M%=100:GOSUB93:IFVE%=12 AND M%=0THENM%=100:GOSUB94:A=USR0(&HDFCD):A=USR2(254):GOTO36  ==> Si MODO y no la marca 100 (sin dibujos (MODO)): pone la marca 100 (sin dibujos (MODO)); A=USR0(&HDFCD); dice el mensaje 254 <<Muy bien.>>
+D 0xa476 0xa49c linea_6005 6005 IF VE%=14THENGOSUB70:GOSUB75:A=USR0(&H753F):GOTO36  ==> Si GRABAR: GOSUB70; GOSUB75; A=USR0(&H753F)
+D 0xa49c 0xa4b8 linea_6006 6006 IF VE%=15THENGOSUB70:GOSUB76:GOTO33  ==> Si CARGAR: GOSUB70; GOSUB76; GOTO33
+D 0xa4b8 0xa4e0 linea_6007 6007 IF N1%<20ANDN1%>0ANDVE%=7THENA=USR3(N1%):GOTO36  ==> Si nombre < 20 y nombre > 0 y COGER: A=USR3(N1%)
+D 0xa4e0 0xa508 linea_6008 6008 IF N1%<20ANDN1%>0ANDVE%=8THENA=USR4(N1%):GOTO36  ==> Si nombre < 20 y nombre > 0 y DEJAR: A=USR4(N1%)
+D 0xa508 0xa530 linea_6009 6009 M%=4:GOSUB93:IFVE%=17ANDM%=0THENA=USR2(1):GOTO36  ==> Si AYUDAR y no la marca 4 (el libro leido (pista de Sancho)): dice el mensaje 1 <<SANCHO:"deberia facer una accion concreta">>
+D 0xa530 0xa586 linea_6010 6010 M%=5:GOSUB93:IFVE%=17ANDM%=0THENA$="SANCHO:UNA LLAVE DEBERIA BUSCAR"+CHR$(13):A$=USR1(A$):GOTO36  ==> Si AYUDAR y no la marca 5 (la llave vista (pista)): A$="SANCHO:UNA LLAVE DEBERIA BUSCAR"+CHR$(13); A$=USR1(A$)
+D 0xa586 0xa5ae linea_6011 6011 M%=6:GOSUB93:IFVE%=17ANDM%=0THENA=USR2(3):GOTO36  ==> Si AYUDAR y no la marca 6 (armado caballero (pista)): dice el mensaje 3 <<SANCHO:"deberia armarse caballero">>
+D 0xa5ae 0xa606 linea_6012 6012 M%=9:GOSUB93:OB%=7:GOSUB98:IFVE%=21ANDN1%=7ANDA%ANDM%=0THENOB%=7:RD%=0:GOSUB77:A=USR2(17):M%=9:GOSUB94:GOTO36  ==> Si PONER y ARMADURA y tienes o ves UNA ARMADURA y no la marca 9 (con la armadura puesta): UNA ARMADURA pasa a ninguna parte; dice el mensaje 17 <<Te pones la armadura.>>; pone la marca 9 (con la armadura puesta)
+D 0xa606 0xa634 linea_6013 6013 M%=9:GOSUB93:IFVE%=21ANDN1%=7ANDM%THEN:A=USR2(18):GOTO36  ==> Si PONER y ARMADURA y la marca 9 (con la armadura puesta): dice el mensaje 18 <<Ya la llevas puesta.>>
+D 0xa634 0xa65c linea_6014 6014 M%=7:GOSUB93:IFVE%=17ANDM%=0THENA=USR2(4):GOTO36  ==> Si AYUDAR y no la marca 7 (nadie la pone): dice el mensaje 4 <<SANCHO:"busca algun objeto para el balsamo de fierabras">>
+D 0xa65c 0xa6ae linea_6015 6015 RESTORE6101:FORN%=1TO11:READOB%,MS%:GOSUB98:IFVE%=16ANDN1%=OB%ANDA%THENA=USR2(MS%):N%=11:NEXTN%:GOTO36:ELSENEXTN%  ==> Si EXAMINAR y la palabra es esa y tienes o ves UNA ARMADURA: RESTORE6101; FORN%=1TO11; READOB%,MS%; A=USR2(MS%); N%=11; NEXTN%
+D 0xa6ae 0xa6ee linea_6016 6016 M%=22:GOSUB93:OB%=11:GOSUB98:IFVE%=16ANDN1%=11ANDM%=0ANDA%THENA=USR2(113):GOTO36  ==> Si EXAMINAR y BOTELLA y no la marca 22 (la botella llena) y tienes o ves UNA BOTELLA: dice el mensaje 113 <<Esta vacia.>>
+D 0xa6ee 0xa714 linea_6017 6017 IFVE%=16ANDN1%=11ANDM%ANDA%THENA=USR2(114:GOTO36  ==> Si EXAMINAR y BOTELLA y la marca 22 (la botella llena) y tienes o ves UNA BOTELLA: dice el mensaje 114 <<Esta llena de vino.>>
+D 0xa714 0xa72e linea_6018 6018 IFVE%=31THENA=USR2(120):GOTO36  ==> Si un insulto: dice el mensaje 120 <<Esto lo seras tu.>>
+D 0xa72e 0xa759 linea_6020 6020 OB%=10:GOSUB98:IFVE%=23ANDA%=0THENA=USR2(126):GOTO36  ==> Si LUCHAR y no tienes o ves UNA ESPADA: dice el mensaje 126 <<No puedo luchar sin armas.>>
+D 0xa759 0xa783 linea_6021 6021 M%=23:GOSUB93:IFVE%=23ANDM%=0THENA=USR2(127):GOTO36  ==> Si LUCHAR y no la marca 23 (armado caballero): dice el mensaje 127 <<No eres todavia un caballero.>>
+D 0xa783 0xa7a7 linea_6023 6023 IFVE%=27THENA=USR2(207):GOSUB96:GOSUB96:GOTO36  ==> Si DORMIR: dice el mensaje 207 <<El tiempo pasa...>>; espera; espera
+D 0xa7a7 0xa7c7 linea_6024 6024 IFVE%=8ANDN1%=100THENA=USR2(156):GOTO36  ==> Si DEJAR y CAMISA: dice el mensaje 156 <<No seas impudico.>>
+D 0xa7c7 0xa7e1 linea_6025 6025 IFVE%=22THENA=USR2(157):GOTO36  ==> Si ROMPER: dice el mensaje 157 <<No seas bruto!>>
+D 0xa7e1 0xa83a linea_6026 6026 RESTORE6102:FORN=1TO4:READOB%:GOSUB98:IFVE%=25ANDN1%=OB%ANDA%THENRD%=0:GOSUB77:A=USR2(129):POKE&HDADE,0:N=4:NEXTN:GOTO36:ELSENEXTN  ==> Si COMER y la palabra es esa y tienes o ves UNA ESPADA: RESTORE6102; FORN=1TO4; READOB%; UNA ESPADA pasa a ninguna parte; dice el mensaje 129 <<Esquisito.>>; pone a cero &HDADE; N=4; NEXTN
+D 0xa83a 0xa860 linea_6027 6027 OB%=5:GOSUB98:IFVE%=25ANDN1%=5ANDA%THEN:GOTO92  ==> Si COMER y AMANITA y tienes o ves UNA AMANITA PHALLOIDES: se acaba la partida
+D 0xa860 0xa8be linea_6028 6028 RESTORE6103:RO%=PEEK(&HDF54):FORN=1TO5:READO%,MS%:IF(VE%=16ANDN1%=O%ANDRO%>30ANDRO%<40)THENA=USR2(MS%):N=5:NEXTN:GOTO36:ELSENEXTN  ==> Si (EXAMINAR y la palabra es esa y sitio > 30 y sitio < 40): RESTORE6103; RO%=PEEK(&HDF54); FORN=1TO5; READO%,MS%; A=USR2(MS%); N=5; NEXTN
+D 0xa8be 0xa915 linea_6029 6029 RESTORE6104:RO%=PEEK(&HDF54):FORN=1TO6:READO%,MS%:IF(VE%=16ANDN1%=O%ANDRO%<20)THENA=USR2(MS%):N=6:NEXTN:GOTO36:ELSENEXTN  ==> Si (EXAMINAR y la palabra es esa y sitio < 20): RESTORE6104; RO%=PEEK(&HDF54); FORN=1TO6; READO%,MS%; A=USR2(MS%); N=6; NEXTN
+D 0xa915 0xa94c linea_6030 6030 IF(VE%=5ORVE%=35)ANDN1%=45ANDRO%>40ANDRO%<50THENA=USR2(58):GOTO92  ==> Si (ARRIBA o ESCALAR) y ARBOLES y sitio > 40 y sitio < 50: dice el mensaje 58 <<Empiezas a escalarlo pero cuando estas llegando a la cima das un paso en falso y te caes.>>; se acaba la partida
+D 0xa94c 0xa9aa linea_6031 6031 RESTORE6105:RO%=PEEK(&HDF54):FORN=1TO4:READO%,MS%:IF(VE%=16ANDN1%=O%ANDRO%>40ANDRO%<50)THENA=USR2(MS%):N=4:NEXTN:GOTO36:ELSENEXTN  ==> Si (EXAMINAR y la palabra es esa y sitio > 40 y sitio < 50): RESTORE6105; RO%=PEEK(&HDF54); FORN=1TO4; READO%,MS%; A=USR2(MS%); N=4; NEXTN
+D 0xa9aa 0xaa08 linea_6032 6032 RESTORE6106:RO%=PEEK(&HDF54):FORN=1TO3:READO%,MS%:IF(VE%=16ANDN1%=O%ANDRO%>20ANDRO%<30)THENA=USR2(MS%):N=3:NEXTN:GOTO36:ELSENEXTN  ==> Si (EXAMINAR y la palabra es esa y sitio > 20 y sitio < 30): RESTORE6106; RO%=PEEK(&HDF54); FORN=1TO3; READO%,MS%; A=USR2(MS%); N=3; NEXTN
+D 0xaa08 0xaa3f linea_6097 6097 IFVE%=1ORVE%=2ORVE%=3ORVE%=4ORVE%=5ORVE%=6THENA=USR2(128):GOTO36  ==> Si NORTE o SUR o ESTE o OESTE o ARRIBA o BAJAR: dice el mensaje 128 <<No puedo ir en esa direccion.>>
+D 0xaa3f 0xaa59 linea_6098 6098 IFVE%=16THENA=USR2(125):GOTO36  ==> Si EXAMINAR: dice el mensaje 125 <<No veo nada en especial.>>
+D 0xaa59 0xaa66 linea_6099 6099 A=USR2(242)
+D 0xaa66 0xaa6f linea_6100 6100 GOTO40  ==> Otra orden
+D 0xaa6f 0xaaba linea_6101 6101 DATA1,109,2,108,4,107,5,107,13,110,14,110,8,110,3,111,15,112,12,36,10,115  ==> Objeto y mensaje de EXAMINAR
+D 0xaaba 0xaac7 linea_6102 6102 DATA1,3,2,4  ==> Lo que se come sin morir
+D 0xaac7 0xaaea linea_6103 6103 DATA44,49,30,50,36,51,23,35,38,99  ==> Nombre y mensaje de EXAMINAR en las calles (sitios 31 a 39)
+D 0xaaea 0xab13 linea_6104 6104 DATA36,14,37,15,30,13,23,43,42,48,38,96  ==> Nombre y mensaje de EXAMINAR bajo techo (menos de 20)
+D 0xab13 0xab32 linea_6105 6105 DATA45,57,36,51,65,101,45,102  ==> Nombre y mensaje de EXAMINAR en el bosque (41 a 49)
+D 0xab32 0xab4a linea_6106 6106 DATA36,59,46,60,65,101  ==> Nombre y mensaje de EXAMINAR en los caminos (21 a 29)
+D 0xab4a 0xab9e linea_7000 7000 M%=100:GOSUB93:IFM%THENRETURN:ELSEA=USR0(&HDFCD):LI%=PEEK(&HDF54)+7100:GOSUB91:POKE&H8021,&HE:POKE&H8022,L%:POKE&H8023,H%:GOSUB4  ==> Si hay dibujos, borra el hueco y busca el DATA del sitio
+D 0xab9e 0xabb0 linea_7001 7001 READ D%:IFD%=255THENRETURN  ==> Lee la direccion de un trozo; 255, ya no hay mas
+D 0xabb0 0xabc2 linea_7002 7002 A=USR9(D%):GOTO7001  ==> Lo dibuja
+D 0xabc2 0xabd7 linea_7101 7101 DATA &h0,&H935,&HFF  ==> Los dibujos de: La biblioteca
+D 0xabd7 0xabef linea_7102 7102 DATA&H1966,&H217E,&HFF  ==> Los dibujos de: Tu habitacion
+D 0xabef 0xabf9 linea_7103 7103 DATA&HFF  ==> Los dibujos de: El baul
+D 0xabf9 0xac0a linea_7104 7104 DATA&H77D0,&HFF  ==> Los dibujos de: La cocina
+D 0xac0a 0xac14 linea_7105 7105 DATA&HFF  ==> Los dibujos de: El zaguan
+D 0xac14 0xac1e linea_7106 7106 DATA&HFF  ==> Los dibujos de: El portalon
+D 0xac1e 0xac32 linea_7107 7107 DATA&H0,&H5D1,&HFF  ==> Los dibujos de: El comedor
+D 0xac32 0xac4a linea_7108 7108 DATA&H1966,&H232A,&HFF  ==> Los dibujos de: Dormitorio de la venta
+D 0xac4a 0xac54 linea_7109 7109 DATA&HFF  ==> Los dibujos de: Pasillo de la antorcha
+D 0xac54 0xac5e linea_7110 7110 DATA&HFF  ==> Los dibujos de: El patio
+D 0xac5e 0xac68 linea_7112 7112 DATA&HFF  ==> Los dibujos de: Recibidor de la venta
+D 0xac68 0xac7c linea_7113 7113 DATA&H0,&H5D1,&HFF  ==> Los dibujos de: Comedor de la venta
+D 0xac7c 0xac94 linea_7114 7114 DATA&H1966,&H24CA,&HFF  ==> Los dibujos de: Dormitorio de la posada
+D 0xac94 0xac9e linea_7115 7115 DATA&HFF  ==> Los dibujos de: El rellano
+D 0xac9e 0xaca8 linea_7116 7116 DATA&HFF  ==> Los dibujos de: La bodega
+D 0xaca8 0xacb2 linea_7117 7117 DATA&HFF  ==> Los dibujos de: La escalera
+D 0xacb2 0xacbc linea_7118 7118 DATA&HFF  ==> Los dibujos de: Recibidor de la posada
+D 0xacbc 0xacc6 linea_7121 7121 DATA&HFF  ==> Los dibujos de: Detras del muro
+D 0xacc6 0xacd0 linea_7122 7122 DATA&HFF  ==> Los dibujos de: El muro
+D 0xacd0 0xacda linea_7125 7125 DATA&HFF  ==> Los dibujos de: La Mancha
+D 0xacda 0xacf2 linea_7126 7126 DATA&H6A4A,&H3A3A,&HFF  ==> Los dibujos de: La venta
+D 0xacf2 0xacfc linea_7127 7127 DATA&HFF  ==> Los dibujos de: Las ovejas
+D 0xacfc 0xad14 linea_7131 7131 DATA&H26D7,&H31F2,&HFF  ==> Los dibujos de: El arco
+D 0xad14 0xad2c linea_7132 7132 DATA&H26D7,&H2F09,&HFF  ==> Los dibujos de: Argamasilla: el bando
+D 0xad2c 0xad4b linea_7133 7133 DATA&H26D7,&H34E6,&H3871,&HFF  ==> Los dibujos de: Calles
+D 0xad4b 0xad6a linea_7134 7134 DATA&H26D7,&H34E6,&H393C,&HFF  ==> Los dibujos de: Fin del pueblo
+D 0xad6a 0xad82 linea_7141 7141 DATA&H3D9D,&H3A3A,&HFF  ==> Los dibujos de: La posada
+D 0xad82 0xad9a linea_7142 7142 DATA&H3D9D,&H3A3A,&HFF  ==> Los dibujos de: El pinar
+D 0xad9a 0xadb2 linea_7143 7143 DATA&H3D9D,&H3A3A,&HFF  ==> Los dibujos de: El manzano
+D 0xadb2 0xadc4 linea_7144 7144 DATA &H6A4A,&HFF  ==> Los dibujos de: El bosque
+D 0xadc4 0xaddc linea_7145 7145 DATA&H3D9D,&H3A3A,&HFF  ==> Los dibujos de: El acantilado
+D 0xaddc 0xaded linea_7146 7146 DATA&H3D9D,&HFF  ==> Los dibujos de: Al otro lado
+D 0xaded 0xae30 linea_7300 7300 A$="ERROR DE CARGA O GRABACION"+CHR$(13):A$=USR1(A$):A$=INPUT$(1):RESUME7301  ==> Cualquier error del BASIC acaba aqui, sea de la cinta o no
+D 0xae30 0xae36 linea_7301 7301 RETURN  ==> Un RETURN que puede no tener de donde volver
+D 0xae36 0xae38 fin_del_programa el enlace a 0 que acaba el programa

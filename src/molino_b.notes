@@ -1,0 +1,5 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+D 0x8da9 0x8e20 sitio_11 Sitio 11 (dentro del molino): HAS ENTRADO EN EL MOLINO. EN EL CENTRO DE LA SALA HAY UNOS CUANTOS SACOS. LA PUERTA DE SALIDA QUEDA HACIA EL OESTE.
+F 0x8da9 3,115,1
+B 0x8da9 La descripcion del interior del molino. Esta en la cinta, delante de las demas, pero muda1_b empieza a copiar en 0x8E20, justo detras:
+B 0x8da9 no llega nunca a la memoria del juego, y al entrar en el molino no se describe nada.

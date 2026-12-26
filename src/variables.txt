@@ -1,0 +1,33 @@
+# Lo que guarda cada direccion (los contadores y las marcas los lleva el BASIC: estan en el listado programa_a y programa_b)
+0x709e la columna donde toca escribir
+0x709f la fila, que nunca cambia
+0x711a si la palabra es la ultima del texto
+0x7382 las letras de la palabra escrita
+0x7383 el numero de la palabra reconocida; 0, ninguna
+0x7388 por donde va el reparto de la frase
+0x738a cuantas letras tiene la frase
+0x738c donde va la letra siguiente
+0x738e donde empieza la frase
+0x73b3 la primera palabra de la frase
+0x73c3 la ultima palabra
+0x73d3 la segunda palabra, sin contar las cortas
+0x76a3 si ya se ha escrito algo de la lista
+0x76a4 aqui solo se escribe: no lo lee nadie
+0x76a5 el peso del objeto
+0xdf42 lo que llevas
+0xdf3f lo que llevas
+0xdb00 las fichas de los sitios
+0xda10 las fichas de los sitios
+0xdf53 lo que pesa lo que llevas
+0xdf54 el sitio donde estas
+0xdf55 la respuesta para el BASIC
+0xdf56 la otra respuesta para el BASIC
+0xdf57 que objeto
+0xdf58 a que sitio
+0xf7f8 el numero que manda el BASIC con USR
+0xdfc9 las ranuras con la RAM delante
+0xdfca las ranuras secundarias con la RAM delante
+0xdfcb las ranuras con el BASIC delante
+0xdfcc las ranuras con toda la RAM, que las encontro SLOT
+0xffff las ranuras secundarias
+0xf6c2 donde acaba el programa en BASIC

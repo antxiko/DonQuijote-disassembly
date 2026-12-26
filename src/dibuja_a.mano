@@ -1,0 +1,78 @@
+B d956 Dibuja lo que diga la lista que empieza en la direccion que manda el BASIC (USR9). En vez de llevar rutinas propias, escribe detras de cada orden los
+B d956 numeros como los guardaria el BASIC en una linea de programa, <<(x,y)-(x,y),,BF>>, y llama a la rutina del BASIC que la ejecuta.
+L d956 dibuja
+L d959 otra_orden
+= d959 |0xFF: el dibujo se ha acabado||||las ordenes empiezan en la 1|||dos bytes por orden|||||||a la rutina de esa orden
+L d96f vuelve_a_por_otra
+D d972 0xd97e rutinas las seis ordenes: PAINT, LINE de punto a punto, LINE hasta un punto, COLOR, CIRCLE y PSET
+F d972 w1
+L d97e orden_paint
+= d97e |donde se vuelca||la X||la Y|
+d98d el BASIC lee la linea desde HL
+L d997 orden_line
+= d997 ||la X de salida||la Y de salida||la X de llegada||la Y de llegada|el modo|||una raya||una caja|
+d9c0 las letras B y F: una caja llena
+L d9c3 pinta_la_raya
+= d9c3 ||||dos comas: no se dice el color||
+L d9d8 raya
+d9d8 nada detras del parentesis
+L d9e1 caja
+d9e1 la letra B y el final
+L d9e6 orden_line_hasta
+= d9e6 ||la X||la Y|el modo|||una raya||una caja|
+da01 las letras B y F: una caja llena
+L da04 pinta_hasta
+= da04 ||||dos comas: no se dice el color||
+L da1a raya_hasta
+da1a nada detras del parentesis
+L da23 caja_hasta
+da23 la letra B y el final
+L da28 orden_color
+da2c el numero
+L da3b orden_circle
+= da3b ||la X||la Y||el radio
+L da5c orden_pset
+= da5c ||la X||la Y
+L da76 numero
+= da76 ||hasta 9, el BASIC gasta un solo byte||la marca de un numero de un byte||
+L da82 cifra
+= da82 0x11 es el 0|un espacio para llenar el sitio que sobra||
+L da88 lee_byte
+B da88 El dibujo esta en la RAM que tapa el BASIC: se cambia de memoria para leer cada byte y se vuelve.
+da8b el byte
+L da92 pon_la_ram
+da92 sin interrupciones mientras no este la BIOS
+D da9f 0xdaa7 linea_paint lo que se ejecuta con PAINT: (x,y)
+D daa7 0xdabb linea_line lo que se ejecuta con LINE: (x,y)-(x,y),,BF
+D dabb 0xdac8 linea_line_hasta lo mismo desde el ultimo punto: -(x,y),,BF
+D dac8 0xdacb linea_color el numero de COLOR
+D dacb 0xdad6 linea_circle lo que se ejecuta con CIRCLE: (x,y),radio
+D dad6 0xdade linea_pset lo que se ejecuta con PSET: (x,y)
+B df59 Los puentes entre el BASIC y el motor. El motor esta en la RAM de la pagina 1, debajo del BASIC: cada puente la pone, llama y vuelve a dejar el BASIC.
+L df59 puente_usr0
+B df59 USR0: llama a la direccion que se le mande.
+df5c la direccion que manda el BASIC
+L df66 salta_a_hl
+L df67 pon_el_motor
+L df73 pon_el_basic
+L df79 puente_usr6
+L df83 puente_usr8
+L df8d puente_usr7
+L df97 puente_usr4
+L dfa1 puente_usr3
+L dfab puente_usr5
+L dfb5 puente_usr2
+L dfbf puente_usr1
+D dfc9 0xdfcd ranuras las ranuras con la RAM, sus secundarias, las del BASIC y las que encontro SLOT: las escriben el cargador y SLOT
+L dfcd borra_el_dibujo
+= dfcd los dos tercios de arriba|||||ni un punto|los colores|||blanco sobre negro|
+D dade 0xdadf hambre las ordenes dadas desde la ultima comida: a las 40 avisa y a las 50 mata (lineas 5002-5004 del BASIC)
+D dadf 0xdaff marcas 256 marcas de la aventura, una por bit: la marca M esta en el bit M y 7 del byte M / 8
+D daff 0xdb00 marcas_detras lo borra la linea 32 con las marcas
+D db00 0xdf42 sitios la ficha de cada sitio: su numero y 16 parejas de objeto y peso. Aqui viene como la deja 0x73F0 al empezar
+F db00 33
+D df42 0xdf53 llevas los objetos que llevas, uno por byte
+D df53 0xdf54 peso lo que pesan
+D df54 0xdf55 sitio el sitio donde estas
+D df55 0xdf57 respuestas lo que el motor contesta al BASIC
+D df57 0xdf59 traslado que objeto se mueve y a que sitio

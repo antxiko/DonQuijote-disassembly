@@ -1,0 +1,22 @@
+0x7000  # codigo entero que no llama nadie: ni el BASIC ni el motor (buscado como call, jp, DEFUSR y USR0)
+0x700B  # linea 25 del BASIC: A=USR0(&H700B)
+0x73F0  # linea 25 del BASIC: A=USR0(&H73F0)
+0x712F  # linea 37 del BASIC: A=USR0(&H712F)
+0x752A  # linea 37 del BASIC: A=USR0(&H752A)
+0x7531  # linea 37 del BASIC: A=USR0(&H7531)
+0x7538  # linea 37 del BASIC: A=USR0(&H7538)
+0x753F  # linea 33 del BASIC: A=USR0(&H753F)
+0x7546  # linea 77 del BASIC: A=USR0(&H7546)
+0x75B9  # la orden INVENTARIO del BASIC: A=USR0(&H75B9)
+0x70A0  # la llama el puente 0xDF8D (USR7)
+0x74BA  # la llama el puente 0xDFBF (USR1)
+0x74D9  # la llama el puente 0xDFAB (USR5)
+0x74FC  # la llama el puente 0xDF79 (USR6)
+0x7506  # la llama el puente 0xDF83 (USR8)
+0x75E7  # la llama el puente 0xDFA1 (USR3)
+0x764B  # la llama el puente 0xDF97 (USR4)
+0x7694  # la llama el puente 0xDFB5 (USR2)
+0x72CC  # un ret suelto detras de un salto: no llega nadie
+0x72E1  # un ret suelto detras de un salto: no llega nadie
+0x72F6  # un ret suelto detras de un salto: no llega nadie
+0x7119  # un ret al que se salta si no aparece la ficha

@@ -1,0 +1,10 @@
+B b639 Pone la aventura, que es un programa en BASIC, en 0x8000 y la echa a andar.
+L b639 arranca_la_aventura
+b639 el programa, donde lo deja la cinta
+b63c donde tiene que estar un programa en BASIC
+b63f lo que ocupa
+b644 donde acaba
+b647 VARTAB: detras van las variables
+b64a el BASIC lo pone en marcha
+D b638 0xb639 hueco un byte entre el programa y este trozo
+D b64d 0xb64e detras un byte de mas

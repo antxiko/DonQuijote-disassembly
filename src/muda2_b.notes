@@ -1,0 +1,8 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0xd146 Los dibujos van a la RAM que queda detras del BASIC, en las paginas 0 y 1. Se paran en 0x4946; los textos no empiezan hasta 0x4AEA.
+L 0xd146 muda_dibujos
+C 0xd149 los dibujos, donde los deja la cinta
+C 0xd14c a la pagina 0
+C 0xd14f lo que ocupan
+C 0xd146 pone la RAM en las paginas 0 y 1
+C 0xd154 vuelve a poner el BASIC

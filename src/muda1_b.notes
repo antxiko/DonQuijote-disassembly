@@ -1,0 +1,11 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0xbb6c Los textos y el motor se cargan altos y aqui se bajan a la RAM de la pagina 1, tapando el BASIC por un momento.
+L 0xbb6c muda_textos
+C 0xbb6f los textos, sin la primera ficha, que esta en 0x8DA9: la del molino
+C 0xbb72 a la pagina 1
+C 0xbb75 un byte mas de la cuenta
+C 0xbb7a el motor
+C 0xbb7d detras de los textos
+C 0xbb80 lo que ocupa
+C 0xbb6c pone la RAM del motor en la pagina 1
+C 0xbb85 vuelve a poner el BASIC

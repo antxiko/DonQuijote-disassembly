@@ -1,0 +1,8 @@
+B c039 Los textos y el motor se cargan altos y aqui se bajan a la RAM de la pagina 1, tapando el BASIC por un momento.
+L c039 muda_textos
+c03c los textos, donde los deja la cinta
+c03f a la pagina 1
+c042 lo que ocupan
+c047 el motor
+c04a detras de los textos
+c04d lo que ocupa

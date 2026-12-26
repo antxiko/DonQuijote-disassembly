@@ -1,0 +1,73 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0x8800 La pantalla de carga esta guardada como la de un Spectrum: 6144 bytes de puntos y 768 de colores. Se copia a 0x4000, que es donde la tiene el
+B 0x8800 Spectrum, y desde ahi se pasa al VDP, primero los puntos y luego los colores.
+L 0x8800 pinta_la_pantalla
+B 0x8831 Pasa BC bytes de pantalla de Spectrum (HL, donde estan; DE, su direccion alli) a la VRAM.
+L 0x8831 a_la_vram
+L 0x8852 un_cuadro
+L 0x8855 una_linea
+L 0x8862 otro_cuadro
+L 0x886d acaba_los_puntos
+L 0x886f los_colores
+L 0x8880 otro_color
+L 0x889e ocho_lineas
+D 0x88ac 0x88b4 tintas los ocho colores del Spectrum en el MSX, en la mitad alta: 1, 4, 6, 13, 2, 7, 10 y 15
+D 0x88b4 0x88bc papeles los mismos, en la mitad baja
+D 0x88bc 0x8900 resto_de_codigo 68 bytes de otro programa, con direcciones de otro sitio (0x8036, 0x8080): no llega nadie
+D 0x8900 0xa100 puntos los 6144 bytes de puntos, en el orden de la pantalla del Spectrum
+F 0x8900 32
+D 0xa100 0xa400 colores los 768 colores, uno por cuadro de 8 x 8
+F 0xa100 32
+D 0xa400 0xa402 detras dos bytes de mas
+C 0x8800 sin interrupciones: se va la BIOS
+C 0x8804 la RAM que ha encontrado SLOT, en las paginas 0 y 1
+C 0x8806 la pantalla, donde la deja la cinta
+C 0x8809 donde esta la pantalla en un Spectrum
+C 0x880c 6912 bytes
+C 0x8811 los puntos
+C 0x8814 y su direccion de Spectrum
+C 0x8817 6144
+C 0x881a los pasa
+C 0x881d los colores
+C 0x8820 desde el primero
+C 0x8823 768
+C 0x8826 y los pasa
+C 0x882b las paginas 0 y 1, otra vez con el BASIC
+C 0x8832 por debajo de la pantalla, nada
+C 0x8835 y por encima, tampoco
+C 0x8838 de 0x5800 en adelante son colores
+C 0x8840 el tercio de la pantalla
+C 0x8842 el cuadro dentro del tercio, por ocho lineas
+C 0x884d la direccion de la VRAM, la mitad baja
+C 0x8850 y la alta: aqui se lee, no se escribe, pero la VRAM tambien se puede escribir detras
+C 0x8853 las ocho lineas del cuadro
+C 0x8858 en el Spectrum la linea de debajo esta 256 bytes mas alla
+C 0x885c ya estan todos
+C 0x8862 el cuadro de la derecha
+C 0x8863 256 cuadros por tercio
+C 0x8866 el tercio siguiente
+C 0x886b quedan
+C 0x8873 de 0x5800 a la fila y columna
+C 0x8877 ocho lineas por cuadro
+C 0x887d la tabla de colores del VDP empieza en 0x2000
+C 0x8880 un cuadro de color
+C 0x8882 el color entero
+C 0x8885 la tinta
+C 0x888b su sitio en la tabla
+C 0x8890 los tres del papel
+C 0x8893 el papel
+C 0x889b tinta y papel juntos
+C 0x889c las ocho lineas del mismo color
+C 0x889e un byte a la VRAM
+C 0x88a0 da tiempo al VDP
+C 0x88a2 ocho veces
+C 0x88a5 el cuadro siguiente
+C 0x88a9 quedan cuadros
+C 0x8801 las ranuras con toda la RAM, que las encontro SLOT
+C 0x8829 las ranuras primarias
+C 0x882d las ranuras primarias
+C 0x8856 un byte a la VRAM
+C 0x8876 HL por 8
+C 0x8878 al VDP
+C 0x8888 los ocho colores del Spectrum en el MSX, en la mitad alta
+C 0x8896 los mismos, en la mitad baja

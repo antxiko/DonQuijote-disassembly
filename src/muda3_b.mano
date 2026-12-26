@@ -1,0 +1,9 @@
+B b210 Pone la aventura, que es un programa en BASIC, en 0x8000 y la echa a andar.
+L b210 arranca_la_aventura
+b210 el programa, donde lo deja la cinta
+b213 donde tiene que estar un programa en BASIC
+b216 lo que ocupa
+b21b donde acaba
+b21e VARTAB: detras van las variables
+b221 el BASIC lo pone en marcha
+D b20f 0xb210 hueco un byte entre el programa y este trozo

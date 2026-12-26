@@ -1,0 +1,9 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0x88e3 El fichero trae un programa en BASIC en fichas y este trozo, que lo pone en 0x8000 y lo echa a andar.
+L 0x88e3 arranca
+C 0x88e3 el programa, donde lo deja la cinta
+C 0x88e6 donde tiene que estar un programa en BASIC
+C 0x88e9 sus 226 bytes
+C 0x88ee donde acaba
+C 0x88f1 VARTAB: detras van las variables
+C 0x88f4 el BASIC lo pone en marcha

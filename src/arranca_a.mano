@@ -1,0 +1,8 @@
+B 88e3 El fichero trae un programa en BASIC en fichas y este trozo, que lo pone en 0x8000 y lo echa a andar.
+L 88e3 arranca
+88e3 el programa, donde lo deja la cinta
+88e6 donde tiene que estar un programa en BASIC
+88e9 sus 226 bytes
+88ee donde acaba
+88f1 VARTAB: detras van las variables
+88f4 el BASIC lo pone en marcha

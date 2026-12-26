@@ -1,0 +1,11 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0xb639 Pone la aventura, que es un programa en BASIC, en 0x8000 y la echa a andar.
+L 0xb639 arranca_la_aventura
+D 0xb638 0xb639 hueco un byte entre el programa y este trozo
+D 0xb64d 0xb64e detras un byte de mas
+C 0xb639 el programa, donde lo deja la cinta
+C 0xb63c donde tiene que estar un programa en BASIC
+C 0xb63f lo que ocupa
+C 0xb644 donde acaba
+C 0xb647 VARTAB: detras van las variables
+C 0xb64a el BASIC lo pone en marcha

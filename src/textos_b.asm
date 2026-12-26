@@ -1,0 +1,2085 @@
+; ==========================================================================
+; DON QUIJOTE - MSX (Dinamic) - los textos, las palabras y la letra (QUIJ1, cara B)
+; ==========================================================================
+; Generado por tools/mkasm.py a partir del trazado de flujo real.
+; Los comentarios provienen de tools/../src/*.notes y estan anclados a
+; direccion, de modo que sobreviven a un retrazado.
+; ==========================================================================
+
+	org 0x04aea
+
+
+; ----------------------------------------------------------------------
+; DATOS sitio_1: Sitio 1: BONITOS ESTOS PARAJES DE LA MANCHA. AHORA LAS OVEJAS
+;   TE IMPIDEN EL ACCESO HACIA EL OESTE. EL CAMINO SIGUE HACIA EL ESTE.
+;   0x4aea..0x4b66  (124 bytes)
+
+; ----------------------------------------------------------------------
+; Las descripciones de los sitios. Cada ficha: el numero, el largo (dos bytes), el texto y un 0.
+; ----------------------------------------------------------------------
+DATA_sitio_1:
+	defb 001h,078h,000h	; 4aea
+	defb 042h,04fh,04eh,049h,054h,04fh,053h,020h,045h,053h,054h,04fh,053h,020h,050h,041h,052h,041h,04ah,045h,053h,020h,044h,045h,020h,04ch,041h,020h,04dh,041h,04eh,043h,048h,041h,02eh,020h,041h,048h,04fh,052h,041h,020h,04ch,041h,053h,020h,04fh,056h,045h,04ah,041h,053h,020h,054h,045h,020h,049h,04dh,050h,049h,044h,045h,04eh,020h,045h,04ch,020h,041h,043h,043h,045h,053h,04fh,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,04fh,045h,053h,054h,045h,02eh,020h,045h,04ch,020h,043h,041h,04dh,049h,04eh,04fh,020h,053h,049h,047h,055h,045h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,045h,053h,054h,045h,02eh	; 4aed  BONITOS ESTOS PARAJES DE LA MANCHA. AHORA LAS OVEJAS TE IMPIDEN EL ACCESO HACIA EL OESTE. EL CAMINO SIGUE HACIA EL ESTE.
+	defb 000h	; 4b65
+
+; ----------------------------------------------------------------------
+; DATOS sitio_2: Sitio 2: UN CARRO GUARDADO POR UNOS MONJES ESTA HACIENDO UN
+;   ALTO EN EL CAMINO. EL CAMINO VA DE OESTE A SUR.
+;   0x4b66..0x4bcc  (102 bytes)
+DATA_sitio_2:
+	defb 002h,062h,000h	; 4b66
+	defb 055h,04eh,020h,043h,041h,052h,052h,04fh,020h,047h,055h,041h,052h,044h,041h,044h,04fh,020h,050h,04fh,052h,020h,055h,04eh,04fh,053h,020h,04dh,04fh,04eh,04ah,045h,053h,020h,045h,053h,054h,041h,020h,048h,041h,043h,049h,045h,04eh,044h,04fh,020h,055h,04eh,020h,041h,04ch,054h,04fh,020h,045h,04eh,020h,045h,04ch,020h,043h,041h,04dh,049h,04eh,04fh,02eh,020h,045h,04ch,020h,043h,041h,04dh,049h,04eh,04fh,020h,056h,041h,020h,044h,045h,020h,04fh,045h,053h,054h,045h,020h,041h,020h,053h,055h,052h,02eh	; 4b69  UN CARRO GUARDADO POR UNOS MONJES ESTA HACIENDO UN ALTO EN EL CAMINO. EL CAMINO VA DE OESTE A SUR.
+	defb 000h	; 4bcb
+
+; ----------------------------------------------------------------------
+; DATOS sitio_21: Sitio 21: VAS POR UN CAMINO RODEANDO EL BOSQUE DE ENCINAS.
+;   ESTE LABERINTICO CAMINO SIGUE HACIA EL ESTE Y AL NORTE.
+;   0x4bcc..0x4c38  (108 bytes)
+DATA_sitio_21:
+	defb 015h,068h,000h	; 4bcc
+	defb 056h,041h,053h,020h,050h,04fh,052h,020h,055h,04eh,020h,043h,041h,04dh,049h,04eh,04fh,020h,052h,04fh,044h,045h,041h,04eh,044h,04fh,020h,045h,04ch,020h,042h,04fh,053h,051h,055h,045h,020h,044h,045h,020h,045h,04eh,043h,049h,04eh,041h,053h,02eh,020h,045h,053h,054h,045h,020h,04ch,041h,042h,045h,052h,049h,04eh,054h,049h,043h,04fh,020h,043h,041h,04dh,049h,04eh,04fh,020h,053h,049h,047h,055h,045h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,045h,053h,054h,045h,020h,059h,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,02eh	; 4bcf  VAS POR UN CAMINO RODEANDO EL BOSQUE DE ENCINAS. ESTE LABERINTICO CAMINO SIGUE HACIA EL ESTE Y AL NORTE.
+	defb 000h	; 4c37
+
+; ----------------------------------------------------------------------
+; DATOS sitio_22: Sitio 22: SIGUES EN ESTE ESPLENDIDO BOSQUE CUYOS ARBOLES
+;   DEJAN PASAR ALGUN QUE OTRO RAYO DE SOL. PUEDES IR AL SUR ESTE Y OESTE.
+;   0x4c38..0x4cb1  (121 bytes)
+DATA_sitio_22:
+	defb 016h,075h,000h	; 4c38
+	defb 053h,049h,047h,055h,045h,053h,020h,045h,04eh,020h,045h,053h,054h,045h,020h,045h,053h,050h,04ch,045h,04eh,044h,049h,044h,04fh,020h,042h,04fh,053h,051h,055h,045h,020h,043h,055h,059h,04fh,053h,020h,041h,052h,042h,04fh,04ch,045h,053h,020h,044h,045h,04ah,041h,04eh,020h,050h,041h,053h,041h,052h,020h,041h,04ch,047h,055h,04eh,020h,051h,055h,045h,020h,04fh,054h,052h,04fh,020h,052h,041h,059h,04fh,020h,044h,045h,020h,053h,04fh,04ch,02eh,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,053h,055h,052h,020h,045h,053h,054h,045h,020h,059h,020h,04fh,045h,053h,054h,045h,02eh	; 4c3b  SIGUES EN ESTE ESPLENDIDO BOSQUE CUYOS ARBOLES DEJAN PASAR ALGUN QUE OTRO RAYO DE SOL. PUEDES IR AL SUR ESTE Y OESTE.
+	defb 000h	; 4cb0
+
+; ----------------------------------------------------------------------
+; DATOS sitio_23: Sitio 23: LA FRONTERA ENTRE EL BOSQUE Y EL MONTE. TU ELIGES
+;   PUEDES IR AL ESTE O AL OESTE.
+;   0x4cb1..0x4d04  (83 bytes)
+DATA_sitio_23:
+	defb 017h,04fh,000h	; 4cb1
+	defb 04ch,041h,020h,046h,052h,04fh,04eh,054h,045h,052h,041h,020h,045h,04eh,054h,052h,045h,020h,045h,04ch,020h,042h,04fh,053h,051h,055h,045h,020h,059h,020h,045h,04ch,020h,04dh,04fh,04eh,054h,045h,02eh,020h,054h,055h,020h,045h,04ch,049h,047h,045h,053h,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,045h,053h,054h,045h,020h,04fh,020h,041h,04ch,020h,04fh,045h,053h,054h,045h,02eh	; 4cb4  LA FRONTERA ENTRE EL BOSQUE Y EL MONTE. TU ELIGES PUEDES IR AL ESTE O AL OESTE.
+	defb 000h	; 4d03
+
+; ----------------------------------------------------------------------
+; DATOS sitio_24: Sitio 24: ESTAS SUMERGIDO EN EL BOSQUE. LAS HOJA SECAS QUE
+;   HAN CAIDO DE LOS ARBOLES HACEN UNA ALFOMBRA EN EL SUELO. ESTE Y SUR SON
+;   TUS SALIDAS.
+;   0x4d04..0x4d8d  (137 bytes)
+DATA_sitio_24:
+	defb 018h,085h,000h	; 4d04
+	defb 045h,053h,054h,041h,053h,020h,053h,055h,04dh,045h,052h,047h,049h,044h,04fh,020h,045h,04eh,020h,045h,04ch,020h,042h,04fh,053h,051h,055h,045h,02eh,020h,04ch,041h,053h,020h,048h,04fh,04ah,041h,020h,053h,045h,043h,041h,053h,020h,051h,055h,045h,020h,048h,041h,04eh,020h,043h,041h,049h,044h,04fh,020h,044h,045h,020h,04ch,04fh,053h,020h,041h,052h,042h,04fh,04ch,045h,053h,020h,048h,041h,043h,045h,04eh,020h,055h,04eh,041h,020h,041h,04ch,046h,04fh,04dh,042h,052h,041h,020h,045h,04eh,020h,045h,04ch,020h,053h,055h,045h,04ch,04fh,02eh,020h,045h,053h,054h,045h,020h,059h,020h,053h,055h,052h,020h,053h,04fh,04eh,020h,054h,055h,053h,020h,053h,041h,04ch,049h,044h,041h,053h,02eh	; 4d07  ESTAS SUMERGIDO EN EL BOSQUE. LAS HOJA SECAS QUE HAN CAIDO DE LOS ARBOLES HACEN UNA ALFOMBRA EN EL SUELO. ESTE Y SUR SON TUS SALIDAS.
+	defb 000h	; 4d8c
+
+; ----------------------------------------------------------------------
+; DATOS sitio_25: Sitio 25: ESTE CAMINO EN PLENO BOSQUE DE LA MANCHA SE DIVIDE
+;   EN TRES. UNO VA AL SUR. OTRO AL NORTE Y EL ULTIMO AL OESTE.
+;   0x4d8d..0x4dff  (114 bytes)
+DATA_sitio_25:
+	defb 019h,06eh,000h	; 4d8d
+	defb 045h,053h,054h,045h,020h,043h,041h,04dh,049h,04eh,04fh,020h,045h,04eh,020h,050h,04ch,045h,04eh,04fh,020h,042h,04fh,053h,051h,055h,045h,020h,044h,045h,020h,04ch,041h,020h,04dh,041h,04eh,043h,048h,041h,020h,053h,045h,020h,044h,049h,056h,049h,044h,045h,020h,045h,04eh,020h,054h,052h,045h,053h,02eh,020h,055h,04eh,04fh,020h,056h,041h,020h,041h,04ch,020h,053h,055h,052h,02eh,020h,04fh,054h,052h,04fh,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,020h,059h,020h,045h,04ch,020h,055h,04ch,054h,049h,04dh,04fh,020h,041h,04ch,020h,04fh,045h,053h,054h,045h,02eh	; 4d90  ESTE CAMINO EN PLENO BOSQUE DE LA MANCHA SE DIVIDE EN TRES. UNO VA AL SUR. OTRO AL NORTE Y EL ULTIMO AL OESTE.
+	defb 000h	; 4dfe
+
+; ----------------------------------------------------------------------
+; DATOS sitio_26: Sitio 26: DESDE ESTA ZONA DEL BOSQUE PUEDES DIVISAR NO MUY
+;   LEJOS EN DIRECCION OESTE UN PUEBLECILLO. EL BOSQUE PROSIGUE HACIA EL NORTE
+;   Y ESTE.
+;   0x4dff..0x4e86  (135 bytes)
+DATA_sitio_26:
+	defb 01ah,083h,000h	; 4dff
+	defb 044h,045h,053h,044h,045h,020h,045h,053h,054h,041h,020h,05ah,04fh,04eh,041h,020h,044h,045h,04ch,020h,042h,04fh,053h,051h,055h,045h,020h,050h,055h,045h,044h,045h,053h,020h,044h,049h,056h,049h,053h,041h,052h,020h,04eh,04fh,020h,04dh,055h,059h,020h,04ch,045h,04ah,04fh,053h,020h,045h,04eh,020h,044h,049h,052h,045h,043h,043h,049h,04fh,04eh,020h,04fh,045h,053h,054h,045h,020h,055h,04eh,020h,050h,055h,045h,042h,04ch,045h,043h,049h,04ch,04ch,04fh,02eh,020h,045h,04ch,020h,042h,04fh,053h,051h,055h,045h,020h,050h,052h,04fh,053h,049h,047h,055h,045h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,04eh,04fh,052h,054h,045h,020h,059h,020h,045h,053h,054h,045h,02eh	; 4e02  DESDE ESTA ZONA DEL BOSQUE PUEDES DIVISAR NO MUY LEJOS EN DIRECCION OESTE UN PUEBLECILLO. EL BOSQUE PROSIGUE HACIA EL NORTE Y ESTE.
+	defb 000h	; 4e85
+
+; ----------------------------------------------------------------------
+; DATOS sitio_27: Sitio 27: BOSQUE Y MAS BOSQUE. TODOS LOS CAMINOS LLEVAN AL
+;   BOSQUE. PUEDES ELEGIR ENTRE ESTE OESTE Y NORTE.
+;   0x4e86..0x4eea  (100 bytes)
+DATA_sitio_27:
+	defb 01bh,060h,000h	; 4e86
+	defb 042h,04fh,053h,051h,055h,045h,020h,059h,020h,04dh,041h,053h,020h,042h,04fh,053h,051h,055h,045h,02eh,020h,054h,04fh,044h,04fh,053h,020h,04ch,04fh,053h,020h,043h,041h,04dh,049h,04eh,04fh,053h,020h,04ch,04ch,045h,056h,041h,04eh,020h,041h,04ch,020h,042h,04fh,053h,051h,055h,045h,02eh,020h,050h,055h,045h,044h,045h,053h,020h,045h,04ch,045h,047h,049h,052h,020h,045h,04eh,054h,052h,045h,020h,045h,053h,054h,045h,020h,04fh,045h,053h,054h,045h,020h,059h,020h,04eh,04fh,052h,054h,045h,02eh	; 4e89  BOSQUE Y MAS BOSQUE. TODOS LOS CAMINOS LLEVAN AL BOSQUE. PUEDES ELEGIR ENTRE ESTE OESTE Y NORTE.
+	defb 000h	; 4ee9
+
+; ----------------------------------------------------------------------
+; DATOS sitio_28: Sitio 28: SIGUES UN CAMINILLO POR EL BOSQUE. UNA PUERTA DE
+;   UNA POSADA SE HALLA HACIA EL SUR. TAMBIEN PUEDES IR AL ESTE Y OESTE.
+;   0x4eea..0x4f63  (121 bytes)
+DATA_sitio_28:
+	defb 01ch,075h,000h	; 4eea
+	defb 053h,049h,047h,055h,045h,053h,020h,055h,04eh,020h,043h,041h,04dh,049h,04eh,049h,04ch,04ch,04fh,020h,050h,04fh,052h,020h,045h,04ch,020h,042h,04fh,053h,051h,055h,045h,02eh,020h,055h,04eh,041h,020h,050h,055h,045h,052h,054h,041h,020h,044h,045h,020h,055h,04eh,041h,020h,050h,04fh,053h,041h,044h,041h,020h,053h,045h,020h,048h,041h,04ch,04ch,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,053h,055h,052h,02eh,020h,054h,041h,04dh,042h,049h,045h,04eh,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,045h,053h,054h,045h,020h,059h,020h,04fh,045h,053h,054h,045h,02eh	; 4eed  SIGUES UN CAMINILLO POR EL BOSQUE. UNA PUERTA DE UNA POSADA SE HALLA HACIA EL SUR. TAMBIEN PUEDES IR AL ESTE Y OESTE.
+	defb 000h	; 4f62
+
+; ----------------------------------------------------------------------
+; DATOS sitio_29: Sitio 29: UN NARANJO EN LA MANCHA!TAN RARO COMO UN MANZANO!
+;   ESTO PARECE IMPOSIBLE PERO ES CIERTO. UN CAMINO VA DE NORTE A OESTE.
+;   0x4f63..0x4fdd  (122 bytes)
+DATA_sitio_29:
+	defb 01dh,076h,000h	; 4f63
+	defb 055h,04eh,020h,04eh,041h,052h,041h,04eh,04ah,04fh,020h,045h,04eh,020h,04ch,041h,020h,04dh,041h,04eh,043h,048h,041h,021h,054h,041h,04eh,020h,052h,041h,052h,04fh,020h,043h,04fh,04dh,04fh,020h,055h,04eh,020h,04dh,041h,04eh,05ah,041h,04eh,04fh,021h,020h,045h,053h,054h,04fh,020h,050h,041h,052h,045h,043h,045h,020h,049h,04dh,050h,04fh,053h,049h,042h,04ch,045h,020h,050h,045h,052h,04fh,020h,045h,053h,020h,043h,049h,045h,052h,054h,04fh,02eh,020h,055h,04eh,020h,043h,041h,04dh,049h,04eh,04fh,020h,056h,041h,020h,044h,045h,020h,04eh,04fh,052h,054h,045h,020h,041h,020h,04fh,045h,053h,054h,045h,02eh	; 4f66  UN NARANJO EN LA MANCHA!TAN RARO COMO UN MANZANO! ESTO PARECE IMPOSIBLE PERO ES CIERTO. UN CAMINO VA DE NORTE A OESTE.
+	defb 000h	; 4fdc
+
+; ----------------------------------------------------------------------
+; DATOS sitio_31: Sitio 31: SOMBRIA Y TENEBROSA ESTA CALLE DE ALMAGRO. UNA
+;   CALLE VA DE ESTE A SUR.
+;   0x4fdd..0x5027  (74 bytes)
+DATA_sitio_31:
+	defb 01fh,046h,000h	; 4fdd
+	defb 053h,04fh,04dh,042h,052h,049h,041h,020h,059h,020h,054h,045h,04eh,045h,042h,052h,04fh,053h,041h,020h,045h,053h,054h,041h,020h,043h,041h,04ch,04ch,045h,020h,044h,045h,020h,041h,04ch,04dh,041h,047h,052h,04fh,02eh,020h,055h,04eh,041h,020h,043h,041h,04ch,04ch,045h,020h,056h,041h,020h,044h,045h,020h,045h,053h,054h,045h,020h,041h,020h,053h,055h,052h,02eh	; 4fe0  SOMBRIA Y TENEBROSA ESTA CALLE DE ALMAGRO. UNA CALLE VA DE ESTE A SUR.
+	defb 000h	; 5026
+
+; ----------------------------------------------------------------------
+; DATOS sitio_32: Sitio 32: AL NORTE PUEDES VER EN LA LEJANIA UN MOLINO.
+;   MIENTRAS DESDE ESTA HERMOSA CALLE DE ALMAGRO PUEDES IR AL ESTE.
+;   0x5027..0x5097  (112 bytes)
+DATA_sitio_32:
+	defb 020h,06ch,000h	; 5027
+	defb 041h,04ch,020h,04eh,04fh,052h,054h,045h,020h,050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,020h,045h,04eh,020h,04ch,041h,020h,04ch,045h,04ah,041h,04eh,049h,041h,020h,055h,04eh,020h,04dh,04fh,04ch,049h,04eh,04fh,02eh,020h,04dh,049h,045h,04eh,054h,052h,041h,053h,020h,044h,045h,053h,044h,045h,020h,045h,053h,054h,041h,020h,048h,045h,052h,04dh,04fh,053h,041h,020h,043h,041h,04ch,04ch,045h,020h,044h,045h,020h,041h,04ch,04dh,041h,047h,052h,04fh,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,045h,053h,054h,045h,02eh	; 502a  AL NORTE PUEDES VER EN LA LEJANIA UN MOLINO. MIENTRAS DESDE ESTA HERMOSA CALLE DE ALMAGRO PUEDES IR AL ESTE.
+	defb 000h	; 5096
+
+; ----------------------------------------------------------------------
+; DATOS sitio_33: Sitio 33: ESTAS EN LA PLAZA MAYOR. TRES SON LAS CALLES QUE
+;   NACEN EN ESTA PLAZA: UNA AL NORTE OTRA AL SUR Y UNA TERCERA AL OESTE.
+;   0x5097..0x5111  (122 bytes)
+DATA_sitio_33:
+	defb 021h,076h,000h	; 5097
+	defb 045h,053h,054h,041h,053h,020h,045h,04eh,020h,04ch,041h,020h,050h,04ch,041h,05ah,041h,020h,04dh,041h,059h,04fh,052h,02eh,020h,054h,052h,045h,053h,020h,053h,04fh,04eh,020h,04ch,041h,053h,020h,043h,041h,04ch,04ch,045h,053h,020h,051h,055h,045h,020h,04eh,041h,043h,045h,04eh,020h,045h,04eh,020h,045h,053h,054h,041h,020h,050h,04ch,041h,05ah,041h,03ah,020h,055h,04eh,041h,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,020h,04fh,054h,052h,041h,020h,041h,04ch,020h,053h,055h,052h,020h,059h,020h,055h,04eh,041h,020h,054h,045h,052h,043h,045h,052h,041h,020h,041h,04ch,020h,04fh,045h,053h,054h,045h,02eh	; 509a  ESTAS EN LA PLAZA MAYOR. TRES SON LAS CALLES QUE NACEN EN ESTA PLAZA: UNA AL NORTE OTRA AL SUR Y UNA TERCERA AL OESTE.
+	defb 000h	; 5110
+
+; ----------------------------------------------------------------------
+; DATOS sitio_34: Sitio 34: ESTE CALLEJON SE ACABA AQUI. ESTO NO TIENE SALIDA
+;   AUNQUE QUIZAS ESA PUERTA HACIA EL SUR O ESA HACIA EL OESTE TE ABRAN NUEVOS
+;   MUNDOS. YO IRIA AL SUR.
+;   0x5111..0x51a9  (152 bytes)
+DATA_sitio_34:
+	defb 022h,094h,000h	; 5111
+	defb 045h,053h,054h,045h,020h,043h,041h,04ch,04ch,045h,04ah,04fh,04eh,020h,053h,045h,020h,041h,043h,041h,042h,041h,020h,041h,051h,055h,049h,02eh,020h,045h,053h,054h,04fh,020h,04eh,04fh,020h,054h,049h,045h,04eh,045h,020h,053h,041h,04ch,049h,044h,041h,020h,041h,055h,04eh,051h,055h,045h,020h,051h,055h,049h,05ah,041h,053h,020h,045h,053h,041h,020h,050h,055h,045h,052h,054h,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,053h,055h,052h,020h,04fh,020h,045h,053h,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,04fh,045h,053h,054h,045h,020h,054h,045h,020h,041h,042h,052h,041h,04eh,020h,04eh,055h,045h,056h,04fh,053h,020h,04dh,055h,04eh,044h,04fh,053h,02eh,020h,059h,04fh,020h,049h,052h,049h,041h,020h,041h,04ch,020h,053h,055h,052h,02eh	; 5114  ESTE CALLEJON SE ACABA AQUI. ESTO NO TIENE SALIDA AUNQUE QUIZAS ESA PUERTA HACIA EL SUR O ESA HACIA EL OESTE TE ABRAN NUEVOS MUNDOS. YO IRIA AL SUR.
+	defb 000h	; 51a8
+
+; ----------------------------------------------------------------------
+; DATOS sitio_3: Sitio 3: QUE ARIDAS SON LAS TIERRAS EN ESTOS PARAJES
+;   MANCHEGOS. EL CAMINO SE ACABA AQUI. PARA VOLVER VES AL SUR.
+;   0x51a9..0x5214  (107 bytes)
+DATA_sitio_3:
+	defb 003h,067h,000h	; 51a9
+	defb 051h,055h,045h,020h,041h,052h,049h,044h,041h,053h,020h,053h,04fh,04eh,020h,04ch,041h,053h,020h,054h,049h,045h,052h,052h,041h,053h,020h,045h,04eh,020h,045h,053h,054h,04fh,053h,020h,050h,041h,052h,041h,04ah,045h,053h,020h,04dh,041h,04eh,043h,048h,045h,047h,04fh,053h,02eh,020h,045h,04ch,020h,043h,041h,04dh,049h,04eh,04fh,020h,053h,045h,020h,041h,043h,041h,042h,041h,020h,041h,051h,055h,049h,02eh,020h,050h,041h,052h,041h,020h,056h,04fh,04ch,056h,045h,052h,020h,056h,045h,053h,020h,041h,04ch,020h,053h,055h,052h,02eh	; 51ac  QUE ARIDAS SON LAS TIERRAS EN ESTOS PARAJES MANCHEGOS. EL CAMINO SE ACABA AQUI. PARA VOLVER VES AL SUR.
+	defb 000h	; 5213
+
+; ----------------------------------------------------------------------
+; DATOS sitio_4: Sitio 4: DESDE ESTE LUGAR DE LA MANCHA PUEDES OBSERVAR HACIA
+;   EL ESTE UN TIPICO MOLINO. UN CAMINO VA DE SUR A NORTE.
+;   0x5214..0x5282  (110 bytes)
+DATA_sitio_4:
+	defb 004h,06ah,000h	; 5214
+	defb 044h,045h,053h,044h,045h,020h,045h,053h,054h,045h,020h,04ch,055h,047h,041h,052h,020h,044h,045h,020h,04ch,041h,020h,04dh,041h,04eh,043h,048h,041h,020h,050h,055h,045h,044h,045h,053h,020h,04fh,042h,053h,045h,052h,056h,041h,052h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,045h,053h,054h,045h,020h,055h,04eh,020h,054h,049h,050h,049h,043h,04fh,020h,04dh,04fh,04ch,049h,04eh,04fh,02eh,020h,055h,04eh,020h,043h,041h,04dh,049h,04eh,04fh,020h,056h,041h,020h,044h,045h,020h,053h,055h,052h,020h,041h,020h,04eh,04fh,052h,054h,045h,02eh	; 5217  DESDE ESTE LUGAR DE LA MANCHA PUEDES OBSERVAR HACIA EL ESTE UN TIPICO MOLINO. UN CAMINO VA DE SUR A NORTE.
+	defb 000h	; 5281
+
+; ----------------------------------------------------------------------
+; DATOS sitio_5: Sitio 5: ESTE CAMINO DE CARROS EN EL QUE TE HALLAS CONDUCE AL
+;   NORTE. EL PUEBLO QUEDA A TUS ESPALDAS AL SUR.
+;   0x5282..0x52e8  (102 bytes)
+DATA_sitio_5:
+	defb 005h,062h,000h	; 5282
+	defb 045h,053h,054h,045h,020h,043h,041h,04dh,049h,04eh,04fh,020h,044h,045h,020h,043h,041h,052h,052h,04fh,053h,020h,045h,04eh,020h,045h,04ch,020h,051h,055h,045h,020h,054h,045h,020h,048h,041h,04ch,04ch,041h,053h,020h,043h,04fh,04eh,044h,055h,043h,045h,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,02eh,020h,045h,04ch,020h,050h,055h,045h,042h,04ch,04fh,020h,051h,055h,045h,044h,041h,020h,041h,020h,054h,055h,053h,020h,045h,053h,050h,041h,04ch,044h,041h,053h,020h,041h,04ch,020h,053h,055h,052h,02eh	; 5285  ESTE CAMINO DE CARROS EN EL QUE TE HALLAS CONDUCE AL NORTE. EL PUEBLO QUEDA A TUS ESPALDAS AL SUR.
+	defb 000h	; 52e7
+
+; ----------------------------------------------------------------------
+; DATOS sitio_12: Sitio 12: BONITA Y ACOGEDORA ESTA HABITACION DE ALMAGRO.
+;   ESTA CASA TE RECUERDA A UNA MUY ESPECIAL. LA PUERTA ESTA AL ESTE.
+;   0x52e8..0x535c  (116 bytes)
+DATA_sitio_12:
+	defb 00ch,070h,000h	; 52e8
+	defb 042h,04fh,04eh,049h,054h,041h,020h,059h,020h,041h,043h,04fh,047h,045h,044h,04fh,052h,041h,020h,045h,053h,054h,041h,020h,048h,041h,042h,049h,054h,041h,043h,049h,04fh,04eh,020h,044h,045h,020h,041h,04ch,04dh,041h,047h,052h,04fh,02eh,020h,045h,053h,054h,041h,020h,043h,041h,053h,041h,020h,054h,045h,020h,052h,045h,043h,055h,045h,052h,044h,041h,020h,041h,020h,055h,04eh,041h,020h,04dh,055h,059h,020h,045h,053h,050h,045h,043h,049h,041h,04ch,02eh,020h,04ch,041h,020h,050h,055h,045h,052h,054h,041h,020h,045h,053h,054h,041h,020h,041h,04ch,020h,045h,053h,054h,045h,02eh	; 52eb  BONITA Y ACOGEDORA ESTA HABITACION DE ALMAGRO. ESTA CASA TE RECUERDA A UNA MUY ESPECIAL. LA PUERTA ESTA AL ESTE.
+	defb 000h	; 535b
+
+; ----------------------------------------------------------------------
+; DATOS sitio_13: Sitio 13: HAS ENTRADO AL INTERIOR DE LA BARBERIA. UN ESPEJO
+;   GOBIERNA LA PARED IZQUIERDA DE ESTA HABITACION. LA PUERTA DE SALIDA QUEDA
+;   AL NORTE.
+;   0x535c..0x53e5  (137 bytes)
+DATA_sitio_13:
+	defb 00dh,085h,000h	; 535c
+	defb 048h,041h,053h,020h,045h,04eh,054h,052h,041h,044h,04fh,020h,041h,04ch,020h,049h,04eh,054h,045h,052h,049h,04fh,052h,020h,044h,045h,020h,04ch,041h,020h,042h,041h,052h,042h,045h,052h,049h,041h,02eh,020h,055h,04eh,020h,045h,053h,050h,045h,04ah,04fh,020h,047h,04fh,042h,049h,045h,052h,04eh,041h,020h,04ch,041h,020h,050h,041h,052h,045h,044h,020h,049h,05ah,051h,055h,049h,045h,052h,044h,041h,020h,044h,045h,020h,045h,053h,054h,041h,020h,048h,041h,042h,049h,054h,041h,043h,049h,04fh,04eh,02eh,020h,04ch,041h,020h,050h,055h,045h,052h,054h,041h,020h,044h,045h,020h,053h,041h,04ch,049h,044h,041h,020h,051h,055h,045h,044h,041h,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,02eh	; 535f  HAS ENTRADO AL INTERIOR DE LA BARBERIA. UN ESPEJO GOBIERNA LA PARED IZQUIERDA DE ESTA HABITACION. LA PUERTA DE SALIDA QUEDA AL NORTE.
+	defb 000h	; 53e4
+
+; ----------------------------------------------------------------------
+; DATOS sitio_14: Sitio 14: ESTAS EN LA ENTRADA DE LA POSADA. UN HOMBRE VIGILA
+;   UNA PUERTA SITUADA HACIA EL ESTE. UN CARTEL CUELGA DE LA PARED. LA PUERTA
+;   DE SALIDA ESTA HACIA EL NORTE.
+;   0x53e5..0x5484  (159 bytes)
+DATA_sitio_14:
+	defb 00eh,09bh,000h	; 53e5
+	defb 045h,053h,054h,041h,053h,020h,045h,04eh,020h,04ch,041h,020h,045h,04eh,054h,052h,041h,044h,041h,020h,044h,045h,020h,04ch,041h,020h,050h,04fh,053h,041h,044h,041h,02eh,020h,055h,04eh,020h,048h,04fh,04dh,042h,052h,045h,020h,056h,049h,047h,049h,04ch,041h,020h,055h,04eh,041h,020h,050h,055h,045h,052h,054h,041h,020h,053h,049h,054h,055h,041h,044h,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,045h,053h,054h,045h,02eh,020h,055h,04eh,020h,043h,041h,052h,054h,045h,04ch,020h,043h,055h,045h,04ch,047h,041h,020h,044h,045h,020h,04ch,041h,020h,050h,041h,052h,045h,044h,02eh,020h,04ch,041h,020h,050h,055h,045h,052h,054h,041h,020h,044h,045h,020h,053h,041h,04ch,049h,044h,041h,020h,045h,053h,054h,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,04eh,04fh,052h,054h,045h,02eh	; 53e8  ESTAS EN LA ENTRADA DE LA POSADA. UN HOMBRE VIGILA UNA PUERTA SITUADA HACIA EL ESTE. UN CARTEL CUELGA DE LA PARED. LA PUERTA DE SALIDA ESTA HACIA EL NORTE.
+	defb 000h	; 5483
+
+; ----------------------------------------------------------------------
+; DATOS sitio_15: Sitio 15: UNA TENUE LUZ TE DEJA DIVISAR TRES PUERTAS:UNA
+;   HACIA EL ESTE OTRA AL SUR Y OTRA AL OESTE.POCA COSA MAS DE INTERES.
+;   0x5484..0x54fa  (118 bytes)
+DATA_sitio_15:
+	defb 00fh,072h,000h	; 5484
+	defb 055h,04eh,041h,020h,054h,045h,04eh,055h,045h,020h,04ch,055h,05ah,020h,054h,045h,020h,044h,045h,04ah,041h,020h,044h,049h,056h,049h,053h,041h,052h,020h,054h,052h,045h,053h,020h,050h,055h,045h,052h,054h,041h,053h,03ah,055h,04eh,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,045h,053h,054h,045h,020h,04fh,054h,052h,041h,020h,041h,04ch,020h,053h,055h,052h,020h,059h,020h,04fh,054h,052h,041h,020h,041h,04ch,020h,04fh,045h,053h,054h,045h,02eh,050h,04fh,043h,041h,020h,043h,04fh,053h,041h,020h,04dh,041h,053h,020h,044h,045h,020h,049h,04eh,054h,045h,052h,045h,053h,02eh	; 5487  UNA TENUE LUZ TE DEJA DIVISAR TRES PUERTAS:UNA HACIA EL ESTE OTRA AL SUR Y OTRA AL OESTE.POCA COSA MAS DE INTERES.
+	defb 000h	; 54f9
+
+; ----------------------------------------------------------------------
+; DATOS sitio_41: Sitio 41: ESTAS EN EL INTERIOR DE UNA OSCURA CUEVA. EL SUELO
+;   ESTA FORMADO POR UNA TIERRA REMOVIDA. LA SALIDA DE LA CUEVA ESTA HACIA EL
+;   ESTE.
+;   0x54fa..0x5580  (134 bytes)
+DATA_sitio_41:
+	defb 029h,082h,000h	; 54fa
+	defb 045h,053h,054h,041h,053h,020h,045h,04eh,020h,045h,04ch,020h,049h,04eh,054h,045h,052h,049h,04fh,052h,020h,044h,045h,020h,055h,04eh,041h,020h,04fh,053h,043h,055h,052h,041h,020h,043h,055h,045h,056h,041h,02eh,020h,045h,04ch,020h,053h,055h,045h,04ch,04fh,020h,045h,053h,054h,041h,020h,046h,04fh,052h,04dh,041h,044h,04fh,020h,050h,04fh,052h,020h,055h,04eh,041h,020h,054h,049h,045h,052h,052h,041h,020h,052h,045h,04dh,04fh,056h,049h,044h,041h,02eh,020h,04ch,041h,020h,053h,041h,04ch,049h,044h,041h,020h,044h,045h,020h,04ch,041h,020h,043h,055h,045h,056h,041h,020h,045h,053h,054h,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,045h,053h,054h,045h,02eh	; 54fd  ESTAS EN EL INTERIOR DE UNA OSCURA CUEVA. EL SUELO ESTA FORMADO POR UNA TIERRA REMOVIDA. LA SALIDA DE LA CUEVA ESTA HACIA EL ESTE.
+	defb 000h	; 557f
+
+; ----------------------------------------------------------------------
+; DATOS sitio_42: Sitio 42: HAS LLEGADO AL FINAL DEL CAMINO. PUEDES VER LA
+;   ENTRADA DE UNA CUEVA EN EL OESTE. UN LEON VIGILA ESTOS PARAJES. TAMBIEN
+;   PUEDES IR AL SUR.
+;   0x5580..0x560c  (140 bytes)
+DATA_sitio_42:
+	defb 02ah,088h,000h	; 5580
+	defb 048h,041h,053h,020h,04ch,04ch,045h,047h,041h,044h,04fh,020h,041h,04ch,020h,046h,049h,04eh,041h,04ch,020h,044h,045h,04ch,020h,043h,041h,04dh,049h,04eh,04fh,02eh,020h,050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,020h,04ch,041h,020h,045h,04eh,054h,052h,041h,044h,041h,020h,044h,045h,020h,055h,04eh,041h,020h,043h,055h,045h,056h,041h,020h,045h,04eh,020h,045h,04ch,020h,04fh,045h,053h,054h,045h,02eh,020h,055h,04eh,020h,04ch,045h,04fh,04eh,020h,056h,049h,047h,049h,04ch,041h,020h,045h,053h,054h,04fh,053h,020h,050h,041h,052h,041h,04ah,045h,053h,02eh,020h,054h,041h,04dh,042h,049h,045h,04eh,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,053h,055h,052h,02eh	; 5583  HAS LLEGADO AL FINAL DEL CAMINO. PUEDES VER LA ENTRADA DE UNA CUEVA EN EL OESTE. UN LEON VIGILA ESTOS PARAJES. TAMBIEN PUEDES IR AL SUR.
+	defb 000h	; 560b
+
+; ----------------------------------------------------------------------
+; DATOS sitio_44: Sitio 44: MIENTRA CAMINAS POR ESTE CAMINO QUE VA DE ESTE A
+;   NORTE LAS PIEDRAS VAN RODANDO HACIA ABAJO. YO NO MIRARIA ABAJO.
+;   0x560c..0x5680  (116 bytes)
+DATA_sitio_44:
+	defb 02ch,070h,000h	; 560c
+	defb 04dh,049h,045h,04eh,054h,052h,041h,020h,043h,041h,04dh,049h,04eh,041h,053h,020h,050h,04fh,052h,020h,045h,053h,054h,045h,020h,043h,041h,04dh,049h,04eh,04fh,020h,051h,055h,045h,020h,056h,041h,020h,044h,045h,020h,045h,053h,054h,045h,020h,041h,020h,04eh,04fh,052h,054h,045h,020h,04ch,041h,053h,020h,050h,049h,045h,044h,052h,041h,053h,020h,056h,041h,04eh,020h,052h,04fh,044h,041h,04eh,044h,04fh,020h,048h,041h,043h,049h,041h,020h,041h,042h,041h,04ah,04fh,02eh,020h,059h,04fh,020h,04eh,04fh,020h,04dh,049h,052h,041h,052h,049h,041h,020h,041h,042h,041h,04ah,04fh,02eh	; 560f  MIENTRA CAMINAS POR ESTE CAMINO QUE VA DE ESTE A NORTE LAS PIEDRAS VAN RODANDO HACIA ABAJO. YO NO MIRARIA ABAJO.
+	defb 000h	; 567f
+
+; ----------------------------------------------------------------------
+; DATOS sitio_43: Sitio 43: HAS LLEGADO A LA CIMA DEL MONTE. DESDE AQUI PUEDES
+;   VER UNA BELLISIMA VISTA DE LA MANCHA PUEDES IR AL SUR.
+;   0x5680..0x56ed  (109 bytes)
+DATA_sitio_43:
+	defb 02bh,069h,000h	; 5680
+	defb 048h,041h,053h,020h,04ch,04ch,045h,047h,041h,044h,04fh,020h,041h,020h,04ch,041h,020h,043h,049h,04dh,041h,020h,044h,045h,04ch,020h,04dh,04fh,04eh,054h,045h,02eh,020h,044h,045h,053h,044h,045h,020h,041h,051h,055h,049h,020h,050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,020h,055h,04eh,041h,020h,042h,045h,04ch,04ch,049h,053h,049h,04dh,041h,020h,056h,049h,053h,054h,041h,020h,044h,045h,020h,04ch,041h,020h,04dh,041h,04eh,043h,048h,041h,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,053h,055h,052h,02eh	; 5683  HAS LLEGADO A LA CIMA DEL MONTE. DESDE AQUI PUEDES VER UNA BELLISIMA VISTA DE LA MANCHA PUEDES IR AL SUR.
+	defb 000h	; 56ec
+
+; ----------------------------------------------------------------------
+; DATOS sitio_45: Sitio 45: UN ESTRECHISIMO SENDERO SE DIVIDE EN TRES CAMINOS
+;   A CUAL PEOR. UNO VA AL ESTE OTRO AL NORTE Y UN TERCERO AL SUR.
+;   0x56ed..0x5761  (116 bytes)
+DATA_sitio_45:
+	defb 02dh,070h,000h	; 56ed
+	defb 055h,04eh,020h,045h,053h,054h,052h,045h,043h,048h,049h,053h,049h,04dh,04fh,020h,053h,045h,04eh,044h,045h,052h,04fh,020h,053h,045h,020h,044h,049h,056h,049h,044h,045h,020h,045h,04eh,020h,054h,052h,045h,053h,020h,043h,041h,04dh,049h,04eh,04fh,053h,020h,041h,020h,043h,055h,041h,04ch,020h,050h,045h,04fh,052h,02eh,020h,055h,04eh,04fh,020h,056h,041h,020h,041h,04ch,020h,045h,053h,054h,045h,020h,04fh,054h,052h,04fh,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,020h,059h,020h,055h,04eh,020h,054h,045h,052h,043h,045h,052h,04fh,020h,041h,04ch,020h,053h,055h,052h,02eh	; 56f0  UN ESTRECHISIMO SENDERO SE DIVIDE EN TRES CAMINOS A CUAL PEOR. UNO VA AL ESTE OTRO AL NORTE Y UN TERCERO AL SUR.
+	defb 000h	; 5760
+
+; ----------------------------------------------------------------------
+; DATOS sitio_46: Sitio 46: DESDE ESTE PUNTO DE LA COLINA PUEDES IR HACIA EL
+;   BOSQUE AL OESTE O SEGUIR EN EL MONTE AL NORTE O AL SUR.
+;   0x5761..0x57cd  (108 bytes)
+DATA_sitio_46:
+	defb 02eh,068h,000h	; 5761
+	defb 044h,045h,053h,044h,045h,020h,045h,053h,054h,045h,020h,050h,055h,04eh,054h,04fh,020h,044h,045h,020h,04ch,041h,020h,043h,04fh,04ch,049h,04eh,041h,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,042h,04fh,053h,051h,055h,045h,020h,041h,04ch,020h,04fh,045h,053h,054h,045h,020h,04fh,020h,053h,045h,047h,055h,049h,052h,020h,045h,04eh,020h,045h,04ch,020h,04dh,04fh,04eh,054h,045h,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,020h,04fh,020h,041h,04ch,020h,053h,055h,052h,02eh	; 5764  DESDE ESTE PUNTO DE LA COLINA PUEDES IR HACIA EL BOSQUE AL OESTE O SEGUIR EN EL MONTE AL NORTE O AL SUR.
+	defb 000h	; 57cc
+
+; ----------------------------------------------------------------------
+; DATOS sitio_47: Sitio 47: ESTAS AL PIE DE LAS COLINAS. UN EMPINADISIMO
+;   SENDERO VA HACIA EL NORTE. SI TIENES VERTIGO MAS VALE QUE VAYAS AL SUR.
+;   0x57cd..0x5845  (120 bytes)
+DATA_sitio_47:
+	defb 02fh,074h,000h	; 57cd
+	defb 045h,053h,054h,041h,053h,020h,041h,04ch,020h,050h,049h,045h,020h,044h,045h,020h,04ch,041h,053h,020h,043h,04fh,04ch,049h,04eh,041h,053h,02eh,020h,055h,04eh,020h,045h,04dh,050h,049h,04eh,041h,044h,049h,053h,049h,04dh,04fh,020h,053h,045h,04eh,044h,045h,052h,04fh,020h,056h,041h,020h,048h,041h,043h,049h,041h,020h,045h,04ch,020h,04eh,04fh,052h,054h,045h,02eh,020h,053h,049h,020h,054h,049h,045h,04eh,045h,053h,020h,056h,045h,052h,054h,049h,047h,04fh,020h,04dh,041h,053h,020h,056h,041h,04ch,045h,020h,051h,055h,045h,020h,056h,041h,059h,041h,053h,020h,041h,04ch,020h,053h,055h,052h,02eh	; 57d0  ESTAS AL PIE DE LAS COLINAS. UN EMPINADISIMO SENDERO VA HACIA EL NORTE. SI TIENES VERTIGO MAS VALE QUE VAYAS AL SUR.
+	defb 000h	; 5844
+
+; ----------------------------------------------------------------------
+; DATOS sitio_16: Sitio 16: ESTAS EN UN DORMITORIO DE LA POSADA. UNA VENTANA
+;   ES LO UNICO QUE ROMPE CON LA REGULARIDAD DE LA PARED. PUEDES IR AL OESTE.
+;   0x5845..0x58c3  (126 bytes)
+DATA_sitio_16:
+	defb 010h,07ah,000h	; 5845
+	defb 045h,053h,054h,041h,053h,020h,045h,04eh,020h,055h,04eh,020h,044h,04fh,052h,04dh,049h,054h,04fh,052h,049h,04fh,020h,044h,045h,020h,04ch,041h,020h,050h,04fh,053h,041h,044h,041h,02eh,020h,055h,04eh,041h,020h,056h,045h,04eh,054h,041h,04eh,041h,020h,045h,053h,020h,04ch,04fh,020h,055h,04eh,049h,043h,04fh,020h,051h,055h,045h,020h,052h,04fh,04dh,050h,045h,020h,043h,04fh,04eh,020h,04ch,041h,020h,052h,045h,047h,055h,04ch,041h,052h,049h,044h,041h,044h,020h,044h,045h,020h,04ch,041h,020h,050h,041h,052h,045h,044h,02eh,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,04fh,045h,053h,054h,045h,02eh	; 5848  ESTAS EN UN DORMITORIO DE LA POSADA. UNA VENTANA ES LO UNICO QUE ROMPE CON LA REGULARIDAD DE LA PARED. PUEDES IR AL OESTE.
+	defb 000h	; 58c2
+
+; ----------------------------------------------------------------------
+; DATOS sitio_17: Sitio 17: UNA DE LAS DOS HABITACIONES DE LA POSADA. A TRAVES
+;   DE LA VENTANA PUEDES VER EL BONITO PAISAJE. PUEDES IR AL NORTE.
+;   0x58c3..0x5939  (118 bytes)
+DATA_sitio_17:
+	defb 011h,072h,000h	; 58c3
+	defb 055h,04eh,041h,020h,044h,045h,020h,04ch,041h,053h,020h,044h,04fh,053h,020h,048h,041h,042h,049h,054h,041h,043h,049h,04fh,04eh,045h,053h,020h,044h,045h,020h,04ch,041h,020h,050h,04fh,053h,041h,044h,041h,02eh,020h,041h,020h,054h,052h,041h,056h,045h,053h,020h,044h,045h,020h,04ch,041h,020h,056h,045h,04eh,054h,041h,04eh,041h,020h,050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,020h,045h,04ch,020h,042h,04fh,04eh,049h,054h,04fh,020h,050h,041h,049h,053h,041h,04ah,045h,02eh,020h,050h,055h,045h,044h,045h,053h,020h,049h,052h,020h,041h,04ch,020h,04eh,04fh,052h,054h,045h,02eh	; 58c6  UNA DE LAS DOS HABITACIONES DE LA POSADA. A TRAVES DE LA VENTANA PUEDES VER EL BONITO PAISAJE. PUEDES IR AL NORTE.
+	defb 000h	; 5938
+
+; ----------------------------------------------------------------------
+; DATOS sitio_60: Sitio 60: ESTAS EN LA COPA DE UN NARANJO. ESTE ARBOL NO
+;   TIENE FRUTOS. ANTES DE QUE TE PUEDAS CAER BAJA.
+;   0x5939..0x599a  (97 bytes)
+DATA_sitio_60:
+	defb 03ch,05dh,000h	; 5939
+	defb 045h,053h,054h,041h,053h,020h,045h,04eh,020h,04ch,041h,020h,043h,04fh,050h,041h,020h,044h,045h,020h,055h,04eh,020h,04eh,041h,052h,041h,04eh,04ah,04fh,02eh,020h,045h,053h,054h,045h,020h,041h,052h,042h,04fh,04ch,020h,04eh,04fh,020h,054h,049h,045h,04eh,045h,020h,046h,052h,055h,054h,04fh,053h,02eh,020h,041h,04eh,054h,045h,053h,020h,044h,045h,020h,051h,055h,045h,020h,054h,045h,020h,050h,055h,045h,044h,041h,053h,020h,043h,041h,045h,052h,020h,042h,041h,04ah,041h,02eh	; 593c  ESTAS EN LA COPA DE UN NARANJO. ESTE ARBOL NO TIENE FRUTOS. ANTES DE QUE TE PUEDAS CAER BAJA.
+	defb 000h	; 5999
+
+; ----------------------------------------------------------------------
+; DATOS sitio_201: Sitio 201: SI EN ESTA PARTE QUIERES JUGAR LA CLAVE TENDRAS
+;   QUE TECLEAR.
+;   0x599a..0x59da  (64 bytes)
+DATA_sitio_201:
+	defb 0c9h,03ch,000h	; 599a
+	defb 053h,049h,020h,045h,04eh,020h,045h,053h,054h,041h,020h,050h,041h,052h,054h,045h,020h,051h,055h,049h,045h,052h,045h,053h,020h,04ah,055h,047h,041h,052h,020h,04ch,041h,020h,043h,04ch,041h,056h,045h,020h,054h,045h,04eh,044h,052h,041h,053h,020h,051h,055h,045h,020h,054h,045h,043h,04ch,045h,041h,052h,02eh	; 599d  SI EN ESTA PARTE QUIERES JUGAR LA CLAVE TENDRAS QUE TECLEAR.
+	defb 000h	; 59d9
+
+; ----------------------------------------------------------------------
+; DATOS fin_sitios: el final de la lista
+;   0x59da..0x59db  (1 bytes)
+DATA_fin_sitios:
+	defb 0ffh	; 59da
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_1: Mensaje 1: LAS OVEJAS TE IMPIDEN PASAR.
+;   0x59db..0x59fb  (32 bytes)
+
+; ----------------------------------------------------------------------
+; Los mensajes, con el mismo formato.
+; ----------------------------------------------------------------------
+DATA_mensaje_1:
+	defb 001h,01ch,000h	; 59db
+	defb 04ch,041h,053h,020h,04fh,056h,045h,04ah,041h,053h,020h,054h,045h,020h,049h,04dh,050h,049h,044h,045h,04eh,020h,050h,041h,053h,041h,052h,02eh	; 59de  LAS OVEJAS TE IMPIDEN PASAR.
+	defb 000h	; 59fa
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_2: Mensaje 2: EL PASTOR TE DA UN PAR DE GOLPES Y TE DEJA SECO.
+;   0x59fb..0x5a2f  (52 bytes)
+DATA_mensaje_2:
+	defb 002h,030h,000h	; 59fb
+	defb 045h,04ch,020h,050h,041h,053h,054h,04fh,052h,020h,054h,045h,020h,044h,041h,020h,055h,04eh,020h,050h,041h,052h,020h,044h,045h,020h,047h,04fh,04ch,050h,045h,053h,020h,059h,020h,054h,045h,020h,044h,045h,04ah,041h,020h,053h,045h,043h,04fh,02eh	; 59fe  EL PASTOR TE DA UN PAR DE GOLPES Y TE DEJA SECO.
+	defb 000h	; 5a2e
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_3: Mensaje 3: EL CARRO TE IMPIDE EL PASO.
+;   0x5a2f..0x5a4e  (31 bytes)
+DATA_mensaje_3:
+	defb 003h,01bh,000h	; 5a2f
+	defb 045h,04ch,020h,043h,041h,052h,052h,04fh,020h,054h,045h,020h,049h,04dh,050h,049h,044h,045h,020h,045h,04ch,020h,050h,041h,053h,04fh,02eh	; 5a32  EL CARRO TE IMPIDE EL PASO.
+	defb 000h	; 5a4d
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_4: Mensaje 4: AL SER MAS QUE TU TE VENCEN.
+;   0x5a4e..0x5a6e  (32 bytes)
+DATA_mensaje_4:
+	defb 004h,01ch,000h	; 5a4e
+	defb 041h,04ch,020h,053h,045h,052h,020h,04dh,041h,053h,020h,051h,055h,045h,020h,054h,055h,020h,054h,045h,020h,056h,045h,04eh,043h,045h,04eh,02eh	; 5a51  AL SER MAS QUE TU TE VENCEN.
+	defb 000h	; 5a6d
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_5: Mensaje 5: MONJE:"NO POR MUCHO MADRUGAR AMANECE MAS
+;   TEMPRANO"
+;   0x5a6e..0x5aa4  (54 bytes)
+DATA_mensaje_5:
+	defb 005h,032h,000h	; 5a6e
+	defb 04dh,04fh,04eh,04ah,045h,03ah,022h,04eh,04fh,020h,050h,04fh,052h,020h,04dh,055h,043h,048h,04fh,020h,04dh,041h,044h,052h,055h,047h,041h,052h,020h,041h,04dh,041h,04eh,045h,043h,045h,020h,04dh,041h,053h,020h,054h,045h,04dh,050h,052h,041h,04eh,04fh,022h	; 5a71  MONJE:"NO POR MUCHO MADRUGAR AMANECE MAS TEMPRANO"
+	defb 000h	; 5aa3
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_6: Mensaje 6: EL CARRO SE APARTA.
+;   0x5aa4..0x5abb  (23 bytes)
+DATA_mensaje_6:
+	defb 006h,013h,000h	; 5aa4
+	defb 045h,04ch,020h,043h,041h,052h,052h,04fh,020h,053h,045h,020h,041h,050h,041h,052h,054h,041h,02eh	; 5aa7  EL CARRO SE APARTA.
+	defb 000h	; 5aba
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_7: Mensaje 7: HAY UNA DONCELLA EN SU INTERIOR.
+;   0x5abb..0x5adf  (36 bytes)
+DATA_mensaje_7:
+	defb 007h,020h,000h	; 5abb
+	defb 048h,041h,059h,020h,055h,04eh,041h,020h,044h,04fh,04eh,043h,045h,04ch,04ch,041h,020h,045h,04eh,020h,053h,055h,020h,049h,04eh,054h,045h,052h,049h,04fh,052h,02eh	; 5abe  HAY UNA DONCELLA EN SU INTERIOR.
+	defb 000h	; 5ade
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_8: Mensaje 8: NO PUEDES.
+;   0x5adf..0x5aed  (14 bytes)
+DATA_mensaje_8:
+	defb 008h,00ah,000h	; 5adf
+	defb 04eh,04fh,020h,050h,055h,045h,044h,045h,053h,02eh	; 5ae2  NO PUEDES.
+	defb 000h	; 5aec
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_9: Mensaje 9: LOS MONJES TE LO IMPIDEN.
+;   0x5aed..0x5b0a  (29 bytes)
+DATA_mensaje_9:
+	defb 009h,019h,000h	; 5aed
+	defb 04ch,04fh,053h,020h,04dh,04fh,04eh,04ah,045h,053h,020h,054h,045h,020h,04ch,04fh,020h,049h,04dh,050h,049h,044h,045h,04eh,02eh	; 5af0  LOS MONJES TE LO IMPIDEN.
+	defb 000h	; 5b09
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_10: Mensaje 10: A UN MONJE SE LE CAE ALGO.
+;   0x5b0a..0x5b28  (30 bytes)
+DATA_mensaje_10:
+	defb 00ah,01ah,000h	; 5b0a
+	defb 041h,020h,055h,04eh,020h,04dh,04fh,04eh,04ah,045h,020h,053h,045h,020h,04ch,045h,020h,043h,041h,045h,020h,041h,04ch,047h,04fh,02eh	; 5b0d  A UN MONJE SE LE CAE ALGO.
+	defb 000h	; 5b27
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_11: Mensaje 11: EL VIENTO MUEVE SUS ASPAS.
+;   0x5b28..0x5b46  (30 bytes)
+DATA_mensaje_11:
+	defb 00bh,01ah,000h	; 5b28
+	defb 045h,04ch,020h,056h,049h,045h,04eh,054h,04fh,020h,04dh,055h,045h,056h,045h,020h,053h,055h,053h,020h,041h,053h,050h,041h,053h,02eh	; 5b2b  EL VIENTO MUEVE SUS ASPAS.
+	defb 000h	; 5b45
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_12: Mensaje 12: UNA DE LAS ASPAS TE DA UN GOLPE EN LA CABEZA.
+;   0x5b46..0x5b77  (49 bytes)
+DATA_mensaje_12:
+	defb 00ch,02dh,000h	; 5b46
+	defb 055h,04eh,041h,020h,044h,045h,020h,04ch,041h,053h,020h,041h,053h,050h,041h,053h,020h,054h,045h,020h,044h,041h,020h,055h,04eh,020h,047h,04fh,04ch,050h,045h,020h,045h,04eh,020h,04ch,041h,020h,043h,041h,042h,045h,05ah,041h,02eh	; 5b49  UNA DE LAS ASPAS TE DA UN GOLPE EN LA CABEZA.
+	defb 000h	; 5b76
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_13: Mensaje 13: PENSANDO QUE SON GIGANTES LUCHAS CONTRA ELLOS.
+;   TU LANZA SE ENGANCHA CON UNA DE LAS ASPAS Y CAES DESDE LAS ALTURAS AL
+;   SUELO.
+;   0x5b77..0x5bf6  (127 bytes)
+DATA_mensaje_13:
+	defb 00dh,07bh,000h	; 5b77
+	defb 050h,045h,04eh,053h,041h,04eh,044h,04fh,020h,051h,055h,045h,020h,053h,04fh,04eh,020h,047h,049h,047h,041h,04eh,054h,045h,053h,020h,04ch,055h,043h,048h,041h,053h,020h,043h,04fh,04eh,054h,052h,041h,020h,045h,04ch,04ch,04fh,053h,02eh,020h,054h,055h,020h,04ch,041h,04eh,05ah,041h,020h,053h,045h,020h,045h,04eh,047h,041h,04eh,043h,048h,041h,020h,043h,04fh,04eh,020h,055h,04eh,041h,020h,044h,045h,020h,04ch,041h,053h,020h,041h,053h,050h,041h,053h,020h,059h,020h,043h,041h,045h,053h,020h,044h,045h,053h,044h,045h,020h,04ch,041h,053h,020h,041h,04ch,054h,055h,052h,041h,053h,020h,041h,04ch,020h,053h,055h,045h,04ch,04fh,02eh	; 5b7a  PENSANDO QUE SON GIGANTES LUCHAS CONTRA ELLOS. TU LANZA SE ENGANCHA CON UNA DE LAS ASPAS Y CAES DESDE LAS ALTURAS AL SUELO.
+	defb 000h	; 5bf5
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_14: Mensaje 14: SON DE MADERA.
+;   0x5bf6..0x5c08  (18 bytes)
+DATA_mensaje_14:
+	defb 00eh,00eh,000h	; 5bf6
+	defb 053h,04fh,04eh,020h,044h,045h,020h,04dh,041h,044h,045h,052h,041h,02eh	; 5bf9  SON DE MADERA.
+	defb 000h	; 5c07
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_15: Mensaje 15: ES DE MADERA DE ENCINA.
+;   0x5c08..0x5c23  (27 bytes)
+DATA_mensaje_15:
+	defb 00fh,017h,000h	; 5c08
+	defb 045h,053h,020h,044h,045h,020h,04dh,041h,044h,045h,052h,041h,020h,044h,045h,020h,045h,04eh,043h,049h,04eh,041h,02eh	; 5c0b  ES DE MADERA DE ENCINA.
+	defb 000h	; 5c22
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_16: Mensaje 16: VES LA MANCHA.
+;   0x5c23..0x5c35  (18 bytes)
+DATA_mensaje_16:
+	defb 010h,00eh,000h	; 5c23
+	defb 056h,045h,053h,020h,04ch,041h,020h,04dh,041h,04eh,043h,048h,041h,02eh	; 5c26  VES LA MANCHA.
+	defb 000h	; 5c34
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_17: Mensaje 17: ENTRA UNA DONCELLA DULCINEA ES ELLA.
+;   FELICIDADES AMIGO LO HAS CONSEGUIDO.
+;   0x5c35..0x5c82  (77 bytes)
+DATA_mensaje_17:
+	defb 011h,049h,000h	; 5c35
+	defb 045h,04eh,054h,052h,041h,020h,055h,04eh,041h,020h,044h,04fh,04eh,043h,045h,04ch,04ch,041h,020h,044h,055h,04ch,043h,049h,04eh,045h,041h,020h,045h,053h,020h,045h,04ch,04ch,041h,02eh,020h,046h,045h,04ch,049h,043h,049h,044h,041h,044h,045h,053h,020h,041h,04dh,049h,047h,04fh,020h,04ch,04fh,020h,048h,041h,053h,020h,043h,04fh,04eh,053h,045h,047h,055h,049h,044h,04fh,02eh	; 5c38  ENTRA UNA DONCELLA DULCINEA ES ELLA. FELICIDADES AMIGO LO HAS CONSEGUIDO.
+	defb 000h	; 5c81
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_18: Mensaje 18: APARECE EL BARBERO Y TE AFEITA EL BARBERO SE
+;   VA Y SE OLVIDA LA BACIA.
+;   0x5c82..0x5ccb  (73 bytes)
+DATA_mensaje_18:
+	defb 012h,045h,000h	; 5c82
+	defb 041h,050h,041h,052h,045h,043h,045h,020h,045h,04ch,020h,042h,041h,052h,042h,045h,052h,04fh,020h,059h,020h,054h,045h,020h,041h,046h,045h,049h,054h,041h,020h,045h,04ch,020h,042h,041h,052h,042h,045h,052h,04fh,020h,053h,045h,020h,056h,041h,020h,059h,020h,053h,045h,020h,04fh,04ch,056h,049h,044h,041h,020h,04ch,041h,020h,042h,041h,043h,049h,041h,02eh	; 5c85  APARECE EL BARBERO Y TE AFEITA EL BARBERO SE VA Y SE OLVIDA LA BACIA.
+	defb 000h	; 5cca
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_19: Mensaje 19: APARECE EL BARBERO Y TE CORTA EL PELO. LUEGO
+;   SE VA.
+;   0x5ccb..0x5d02  (55 bytes)
+DATA_mensaje_19:
+	defb 013h,033h,000h	; 5ccb
+	defb 041h,050h,041h,052h,045h,043h,045h,020h,045h,04ch,020h,042h,041h,052h,042h,045h,052h,04fh,020h,059h,020h,054h,045h,020h,043h,04fh,052h,054h,041h,020h,045h,04ch,020h,050h,045h,04ch,04fh,02eh,020h,04ch,055h,045h,047h,04fh,020h,053h,045h,020h,056h,041h,02eh	; 5cce  APARECE EL BARBERO Y TE CORTA EL PELO. LUEGO SE VA.
+	defb 000h	; 5d01
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_20: Mensaje 20: ESTA CARA ME RECUERDA A ALGO.
+;   0x5d02..0x5d23  (33 bytes)
+DATA_mensaje_20:
+	defb 014h,01dh,000h	; 5d02
+	defb 045h,053h,054h,041h,020h,043h,041h,052h,041h,020h,04dh,045h,020h,052h,045h,043h,055h,045h,052h,044h,041h,020h,041h,020h,041h,04ch,047h,04fh,02eh	; 5d05  ESTA CARA ME RECUERDA A ALGO.
+	defb 000h	; 5d22
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_21: Mensaje 21: VIGILANTE:"NO PUEDE PASAR"
+;   0x5d23..0x5d41  (30 bytes)
+DATA_mensaje_21:
+	defb 015h,01ah,000h	; 5d23
+	defb 056h,049h,047h,049h,04ch,041h,04eh,054h,045h,03ah,022h,04eh,04fh,020h,050h,055h,045h,044h,045h,020h,050h,041h,053h,041h,052h,022h	; 5d26  VIGILANTE:"NO PUEDE PASAR"
+	defb 000h	; 5d40
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_22: Mensaje 22: VIGILANTE:"LE FALTA ALGUN DETALLE PARA SER UN
+;   BUEN CABALLERO"
+;   0x5d41..0x5d82  (65 bytes)
+DATA_mensaje_22:
+	defb 016h,03dh,000h	; 5d41
+	defb 056h,049h,047h,049h,04ch,041h,04eh,054h,045h,03ah,022h,04ch,045h,020h,046h,041h,04ch,054h,041h,020h,041h,04ch,047h,055h,04eh,020h,044h,045h,054h,041h,04ch,04ch,045h,020h,050h,041h,052h,041h,020h,053h,045h,052h,020h,055h,04eh,020h,042h,055h,045h,04eh,020h,043h,041h,042h,041h,04ch,04ch,045h,052h,04fh,022h	; 5d44  VIGILANTE:"LE FALTA ALGUN DETALLE PARA SER UN BUEN CABALLERO"
+	defb 000h	; 5d81
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_23: Mensaje 23: SOLO PARA CABALLEROS DE ALTO PLUMERO.
+;   0x5d82..0x5dab  (41 bytes)
+DATA_mensaje_23:
+	defb 017h,025h,000h	; 5d82
+	defb 053h,04fh,04ch,04fh,020h,050h,041h,052h,041h,020h,043h,041h,042h,041h,04ch,04ch,045h,052h,04fh,053h,020h,044h,045h,020h,041h,04ch,054h,04fh,020h,050h,04ch,055h,04dh,045h,052h,04fh,02eh	; 5d85  SOLO PARA CABALLEROS DE ALTO PLUMERO.
+	defb 000h	; 5daa
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_24: Mensaje 24: EL VIGILANTE ABRE LA PUERTA.
+;   0x5dab..0x5dcb  (32 bytes)
+DATA_mensaje_24:
+	defb 018h,01ch,000h	; 5dab
+	defb 045h,04ch,020h,056h,049h,047h,049h,04ch,041h,04eh,054h,045h,020h,041h,042h,052h,045h,020h,04ch,041h,020h,050h,055h,045h,052h,054h,041h,02eh	; 5dae  EL VIGILANTE ABRE LA PUERTA.
+	defb 000h	; 5dca
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_25: Mensaje 25: MIENTRAS LA HACES ALGO CAE AL SUELO.
+;   0x5dcb..0x5df3  (40 bytes)
+DATA_mensaje_25:
+	defb 019h,024h,000h	; 5dcb
+	defb 04dh,049h,045h,04eh,054h,052h,041h,053h,020h,04ch,041h,020h,048h,041h,043h,045h,053h,020h,041h,04ch,047h,04fh,020h,043h,041h,045h,020h,041h,04ch,020h,053h,055h,045h,04ch,04fh,02eh	; 5dce  MIENTRAS LA HACES ALGO CAE AL SUELO.
+	defb 000h	; 5df2
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_26: Mensaje 26: YA ESTA HECHA.
+;   0x5df3..0x5e05  (18 bytes)
+DATA_mensaje_26:
+	defb 01ah,00eh,000h	; 5df3
+	defb 059h,041h,020h,045h,053h,054h,041h,020h,048h,045h,043h,048h,041h,02eh	; 5df6  YA ESTA HECHA.
+	defb 000h	; 5e04
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_27: Mensaje 27: LA CAMA ESTA SIN HACER.
+;   0x5e05..0x5e20  (27 bytes)
+DATA_mensaje_27:
+	defb 01bh,017h,000h	; 5e05
+	defb 04ch,041h,020h,043h,041h,04dh,041h,020h,045h,053h,054h,041h,020h,053h,049h,04eh,020h,048h,041h,043h,045h,052h,02eh	; 5e08  LA CAMA ESTA SIN HACER.
+	defb 000h	; 5e1f
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_28: Mensaje 28: UNA COLCHA CUBRE LA CAMA.
+;   0x5e20..0x5e3d  (29 bytes)
+DATA_mensaje_28:
+	defb 01ch,019h,000h	; 5e20
+	defb 055h,04eh,041h,020h,043h,04fh,04ch,043h,048h,041h,020h,043h,055h,042h,052h,045h,020h,04ch,041h,020h,043h,041h,04dh,041h,02eh	; 5e23  UNA COLCHA CUBRE LA CAMA.
+	defb 000h	; 5e3c
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_29: Mensaje 29: PUEDES VER UN MATORRAL DE ROMERO.
+;   0x5e3d..0x5e62  (37 bytes)
+DATA_mensaje_29:
+	defb 01dh,021h,000h	; 5e3d
+	defb 050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,020h,055h,04eh,020h,04dh,041h,054h,04fh,052h,052h,041h,04ch,020h,044h,045h,020h,052h,04fh,04dh,045h,052h,04fh,02eh	; 5e40  PUEDES VER UN MATORRAL DE ROMERO.
+	defb 000h	; 5e61
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_30: Mensaje 30: YA LO HAS HECHO ANTES.
+;   0x5e62..0x5e7c  (26 bytes)
+DATA_mensaje_30:
+	defb 01eh,016h,000h	; 5e62
+	defb 059h,041h,020h,04ch,04fh,020h,048h,041h,053h,020h,048h,045h,043h,048h,04fh,020h,041h,04eh,054h,045h,053h,02eh	; 5e65  YA LO HAS HECHO ANTES.
+	defb 000h	; 5e7b
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_31: Mensaje 31: MUY BIEN.
+;   0x5e7c..0x5e89  (13 bytes)
+DATA_mensaje_31:
+	defb 01fh,009h,000h	; 5e7c
+	defb 04dh,055h,059h,020h,042h,049h,045h,04eh,02eh	; 5e7f  MUY BIEN.
+	defb 000h	; 5e88
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_32: Mensaje 32: EXCELENTE.
+;   0x5e89..0x5e97  (14 bytes)
+DATA_mensaje_32:
+	defb 020h,00ah,000h	; 5e89
+	defb 045h,058h,043h,045h,04ch,045h,04eh,054h,045h,02eh	; 5e8c  EXCELENTE.
+	defb 000h	; 5e96
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_33: Mensaje 33: EL LEON TE IMPIDE EL PASO; SE ENFADA Y TE
+;   MUERDE. ESTAS MUERTO.
+;   0x5e97..0x5eda  (67 bytes)
+DATA_mensaje_33:
+	defb 021h,03fh,000h	; 5e97
+	defb 045h,04ch,020h,04ch,045h,04fh,04eh,020h,054h,045h,020h,049h,04dh,050h,049h,044h,045h,020h,045h,04ch,020h,050h,041h,053h,04fh,03bh,020h,053h,045h,020h,045h,04eh,046h,041h,044h,041h,020h,059h,020h,054h,045h,020h,04dh,055h,045h,052h,044h,045h,02eh,020h,045h,053h,054h,041h,053h,020h,04dh,055h,045h,052h,054h,04fh,02eh	; 5e9a  EL LEON TE IMPIDE EL PASO; SE ENFADA Y TE MUERDE. ESTAS MUERTO.
+	defb 000h	; 5ed9
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_34: Mensaje 34: SIMPLEMENTE LE ACARICIAS CON LA PUNTA DE LA
+;   ESPADA.
+;   0x5eda..0x5f11  (55 bytes)
+DATA_mensaje_34:
+	defb 022h,033h,000h	; 5eda
+	defb 053h,049h,04dh,050h,04ch,045h,04dh,045h,04eh,054h,045h,020h,04ch,045h,020h,041h,043h,041h,052h,049h,043h,049h,041h,053h,020h,043h,04fh,04eh,020h,04ch,041h,020h,050h,055h,04eh,054h,041h,020h,044h,045h,020h,04ch,041h,020h,045h,053h,050h,041h,044h,041h,02eh	; 5edd  SIMPLEMENTE LE ACARICIAS CON LA PUNTA DE LA ESPADA.
+	defb 000h	; 5f10
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_35: Mensaje 35: NUNCA FALLA. LA MUSICA AMANSA A LAS FIERAS.
+;   0x5f11..0x5f40  (47 bytes)
+DATA_mensaje_35:
+	defb 023h,02bh,000h	; 5f11
+	defb 04eh,055h,04eh,043h,041h,020h,046h,041h,04ch,04ch,041h,02eh,020h,04ch,041h,020h,04dh,055h,053h,049h,043h,041h,020h,041h,04dh,041h,04eh,053h,041h,020h,041h,020h,04ch,041h,053h,020h,046h,049h,045h,052h,041h,053h,02eh	; 5f14  NUNCA FALLA. LA MUSICA AMANSA A LAS FIERAS.
+	defb 000h	; 5f3f
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_36: Mensaje 36: APARECE UN GRAN CALDERO.
+;   0x5f40..0x5f5c  (28 bytes)
+DATA_mensaje_36:
+	defb 024h,018h,000h	; 5f40
+	defb 041h,050h,041h,052h,045h,043h,045h,020h,055h,04eh,020h,047h,052h,041h,04eh,020h,043h,041h,04ch,044h,045h,052h,04fh,02eh	; 5f43  APARECE UN GRAN CALDERO.
+	defb 000h	; 5f5b
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_239: Mensaje 239: LLEVAS
+;   0x5f5c..0x5f66  (10 bytes)
+DATA_mensaje_239:
+	defb 0efh,006h,000h	; 5f5c
+	defb 04ch,04ch,045h,056h,041h,053h	; 5f5f
+	defb 000h	; 5f65
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_241: Mensaje 241: NO PUEDES
+;   0x5f66..0x5f73  (13 bytes)
+DATA_mensaje_241:
+	defb 0f1h,009h,000h	; 5f66
+	defb 04eh,04fh,020h,050h,055h,045h,044h,045h,053h	; 5f69  NO PUEDES
+	defb 000h	; 5f72
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_242: Mensaje 242: COMO DICES ?
+;   0x5f73..0x5f83  (16 bytes)
+DATA_mensaje_242:
+	defb 0f2h,00ch,000h	; 5f73
+	defb 043h,04fh,04dh,04fh,020h,044h,049h,043h,045h,053h,020h,03fh	; 5f76  COMO DICES ?
+	defb 000h	; 5f82
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_243: Mensaje 243: PULSA UN TECLA...
+;   0x5f83..0x5f98  (21 bytes)
+DATA_mensaje_243:
+	defb 0f3h,011h,000h	; 5f83
+	defb 050h,055h,04ch,053h,041h,020h,055h,04eh,020h,054h,045h,043h,04ch,041h,02eh,02eh,02eh	; 5f86  PULSA UN TECLA...
+	defb 000h	; 5f97
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_244: Mensaje 244: ESTAS SEGURO? (Y/N)
+;   0x5f98..0x5faf  (23 bytes)
+DATA_mensaje_244:
+	defb 0f4h,013h,000h	; 5f98
+	defb 045h,053h,054h,041h,053h,020h,053h,045h,047h,055h,052h,04fh,03fh,020h,028h,059h,02fh,04eh,029h	; 5f9b  ESTAS SEGURO? (Y/N)
+	defb 000h	; 5fae
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_245: Mensaje 245: ESTO YA LO TIENES.
+;   0x5faf..0x5fc5  (22 bytes)
+DATA_mensaje_245:
+	defb 0f5h,012h,000h	; 5faf
+	defb 045h,053h,054h,04fh,020h,059h,041h,020h,04ch,04fh,020h,054h,049h,045h,04eh,045h,053h,02eh	; 5fb2  ESTO YA LO TIENES.
+	defb 000h	; 5fc4
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_246: Mensaje 246: ESTO NO LO TIENES.
+;   0x5fc5..0x5fdb  (22 bytes)
+DATA_mensaje_246:
+	defb 0f6h,012h,000h	; 5fc5
+	defb 045h,053h,054h,04fh,020h,04eh,04fh,020h,04ch,04fh,020h,054h,049h,045h,04eh,045h,053h,02eh	; 5fc8  ESTO NO LO TIENES.
+	defb 000h	; 5fda
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_247: Mensaje 247: NO PUEDES VER ESTO.
+;   0x5fdb..0x5ff2  (23 bytes)
+DATA_mensaje_247:
+	defb 0f7h,013h,000h	; 5fdb
+	defb 04eh,04fh,020h,050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,020h,045h,053h,054h,04fh,02eh	; 5fde  NO PUEDES VER ESTO.
+	defb 000h	; 5ff1
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_248: Mensaje 248: LLEVAS DEMASIADAS COSAS PARA COGER ESTO.
+;   0x5ff2..0x601e  (44 bytes)
+DATA_mensaje_248:
+	defb 0f8h,028h,000h	; 5ff2
+	defb 04ch,04ch,045h,056h,041h,053h,020h,044h,045h,04dh,041h,053h,049h,041h,044h,041h,053h,020h,043h,04fh,053h,041h,053h,020h,050h,041h,052h,041h,020h,043h,04fh,047h,045h,052h,020h,045h,053h,054h,04fh,02eh	; 5ff5  LLEVAS DEMASIADAS COSAS PARA COGER ESTO.
+	defb 000h	; 601d
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_251: Mensaje 251: ESTA OSCURO. NO PUEDES VER.
+;   0x601e..0x603d  (31 bytes)
+DATA_mensaje_251:
+	defb 0fbh,01bh,000h	; 601e
+	defb 045h,053h,054h,041h,020h,04fh,053h,043h,055h,052h,04fh,02eh,020h,04eh,04fh,020h,050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,02eh	; 6021  ESTA OSCURO. NO PUEDES VER.
+	defb 000h	; 603c
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_252: Mensaje 252: NO PUEDO ENCONTRAR ESTO POR NINGUN LADO.
+;   0x603d..0x6069  (44 bytes)
+DATA_mensaje_252:
+	defb 0fch,028h,000h	; 603d
+	defb 04eh,04fh,020h,050h,055h,045h,044h,04fh,020h,045h,04eh,043h,04fh,04eh,054h,052h,041h,052h,020h,045h,053h,054h,04fh,020h,050h,04fh,052h,020h,04eh,049h,04eh,047h,055h,04eh,020h,04ch,041h,044h,04fh,02eh	; 6040  NO PUEDO ENCONTRAR ESTO POR NINGUN LADO.
+	defb 000h	; 6068
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_253: Mensaje 253: TAMBIEN OBSERVAS QUE HAY
+;   0x6069..0x6085  (28 bytes)
+DATA_mensaje_253:
+	defb 0fdh,018h,000h	; 6069
+	defb 054h,041h,04dh,042h,049h,045h,04eh,020h,04fh,042h,053h,045h,052h,056h,041h,053h,020h,051h,055h,045h,020h,048h,041h,059h	; 606c  TAMBIEN OBSERVAS QUE HAY
+	defb 000h	; 6084
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_254: Mensaje 254: PERFECTO.
+;   0x6085..0x6092  (13 bytes)
+DATA_mensaje_254:
+	defb 0feh,009h,000h	; 6085
+	defb 050h,045h,052h,046h,045h,043h,054h,04fh,02eh	; 6088  PERFECTO.
+	defb 000h	; 6091
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_40: Mensaje 40: PESA MUCHO.
+;   0x6092..0x60a1  (15 bytes)
+DATA_mensaje_40:
+	defb 028h,00bh,000h	; 6092
+	defb 050h,045h,053h,041h,020h,04dh,055h,043h,048h,04fh,02eh	; 6095  PESA MUCHO.
+	defb 000h	; 60a0
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_41: Mensaje 41: ENTRE LOS SACOS DE TRIGO HAY RESTOS DE SAL.
+;   0x60a1..0x60d0  (47 bytes)
+DATA_mensaje_41:
+	defb 029h,02bh,000h	; 60a1
+	defb 045h,04eh,054h,052h,045h,020h,04ch,04fh,053h,020h,053h,041h,043h,04fh,053h,020h,044h,045h,020h,054h,052h,049h,047h,04fh,020h,048h,041h,059h,020h,052h,045h,053h,054h,04fh,053h,020h,044h,045h,020h,053h,041h,04ch,02eh	; 60a4  ENTRE LOS SACOS DE TRIGO HAY RESTOS DE SAL.
+	defb 000h	; 60cf
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_42: Mensaje 42: SON SACOS DE TRIGO.
+;   0x60d0..0x60e7  (23 bytes)
+DATA_mensaje_42:
+	defb 02ah,013h,000h	; 60d0
+	defb 053h,04fh,04eh,020h,053h,041h,043h,04fh,053h,020h,044h,045h,020h,054h,052h,049h,047h,04fh,02eh	; 60d3  SON SACOS DE TRIGO.
+	defb 000h	; 60e6
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_37: Mensaje 37: LA TIERRA ES DE UN COLOR ROJIZO.
+;   0x60e7..0x610b  (36 bytes)
+DATA_mensaje_37:
+	defb 025h,020h,000h	; 60e7
+	defb 04ch,041h,020h,054h,049h,045h,052h,052h,041h,020h,045h,053h,020h,044h,045h,020h,055h,04eh,020h,043h,04fh,04ch,04fh,052h,020h,052h,04fh,04ah,049h,05ah,04fh,02eh	; 60ea  LA TIERRA ES DE UN COLOR ROJIZO.
+	defb 000h	; 610a
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_43: Mensaje 43: PARA QUE ESTROPEAR EL PAISAJE.
+;   0x610b..0x612d  (34 bytes)
+DATA_mensaje_43:
+	defb 02bh,01eh,000h	; 610b
+	defb 050h,041h,052h,041h,020h,051h,055h,045h,020h,045h,053h,054h,052h,04fh,050h,045h,041h,052h,020h,045h,04ch,020h,050h,041h,049h,053h,041h,04ah,045h,02eh	; 610e  PARA QUE ESTROPEAR EL PAISAJE.
+	defb 000h	; 612c
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_44: Mensaje 44: BALSAMO DE FIERABRAS: PON EL VINO; EL ACEITE
+;   ;EL ROMERO Y LA SAL EN EL CALDERO. MEZCLA LOS INGREDIENTES Y YA ESTA.
+;   0x612d..0x61a3  (118 bytes)
+DATA_mensaje_44:
+	defb 02ch,072h,000h	; 612d
+	defb 042h,041h,04ch,053h,041h,04dh,04fh,020h,044h,045h,020h,046h,049h,045h,052h,041h,042h,052h,041h,053h,03ah,020h,050h,04fh,04eh,020h,045h,04ch,020h,056h,049h,04eh,04fh,03bh,020h,045h,04ch,020h,041h,043h,045h,049h,054h,045h,020h,03bh,045h,04ch,020h,052h,04fh,04dh,045h,052h,04fh,020h,059h,020h,04ch,041h,020h,053h,041h,04ch,020h,045h,04eh,020h,045h,04ch,020h,043h,041h,04ch,044h,045h,052h,04fh,02eh,020h,04dh,045h,05ah,043h,04ch,041h,020h,04ch,04fh,053h,020h,049h,04eh,047h,052h,045h,044h,049h,045h,04eh,054h,045h,053h,020h,059h,020h,059h,041h,020h,045h,053h,054h,041h,02eh	; 6130  BALSAMO DE FIERABRAS: PON EL VINO; EL ACEITE ;EL ROMERO Y LA SAL EN EL CALDERO. MEZCLA LOS INGREDIENTES Y YA ESTA.
+	defb 000h	; 61a2
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_45: Mensaje 45: TE HAS TROPEZADO CON UNA PIEDRA. CAES AL SUELO
+;   Y TU PIERNA RECIBE UN BUEN GOLPE. POCO A POCO TE REINCORPORAS.
+;   0x61a3..0x6214  (113 bytes)
+DATA_mensaje_45:
+	defb 02dh,06dh,000h	; 61a3
+	defb 054h,045h,020h,048h,041h,053h,020h,054h,052h,04fh,050h,045h,05ah,041h,044h,04fh,020h,043h,04fh,04eh,020h,055h,04eh,041h,020h,050h,049h,045h,044h,052h,041h,02eh,020h,043h,041h,045h,053h,020h,041h,04ch,020h,053h,055h,045h,04ch,04fh,020h,059h,020h,054h,055h,020h,050h,049h,045h,052h,04eh,041h,020h,052h,045h,043h,049h,042h,045h,020h,055h,04eh,020h,042h,055h,045h,04eh,020h,047h,04fh,04ch,050h,045h,02eh,020h,050h,04fh,043h,04fh,020h,041h,020h,050h,04fh,043h,04fh,020h,054h,045h,020h,052h,045h,049h,04eh,043h,04fh,052h,050h,04fh,052h,041h,053h,02eh	; 61a6  TE HAS TROPEZADO CON UNA PIEDRA. CAES AL SUELO Y TU PIERNA RECIBE UN BUEN GOLPE. POCO A POCO TE REINCORPORAS.
+	defb 000h	; 6213
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_46: Mensaje 46: NO TE PARECE UNA MANERA MUY GRACIOSA DE
+;   PROVOCAR A UN LEON.
+;   0x6214..0x6253  (63 bytes)
+DATA_mensaje_46:
+	defb 02eh,03bh,000h	; 6214
+	defb 04eh,04fh,020h,054h,045h,020h,050h,041h,052h,045h,043h,045h,020h,055h,04eh,041h,020h,04dh,041h,04eh,045h,052h,041h,020h,04dh,055h,059h,020h,047h,052h,041h,043h,049h,04fh,053h,041h,020h,044h,045h,020h,050h,052h,04fh,056h,04fh,043h,041h,052h,020h,041h,020h,055h,04eh,020h,04ch,045h,04fh,04eh,02eh	; 6217  NO TE PARECE UNA MANERA MUY GRACIOSA DE PROVOCAR A UN LEON.
+	defb 000h	; 6252
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_70: Mensaje 70: DESPUES DE HACER UN GRAN AGUJERO ENCUENTRAS UN
+;   GRAN CACEROLO.
+;   0x6253..0x6294  (65 bytes)
+DATA_mensaje_70:
+	defb 046h,03dh,000h	; 6253
+	defb 044h,045h,053h,050h,055h,045h,053h,020h,044h,045h,020h,048h,041h,043h,045h,052h,020h,055h,04eh,020h,047h,052h,041h,04eh,020h,041h,047h,055h,04ah,045h,052h,04fh,020h,045h,04eh,043h,055h,045h,04eh,054h,052h,041h,053h,020h,055h,04eh,020h,047h,052h,041h,04eh,020h,043h,041h,043h,045h,052h,04fh,04ch,04fh,02eh	; 6256  DESPUES DE HACER UN GRAN AGUJERO ENCUENTRAS UN GRAN CACEROLO.
+	defb 000h	; 6293
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_71: Mensaje 71: NO PRETENDERAS HACERLO CON LOS DEDOS.
+;   0x6294..0x62bd  (41 bytes)
+DATA_mensaje_71:
+	defb 047h,025h,000h	; 6294
+	defb 04eh,04fh,020h,050h,052h,045h,054h,045h,04eh,044h,045h,052h,041h,053h,020h,048h,041h,043h,045h,052h,04ch,04fh,020h,043h,04fh,04eh,020h,04ch,04fh,053h,020h,044h,045h,044h,04fh,053h,02eh	; 6297  NO PRETENDERAS HACERLO CON LOS DEDOS.
+	defb 000h	; 62bc
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_72: Mensaje 72: CHUP CHUP CHUP....
+;   0x62bd..0x62d3  (22 bytes)
+DATA_mensaje_72:
+	defb 048h,012h,000h	; 62bd
+	defb 043h,048h,055h,050h,020h,043h,048h,055h,050h,020h,043h,048h,055h,050h,02eh,02eh,02eh,02eh	; 62c0  CHUP CHUP CHUP....
+	defb 000h	; 62d2
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_73: Mensaje 73: TE FALTA ALGUN INGREDIENTE PARA PODER HACER LA
+;   POCIMA.
+;   0x62d3..0x630d  (58 bytes)
+DATA_mensaje_73:
+	defb 049h,036h,000h	; 62d3
+	defb 054h,045h,020h,046h,041h,04ch,054h,041h,020h,041h,04ch,047h,055h,04eh,020h,049h,04eh,047h,052h,045h,044h,049h,045h,04eh,054h,045h,020h,050h,041h,052h,041h,020h,050h,04fh,044h,045h,052h,020h,048h,041h,043h,045h,052h,020h,04ch,041h,020h,050h,04fh,043h,049h,04dh,041h,02eh	; 62d6  TE FALTA ALGUN INGREDIENTE PARA PODER HACER LA POCIMA.
+	defb 000h	; 630c
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_75: Mensaje 75: NO PUEDES SIN ALGUN INSTRUMENTO.
+;   0x630d..0x6331  (36 bytes)
+DATA_mensaje_75:
+	defb 04bh,020h,000h	; 630d
+	defb 04eh,04fh,020h,050h,055h,045h,044h,045h,053h,020h,053h,049h,04eh,020h,041h,04ch,047h,055h,04eh,020h,049h,04eh,053h,054h,052h,055h,04dh,045h,04eh,054h,04fh,02eh	; 6310  NO PUEDES SIN ALGUN INSTRUMENTO.
+	defb 000h	; 6330
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_76: Mensaje 76: ARGHH...MALISIMO PERO EFECTIVO.
+;   0x6331..0x6354  (35 bytes)
+DATA_mensaje_76:
+	defb 04ch,01fh,000h	; 6331
+	defb 041h,052h,047h,048h,048h,02eh,02eh,02eh,04dh,041h,04ch,049h,053h,049h,04dh,04fh,020h,050h,045h,052h,04fh,020h,045h,046h,045h,043h,054h,049h,056h,04fh,02eh	; 6334  ARGHH...MALISIMO PERO EFECTIVO.
+	defb 000h	; 6353
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_77: Mensaje 77: YA NO QUEDA BALSAMO TE LO HAS BEBIDO ANTES.
+;   0x6354..0x6383  (47 bytes)
+DATA_mensaje_77:
+	defb 04dh,02bh,000h	; 6354
+	defb 059h,041h,020h,04eh,04fh,020h,051h,055h,045h,044h,041h,020h,042h,041h,04ch,053h,041h,04dh,04fh,020h,054h,045h,020h,04ch,04fh,020h,048h,041h,053h,020h,042h,045h,042h,049h,044h,04fh,020h,041h,04eh,054h,045h,053h,02eh	; 6357  YA NO QUEDA BALSAMO TE LO HAS BEBIDO ANTES.
+	defb 000h	; 6382
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_78: Mensaje 78: EL BALSAMO ESTA AQUI DENTRO.
+;   0x6383..0x63a3  (32 bytes)
+DATA_mensaje_78:
+	defb 04eh,01ch,000h	; 6383
+	defb 045h,04ch,020h,042h,041h,04ch,053h,041h,04dh,04fh,020h,045h,053h,054h,041h,020h,041h,051h,055h,049h,020h,044h,045h,04eh,054h,052h,04fh,02eh	; 6386  EL BALSAMO ESTA AQUI DENTRO.
+	defb 000h	; 63a2
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_79: Mensaje 79: NO HAY NADA.
+;   0x63a3..0x63b3  (16 bytes)
+DATA_mensaje_79:
+	defb 04fh,00ch,000h	; 63a3
+	defb 04eh,04fh,020h,048h,041h,059h,020h,04eh,041h,044h,041h,02eh	; 63a6  NO HAY NADA.
+	defb 000h	; 63b2
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_80: Mensaje 80: ES DE HIERRO Y ESTA OXIDADO.
+;   0x63b3..0x63d3  (32 bytes)
+DATA_mensaje_80:
+	defb 050h,01ch,000h	; 63b3
+	defb 045h,053h,020h,044h,045h,020h,048h,049h,045h,052h,052h,04fh,020h,059h,020h,045h,053h,054h,041h,020h,04fh,058h,049h,044h,041h,044h,04fh,02eh	; 63b6  ES DE HIERRO Y ESTA OXIDADO.
+	defb 000h	; 63d2
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_81: Mensaje 81: LA PUERTA ESTA CERRADA.
+;   0x63d3..0x63ee  (27 bytes)
+DATA_mensaje_81:
+	defb 051h,017h,000h	; 63d3
+	defb 04ch,041h,020h,050h,055h,045h,052h,054h,041h,020h,045h,053h,054h,041h,020h,043h,045h,052h,052h,041h,044h,041h,02eh	; 63d6  LA PUERTA ESTA CERRADA.
+	defb 000h	; 63ed
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_82: Mensaje 82: HAS ABIERTO LA PUERTA.
+;   0x63ee..0x6408  (26 bytes)
+DATA_mensaje_82:
+	defb 052h,016h,000h	; 63ee
+	defb 048h,041h,053h,020h,041h,042h,049h,045h,052h,054h,04fh,020h,04ch,041h,020h,050h,055h,045h,052h,054h,041h,02eh	; 63f1  HAS ABIERTO LA PUERTA.
+	defb 000h	; 6407
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_83: Mensaje 83: NO TIENES LA LLAVE.
+;   0x6408..0x641f  (23 bytes)
+DATA_mensaje_83:
+	defb 053h,013h,000h	; 6408
+	defb 04eh,04fh,020h,054h,049h,045h,04eh,045h,053h,020h,04ch,041h,020h,04ch,04ch,041h,056h,045h,02eh	; 640b  NO TIENES LA LLAVE.
+	defb 000h	; 641e
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_84: Mensaje 84: YA LA HAS ABIERTO ANTES.
+;   0x641f..0x643b  (28 bytes)
+DATA_mensaje_84:
+	defb 054h,018h,000h	; 641f
+	defb 059h,041h,020h,04ch,041h,020h,048h,041h,053h,020h,041h,042h,049h,045h,052h,054h,04fh,020h,041h,04eh,054h,045h,053h,02eh	; 6422  YA LA HAS ABIERTO ANTES.
+	defb 000h	; 643a
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_100: Mensaje 100: CREO QUE INTENTAS HACER TRAMPAS.
+;   0x643b..0x645f  (36 bytes)
+DATA_mensaje_100:
+	defb 064h,020h,000h	; 643b
+	defb 043h,052h,045h,04fh,020h,051h,055h,045h,020h,049h,04eh,054h,045h,04eh,054h,041h,053h,020h,048h,041h,043h,045h,052h,020h,054h,052h,041h,04dh,050h,041h,053h,02eh	; 643e  CREO QUE INTENTAS HACER TRAMPAS.
+	defb 000h	; 645e
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_105: Mensaje 105: .
+;   0x645f..0x6464  (5 bytes)
+DATA_mensaje_105:
+	defb 069h,001h,000h	; 645f
+	defb 02eh	; 6462
+	defb 000h	; 6463
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_120: Mensaje 120: ARBOLES YERBAS Y PLANTAS QUE EN AQUESTE
+;   SITIO ESTAIS...
+;   0x6464..0x649f  (59 bytes)
+DATA_mensaje_120:
+	defb 078h,037h,000h	; 6464
+	defb 041h,052h,042h,04fh,04ch,045h,053h,020h,059h,045h,052h,042h,041h,053h,020h,059h,020h,050h,04ch,041h,04eh,054h,041h,053h,020h,051h,055h,045h,020h,045h,04eh,020h,041h,051h,055h,045h,053h,054h,045h,020h,053h,049h,054h,049h,04fh,020h,045h,053h,054h,041h,049h,053h,02eh,02eh,02eh	; 6467  ARBOLES YERBAS Y PLANTAS QUE EN AQUESTE SITIO ESTAIS...
+	defb 000h	; 649e
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_150: Mensaje 150: RECIEN HECHO.
+;   0x649f..0x64b0  (17 bytes)
+DATA_mensaje_150:
+	defb 096h,00dh,000h	; 649f
+	defb 052h,045h,043h,049h,045h,04eh,020h,048h,045h,043h,048h,04fh,02eh	; 64a2  RECIEN HECHO.
+	defb 000h	; 64af
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_151: Mensaje 151: ESTA SECO.
+;   0x64b0..0x64be  (14 bytes)
+DATA_mensaje_151:
+	defb 097h,00ah,000h	; 64b0
+	defb 045h,053h,054h,041h,020h,053h,045h,043h,04fh,02eh	; 64b3  ESTA SECO.
+	defb 000h	; 64bd
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_152: Mensaje 152: LISTAS PARA COMER.
+;   0x64be..0x64d4  (22 bytes)
+DATA_mensaje_152:
+	defb 098h,012h,000h	; 64be
+	defb 04ch,049h,053h,054h,041h,053h,020h,050h,041h,052h,041h,020h,043h,04fh,04dh,045h,052h,02eh	; 64c1  LISTAS PARA COMER.
+	defb 000h	; 64d3
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_153: Mensaje 153: EXCELENTE MANJAR PARA CERDOS.
+;   0x64d4..0x64f5  (33 bytes)
+DATA_mensaje_153:
+	defb 099h,01dh,000h	; 64d4
+	defb 045h,058h,043h,045h,04ch,045h,04eh,054h,045h,020h,04dh,041h,04eh,04ah,041h,052h,020h,050h,041h,052h,041h,020h,043h,045h,052h,044h,04fh,053h,02eh	; 64d7  EXCELENTE MANJAR PARA CERDOS.
+	defb 000h	; 64f4
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_154: Mensaje 154: SU FILO BRILLA PERMANENTEMENTE.
+;   0x64f5..0x6518  (35 bytes)
+DATA_mensaje_154:
+	defb 09ah,01fh,000h	; 64f5
+	defb 053h,055h,020h,046h,049h,04ch,04fh,020h,042h,052h,049h,04ch,04ch,041h,020h,050h,045h,052h,04dh,041h,04eh,045h,04eh,054h,045h,04dh,045h,04eh,054h,045h,02eh	; 64f8  SU FILO BRILLA PERMANENTEMENTE.
+	defb 000h	; 6517
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_155: Mensaje 155: A CUADROS AZULES Y ROJOS.
+;   0x6518..0x6535  (29 bytes)
+DATA_mensaje_155:
+	defb 09bh,019h,000h	; 6518
+	defb 041h,020h,043h,055h,041h,044h,052h,04fh,053h,020h,041h,05ah,055h,04ch,045h,053h,020h,059h,020h,052h,04fh,04ah,04fh,053h,02eh	; 651b  A CUADROS AZULES Y ROJOS.
+	defb 000h	; 6534
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_156: Mensaje 156: PUEDES LEER D.T.
+;   0x6535..0x6549  (20 bytes)
+DATA_mensaje_156:
+	defb 09ch,010h,000h	; 6535
+	defb 050h,055h,045h,044h,045h,053h,020h,04ch,045h,045h,052h,020h,044h,02eh,054h,02eh	; 6538  PUEDES LEER D.T.
+	defb 000h	; 6548
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_160: Mensaje 160: TE RESIENTES DE LA CAIDA.
+;   0x6549..0x6566  (29 bytes)
+DATA_mensaje_160:
+	defb 0a0h,019h,000h	; 6549
+	defb 054h,045h,020h,052h,045h,053h,049h,045h,04eh,054h,045h,053h,020h,044h,045h,020h,04ch,041h,020h,043h,041h,049h,044h,041h,02eh	; 654c  TE RESIENTES DE LA CAIDA.
+	defb 000h	; 6565
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_161: Mensaje 161: EL DOLOR ES DEMASIADO INTENSO. NO PUEDES
+;   MAS.
+;   0x6566..0x6597  (49 bytes)
+DATA_mensaje_161:
+	defb 0a1h,02dh,000h	; 6566
+	defb 045h,04ch,020h,044h,04fh,04ch,04fh,052h,020h,045h,053h,020h,044h,045h,04dh,041h,053h,049h,041h,044h,04fh,020h,049h,04eh,054h,045h,04eh,053h,04fh,02eh,020h,04eh,04fh,020h,050h,055h,045h,044h,045h,053h,020h,04dh,041h,053h,02eh	; 6569  EL DOLOR ES DEMASIADO INTENSO. NO PUEDES MAS.
+	defb 000h	; 6596
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_162: Mensaje 162: UNRGRR....FIUUUUU..
+;   0x6597..0x65ae  (23 bytes)
+DATA_mensaje_162:
+	defb 0a2h,013h,000h	; 6597
+	defb 055h,04eh,052h,047h,052h,052h,02eh,02eh,02eh,02eh,046h,049h,055h,055h,055h,055h,055h,02eh,02eh	; 659a  UNRGRR....FIUUUUU..
+	defb 000h	; 65ad
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_164: Mensaje 164: TUS TRIPAS HACEN RUIDO.
+;   0x65ae..0x65c9  (27 bytes)
+DATA_mensaje_164:
+	defb 0a4h,017h,000h	; 65ae
+	defb 054h,055h,053h,020h,054h,052h,049h,050h,041h,053h,020h,048h,041h,043h,045h,04eh,020h,052h,055h,049h,044h,04fh,02eh	; 65b1  TUS TRIPAS HACEN RUIDO.
+	defb 000h	; 65c8
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_165: Mensaje 165: NO AGUANTAS MAS SIN COMER.
+;   0x65c9..0x65e7  (30 bytes)
+DATA_mensaje_165:
+	defb 0a5h,01ah,000h	; 65c9
+	defb 04eh,04fh,020h,041h,047h,055h,041h,04eh,054h,041h,053h,020h,04dh,041h,053h,020h,053h,049h,04eh,020h,043h,04fh,04dh,045h,052h,02eh	; 65cc  NO AGUANTAS MAS SIN COMER.
+	defb 000h	; 65e6
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_157: Mensaje 157: BOINA!!
+;   0x65e7..0x65f2  (11 bytes)
+DATA_mensaje_157:
+	defb 09dh,007h,000h	; 65e7
+	defb 042h,04fh,049h,04eh,041h,021h,021h	; 65ea
+	defb 000h	; 65f1
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_158: Mensaje 158: ARRGHH! HORRIBLE.
+;   0x65f2..0x6607  (21 bytes)
+DATA_mensaje_158:
+	defb 09eh,011h,000h	; 65f2
+	defb 041h,052h,052h,047h,048h,048h,021h,020h,048h,04fh,052h,052h,049h,042h,04ch,045h,02eh	; 65f5  ARRGHH! HORRIBLE.
+	defb 000h	; 6606
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_159: Mensaje 159: NO PUEDO LUCHAR SIN ARMAS.
+;   0x6607..0x6625  (30 bytes)
+DATA_mensaje_159:
+	defb 09fh,01ah,000h	; 6607
+	defb 04eh,04fh,020h,050h,055h,045h,044h,04fh,020h,04ch,055h,043h,048h,041h,052h,020h,053h,049h,04eh,020h,041h,052h,04dh,041h,053h,02eh	; 660a  NO PUEDO LUCHAR SIN ARMAS.
+	defb 000h	; 6624
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_223: Mensaje 223: CAE UN RAMA Y TE DA EN LA CABEZA.
+;   0x6625..0x664a  (37 bytes)
+DATA_mensaje_223:
+	defb 0dfh,021h,000h	; 6625
+	defb 043h,041h,045h,020h,055h,04eh,020h,052h,041h,04dh,041h,020h,059h,020h,054h,045h,020h,044h,041h,020h,045h,04eh,020h,04ch,041h,020h,043h,041h,042h,045h,05ah,041h,02eh	; 6628  CAE UN RAMA Y TE DA EN LA CABEZA.
+	defb 000h	; 6649
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_224: Mensaje 224: CAEN UNAS BELLOTAS.
+;   0x664a..0x6661  (23 bytes)
+DATA_mensaje_224:
+	defb 0e0h,013h,000h	; 664a
+	defb 043h,041h,045h,04eh,020h,055h,04eh,041h,053h,020h,042h,045h,04ch,04ch,04fh,054h,041h,053h,02eh	; 664d  CAEN UNAS BELLOTAS.
+	defb 000h	; 6660
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_200: Mensaje 200: HAY UN ESTANTE.
+;   0x6661..0x6674  (19 bytes)
+DATA_mensaje_200:
+	defb 0c8h,00fh,000h	; 6661
+	defb 048h,041h,059h,020h,055h,04eh,020h,045h,053h,054h,041h,04eh,054h,045h,02eh	; 6664  HAY UN ESTANTE.
+	defb 000h	; 6673
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_201: Mensaje 201: PUEDES VER UN BARRA DE PAN.
+;   0x6674..0x6693  (31 bytes)
+DATA_mensaje_201:
+	defb 0c9h,01bh,000h	; 6674
+	defb 050h,055h,045h,044h,045h,053h,020h,056h,045h,052h,020h,055h,04eh,020h,042h,041h,052h,052h,041h,020h,044h,045h,020h,050h,041h,04eh,02eh	; 6677  PUEDES VER UN BARRA DE PAN.
+	defb 000h	; 6692
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_202: Mensaje 202: ES DE MADERA DE ENCINA.
+;   0x6693..0x66ae  (27 bytes)
+DATA_mensaje_202:
+	defb 0cah,017h,000h	; 6693
+	defb 045h,053h,020h,044h,045h,020h,04dh,041h,044h,045h,052h,041h,020h,044h,045h,020h,045h,04eh,043h,049h,04eh,041h,02eh	; 6696  ES DE MADERA DE ENCINA.
+	defb 000h	; 66ad
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_203: Mensaje 203: ES UNA ZARZA CON MORAS.
+;   0x66ae..0x66c9  (27 bytes)
+DATA_mensaje_203:
+	defb 0cbh,017h,000h	; 66ae
+	defb 045h,053h,020h,055h,04eh,041h,020h,05ah,041h,052h,05ah,041h,020h,043h,04fh,04eh,020h,04dh,04fh,052h,041h,053h,02eh	; 66b1  ES UNA ZARZA CON MORAS.
+	defb 000h	; 66c8
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_204: Mensaje 204: YA NO TIENE MORAS.
+;   0x66c9..0x66df  (22 bytes)
+DATA_mensaje_204:
+	defb 0cch,012h,000h	; 66c9
+	defb 059h,041h,020h,04eh,04fh,020h,054h,049h,045h,04eh,045h,020h,04dh,04fh,052h,041h,053h,02eh	; 66cc  YA NO TIENE MORAS.
+	defb 000h	; 66de
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_205: Mensaje 205: ABRES EL ARMARIO.
+;   0x66df..0x66f4  (21 bytes)
+DATA_mensaje_205:
+	defb 0cdh,011h,000h	; 66df
+	defb 041h,042h,052h,045h,053h,020h,045h,04ch,020h,041h,052h,04dh,041h,052h,049h,04fh,02eh	; 66e2  ABRES EL ARMARIO.
+	defb 000h	; 66f3
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_206: Mensaje 206: ESTA VACIO.
+;   0x66f4..0x6703  (15 bytes)
+DATA_mensaje_206:
+	defb 0ceh,00bh,000h	; 66f4
+	defb 045h,053h,054h,041h,020h,056h,041h,043h,049h,04fh,02eh	; 66f7  ESTA VACIO.
+	defb 000h	; 6702
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_207: Mensaje 207: HAY UN TROZO DE BACALAO.
+;   0x6703..0x671f  (28 bytes)
+DATA_mensaje_207:
+	defb 0cfh,018h,000h	; 6703
+	defb 048h,041h,059h,020h,055h,04eh,020h,054h,052h,04fh,05ah,04fh,020h,044h,045h,020h,042h,041h,043h,041h,04ch,041h,04fh,02eh	; 6706  HAY UN TROZO DE BACALAO.
+	defb 000h	; 671e
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_208: Mensaje 208: HAY UN ARMARIO.
+;   0x671f..0x6732  (19 bytes)
+DATA_mensaje_208:
+	defb 0d0h,00fh,000h	; 671f
+	defb 048h,041h,059h,020h,055h,04eh,020h,041h,052h,04dh,041h,052h,049h,04fh,02eh	; 6722  HAY UN ARMARIO.
+	defb 000h	; 6731
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_209: Mensaje 209: YA ESTA ABIERTO.
+;   0x6732..0x6746  (20 bytes)
+DATA_mensaje_209:
+	defb 0d1h,010h,000h	; 6732
+	defb 059h,041h,020h,045h,053h,054h,041h,020h,041h,042h,049h,045h,052h,054h,04fh,02eh	; 6735  YA ESTA ABIERTO.
+	defb 000h	; 6745
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_214: Mensaje 214: DIFERENTE Y VARIADA.
+;   0x6746..0x675e  (24 bytes)
+DATA_mensaje_214:
+	defb 0d6h,014h,000h	; 6746
+	defb 044h,049h,046h,045h,052h,045h,04eh,054h,045h,020h,059h,020h,056h,041h,052h,049h,041h,044h,041h,02eh	; 6749  DIFERENTE Y VARIADA.
+	defb 000h	; 675d
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_210: Mensaje 210: ES DE TIERRA.
+;   0x675e..0x676f  (17 bytes)
+DATA_mensaje_210:
+	defb 0d2h,00dh,000h	; 675e
+	defb 045h,053h,020h,044h,045h,020h,054h,049h,045h,052h,052h,041h,02eh	; 6761  ES DE TIERRA.
+	defb 000h	; 676e
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_211: Mensaje 211: ESTA FORMADA POR TEJAS.
+;   0x676f..0x678a  (27 bytes)
+DATA_mensaje_211:
+	defb 0d3h,017h,000h	; 676f
+	defb 045h,053h,054h,041h,020h,046h,04fh,052h,04dh,041h,044h,041h,020h,050h,04fh,052h,020h,054h,045h,04ah,041h,053h,02eh	; 6772  ESTA FORMADA POR TEJAS.
+	defb 000h	; 6789
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_212: Mensaje 212: ES DE LADRILLO.
+;   0x678a..0x679d  (19 bytes)
+DATA_mensaje_212:
+	defb 0d4h,00fh,000h	; 678a
+	defb 045h,053h,020h,044h,045h,020h,04ch,041h,044h,052h,049h,04ch,04ch,04fh,02eh	; 678d  ES DE LADRILLO.
+	defb 000h	; 679c
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_213: Mensaje 213: ESTOS MONJES SE IMPONEN ANTE TI.
+;   0x679d..0x67c1  (36 bytes)
+DATA_mensaje_213:
+	defb 0d5h,020h,000h	; 679d
+	defb 045h,053h,054h,04fh,053h,020h,04dh,04fh,04eh,04ah,045h,053h,020h,053h,045h,020h,049h,04dh,050h,04fh,04eh,045h,04eh,020h,041h,04eh,054h,045h,020h,054h,049h,02eh	; 67a0  ESTOS MONJES SE IMPONEN ANTE TI.
+	defb 000h	; 67c0
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_215: Mensaje 215: NI UNA NUBE.
+;   0x67c1..0x67d1  (16 bytes)
+DATA_mensaje_215:
+	defb 0d7h,00ch,000h	; 67c1
+	defb 04eh,049h,020h,055h,04eh,041h,020h,04eh,055h,042h,045h,02eh	; 67c4  NI UNA NUBE.
+	defb 000h	; 67d0
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_216: Mensaje 216: SON DE DIFERENTES CLASES.
+;   0x67d1..0x67ee  (29 bytes)
+DATA_mensaje_216:
+	defb 0d8h,019h,000h	; 67d1
+	defb 053h,04fh,04eh,020h,044h,045h,020h,044h,049h,046h,045h,052h,045h,04eh,054h,045h,053h,020h,043h,04ch,041h,053h,045h,053h,02eh	; 67d4  SON DE DIFERENTES CLASES.
+	defb 000h	; 67ed
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_217: Mensaje 217: VES EL EXTERIOR.
+;   0x67ee..0x6802  (20 bytes)
+DATA_mensaje_217:
+	defb 0d9h,010h,000h	; 67ee
+	defb 056h,045h,053h,020h,045h,04ch,020h,045h,058h,054h,045h,052h,049h,04fh,052h,02eh	; 67f1  VES EL EXTERIOR.
+	defb 000h	; 6801
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_218: Mensaje 218: TIENE CUATRO PATAS.
+;   0x6802..0x6819  (23 bytes)
+DATA_mensaje_218:
+	defb 0dah,013h,000h	; 6802
+	defb 054h,049h,045h,04eh,045h,020h,043h,055h,041h,054h,052h,04fh,020h,050h,041h,054h,041h,053h,02eh	; 6805  TIENE CUATRO PATAS.
+	defb 000h	; 6818
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_197: Mensaje 197: GRACIAS POR EL PIROPO.
+;   0x6819..0x6833  (26 bytes)
+DATA_mensaje_197:
+	defb 0c5h,016h,000h	; 6819
+	defb 047h,052h,041h,043h,049h,041h,053h,020h,050h,04fh,052h,020h,045h,04ch,020h,050h,049h,052h,04fh,050h,04fh,02eh	; 681c  GRACIAS POR EL PIROPO.
+	defb 000h	; 6832
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_198: Mensaje 198: VIOLENCIA NO. GRACIAS.
+;   0x6833..0x684d  (26 bytes)
+DATA_mensaje_198:
+	defb 0c6h,016h,000h	; 6833
+	defb 056h,049h,04fh,04ch,045h,04eh,043h,049h,041h,020h,04eh,04fh,02eh,020h,047h,052h,041h,043h,049h,041h,053h,02eh	; 6836  VIOLENCIA NO. GRACIAS.
+	defb 000h	; 684c
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_199: Mensaje 199: SANCHO:"ME ASOMBRA QUE UN INGENIOSO HIDALGO
+;   NECESITE AYUDA"
+;   0x684d..0x688c  (63 bytes)
+DATA_mensaje_199:
+	defb 0c7h,03bh,000h	; 684d
+	defb 053h,041h,04eh,043h,048h,04fh,03ah,022h,04dh,045h,020h,041h,053h,04fh,04dh,042h,052h,041h,020h,051h,055h,045h,020h,055h,04eh,020h,049h,04eh,047h,045h,04eh,049h,04fh,053h,04fh,020h,048h,049h,044h,041h,04ch,047h,04fh,020h,04eh,045h,043h,045h,053h,049h,054h,045h,020h,041h,059h,055h,044h,041h,022h	; 6850  SANCHO:"ME ASOMBRA QUE UN INGENIOSO HIDALGO NECESITE AYUDA"
+	defb 000h	; 688b
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_235: Mensaje 235: DAS UN PASO EN FALSO Y TE CAES.
+;   0x688c..0x68af  (35 bytes)
+DATA_mensaje_235:
+	defb 0ebh,01fh,000h	; 688c
+	defb 044h,041h,053h,020h,055h,04eh,020h,050h,041h,053h,04fh,020h,045h,04eh,020h,046h,041h,04ch,053h,04fh,020h,059h,020h,054h,045h,020h,043h,041h,045h,053h,02eh	; 688f  DAS UN PASO EN FALSO Y TE CAES.
+	defb 000h	; 68ae
+
+; ----------------------------------------------------------------------
+; DATOS mensaje_236: Mensaje 236: ESTAS RAMAS NO RESISTEN TU PESO. TE CAES.
+;   0x68af..0x68dc  (45 bytes)
+DATA_mensaje_236:
+	defb 0ech,029h,000h	; 68af
+	defb 045h,053h,054h,041h,053h,020h,052h,041h,04dh,041h,053h,020h,04eh,04fh,020h,052h,045h,053h,049h,053h,054h,045h,04eh,020h,054h,055h,020h,050h,045h,053h,04fh,02eh,020h,054h,045h,020h,043h,041h,045h,053h,02eh	; 68b2  ESTAS RAMAS NO RESISTEN TU PESO. TE CAES.
+	defb 000h	; 68db
+
+; ----------------------------------------------------------------------
+; DATOS fin_mensajes: el final de la lista
+;   0x68dc..0x68dd  (1 bytes)
+DATA_fin_mensajes:
+	defb 0ffh	; 68dc
+
+; ----------------------------------------------------------------------
+; DATOS nombre_1: Nombre 1: BACIA, YELMO
+;   0x68dd..0x68ed  (16 bytes)
+
+; ----------------------------------------------------------------------
+; Las palabras que no son verbos: el numero, cuantas hay, el largo, las palabras con una coma detras de cada una y un 0.
+; ----------------------------------------------------------------------
+DATA_nombre_1:
+	defb 001h,002h,00ch	; 68dd
+	defb 042h,041h,043h,049h,041h,02ch,059h,045h,04ch,04dh,04fh,02ch	; 68e0  BACIA,YELMO,
+	defb 000h	; 68ec
+
+; ----------------------------------------------------------------------
+; DATOS nombre_2: Nombre 2: LLAVE
+;   0x68ed..0x68f7  (10 bytes)
+DATA_nombre_2:
+	defb 002h,001h,006h	; 68ed
+	defb 04ch,04ch,041h,056h,045h,02ch	; 68f0
+	defb 000h	; 68f6
+
+; ----------------------------------------------------------------------
+; DATOS nombre_3: Nombre 3: SAL
+;   0x68f7..0x68ff  (8 bytes)
+DATA_nombre_3:
+	defb 003h,001h,004h	; 68f7
+	defb 053h,041h,04ch,02ch	; 68fa
+	defb 000h	; 68fe
+
+; ----------------------------------------------------------------------
+; DATOS nombre_4: Nombre 4: ROMERO
+;   0x68ff..0x690a  (11 bytes)
+DATA_nombre_4:
+	defb 004h,001h,007h	; 68ff
+	defb 052h,04fh,04dh,045h,052h,04fh,02ch	; 6902
+	defb 000h	; 6909
+
+; ----------------------------------------------------------------------
+; DATOS nombre_5: Nombre 5: PAPIRO, RECETA
+;   0x690a..0x691c  (18 bytes)
+DATA_nombre_5:
+	defb 005h,002h,00eh	; 690a
+	defb 050h,041h,050h,049h,052h,04fh,02ch,052h,045h,043h,045h,054h,041h,02ch	; 690d  PAPIRO,RECETA,
+	defb 000h	; 691b
+
+; ----------------------------------------------------------------------
+; DATOS nombre_6: Nombre 6: VINO
+;   0x691c..0x6925  (9 bytes)
+DATA_nombre_6:
+	defb 006h,001h,005h	; 691c
+	defb 056h,049h,04eh,04fh,02ch	; 691f
+	defb 000h	; 6924
+
+; ----------------------------------------------------------------------
+; DATOS nombre_7: Nombre 7: ARMAS, ESPADA
+;   0x6925..0x6936  (17 bytes)
+DATA_nombre_7:
+	defb 007h,002h,00dh	; 6925
+	defb 041h,052h,04dh,041h,053h,02ch,045h,053h,050h,041h,044h,041h,02ch	; 6928  ARMAS,ESPADA,
+	defb 000h	; 6935
+
+; ----------------------------------------------------------------------
+; DATOS nombre_8: Nombre 8: PALA
+;   0x6936..0x693f  (9 bytes)
+DATA_nombre_8:
+	defb 008h,001h,005h	; 6936
+	defb 050h,041h,04ch,041h,02ch	; 6939
+	defb 000h	; 693e
+
+; ----------------------------------------------------------------------
+; DATOS nombre_9: Nombre 9: ACEITE, BOTELLA
+;   0x693f..0x6952  (19 bytes)
+DATA_nombre_9:
+	defb 009h,002h,00fh	; 693f
+	defb 041h,043h,045h,049h,054h,045h,02ch,042h,04fh,054h,045h,04ch,04ch,041h,02ch	; 6942  ACEITE,BOTELLA,
+	defb 000h	; 6951
+
+; ----------------------------------------------------------------------
+; DATOS nombre_10: Nombre 10: TRANSPARENTE
+;   0x6952..0x6963  (17 bytes)
+DATA_nombre_10:
+	defb 00ah,001h,00dh	; 6952
+	defb 054h,052h,041h,04eh,053h,050h,041h,052h,045h,04eh,054h,045h,02ch	; 6955  TRANSPARENTE,
+	defb 000h	; 6962
+
+; ----------------------------------------------------------------------
+; DATOS nombre_11: Nombre 11: VACIA
+;   0x6963..0x696d  (10 bytes)
+DATA_nombre_11:
+	defb 00bh,001h,006h	; 6963
+	defb 056h,041h,043h,049h,041h,02ch	; 6966
+	defb 000h	; 696c
+
+; ----------------------------------------------------------------------
+; DATOS nombre_12: Nombre 12: RAMA, RAMITA
+;   0x696d..0x697d  (16 bytes)
+DATA_nombre_12:
+	defb 00ch,002h,00ch	; 696d
+	defb 052h,041h,04dh,041h,02ch,052h,041h,04dh,049h,054h,041h,02ch	; 6970  RAMA,RAMITA,
+	defb 000h	; 697c
+
+; ----------------------------------------------------------------------
+; DATOS nombre_13: Nombre 13: CALDERO
+;   0x697d..0x6989  (12 bytes)
+DATA_nombre_13:
+	defb 00dh,001h,008h	; 697d
+	defb 043h,041h,04ch,044h,045h,052h,04fh,02ch	; 6980  CALDERO,
+	defb 000h	; 6988
+
+; ----------------------------------------------------------------------
+; DATOS nombre_14: Nombre 14: BARRA, PAN
+;   0x6989..0x6997  (14 bytes)
+DATA_nombre_14:
+	defb 00eh,002h,00ah	; 6989
+	defb 042h,041h,052h,052h,041h,02ch,050h,041h,04eh,02ch	; 698c  BARRA,PAN,
+	defb 000h	; 6996
+
+; ----------------------------------------------------------------------
+; DATOS nombre_15: Nombre 15: BACALAO
+;   0x6997..0x69a3  (12 bytes)
+DATA_nombre_15:
+	defb 00fh,001h,008h	; 6997
+	defb 042h,041h,043h,041h,04ch,041h,04fh,02ch	; 699a  BACALAO,
+	defb 000h	; 69a2
+
+; ----------------------------------------------------------------------
+; DATOS nombre_16: Nombre 16: MORAS
+;   0x69a3..0x69ad  (10 bytes)
+DATA_nombre_16:
+	defb 010h,001h,006h	; 69a3
+	defb 04dh,04fh,052h,041h,053h,02ch	; 69a6
+	defb 000h	; 69ac
+
+; ----------------------------------------------------------------------
+; DATOS nombre_17: Nombre 17: BELLOTAS
+;   0x69ad..0x69ba  (13 bytes)
+DATA_nombre_17:
+	defb 011h,001h,009h	; 69ad
+	defb 042h,045h,04ch,04ch,04fh,054h,041h,053h,02ch	; 69b0  BELLOTAS,
+	defb 000h	; 69b9
+
+; ----------------------------------------------------------------------
+; DATOS nombre_18: Nombre 18: CLAVO
+;   0x69ba..0x69c4  (10 bytes)
+DATA_nombre_18:
+	defb 012h,001h,006h	; 69ba
+	defb 043h,04ch,041h,056h,04fh,02ch	; 69bd
+	defb 000h	; 69c3
+
+; ----------------------------------------------------------------------
+; DATOS nombre_30: Nombre 30: OVEJAS
+;   0x69c4..0x69cf  (11 bytes)
+DATA_nombre_30:
+	defb 01eh,001h,007h	; 69c4
+	defb 04fh,056h,045h,04ah,041h,053h,02ch	; 69c7
+	defb 000h	; 69ce
+
+; ----------------------------------------------------------------------
+; DATOS nombre_31: Nombre 31: MONJES
+;   0x69cf..0x69da  (11 bytes)
+DATA_nombre_31:
+	defb 01fh,001h,007h	; 69cf
+	defb 04dh,04fh,04eh,04ah,045h,053h,02ch	; 69d2
+	defb 000h	; 69d9
+
+; ----------------------------------------------------------------------
+; DATOS nombre_32: Nombre 32: CARRO
+;   0x69da..0x69e4  (10 bytes)
+DATA_nombre_32:
+	defb 020h,001h,006h	; 69da
+	defb 043h,041h,052h,052h,04fh,02ch	; 69dd
+	defb 000h	; 69e3
+
+; ----------------------------------------------------------------------
+; DATOS nombre_33: Nombre 33: DONCELLA, PRINCESA
+;   0x69e4..0x69fa  (22 bytes)
+DATA_nombre_33:
+	defb 021h,002h,012h	; 69e4
+	defb 044h,04fh,04eh,043h,045h,04ch,04ch,041h,02ch,050h,052h,049h,04eh,043h,045h,053h,041h,02ch	; 69e7  DONCELLA,PRINCESA,
+	defb 000h	; 69f9
+
+; ----------------------------------------------------------------------
+; DATOS nombre_34: Nombre 34: MOLINO
+;   0x69fa..0x6a05  (11 bytes)
+DATA_nombre_34:
+	defb 022h,001h,007h	; 69fa
+	defb 04dh,04fh,04ch,049h,04eh,04fh,02ch	; 69fd
+	defb 000h	; 6a04
+
+; ----------------------------------------------------------------------
+; DATOS nombre_35: Nombre 35: ASPAS
+;   0x6a05..0x6a0f  (10 bytes)
+DATA_nombre_35:
+	defb 023h,001h,006h	; 6a05
+	defb 041h,053h,050h,041h,053h,02ch	; 6a08
+	defb 000h	; 6a0e
+
+; ----------------------------------------------------------------------
+; DATOS nombre_36: Nombre 36: PUERTA
+;   0x6a0f..0x6a1a  (11 bytes)
+DATA_nombre_36:
+	defb 024h,001h,007h	; 6a0f
+	defb 050h,055h,045h,052h,054h,041h,02ch	; 6a12
+	defb 000h	; 6a19
+
+; ----------------------------------------------------------------------
+; DATOS nombre_37: Nombre 37: VENTANA
+;   0x6a1a..0x6a26  (12 bytes)
+DATA_nombre_37:
+	defb 025h,001h,008h	; 6a1a
+	defb 056h,045h,04eh,054h,041h,04eh,041h,02ch	; 6a1d  VENTANA,
+	defb 000h	; 6a25
+
+; ----------------------------------------------------------------------
+; DATOS nombre_38: Nombre 38: ESPEJO
+;   0x6a26..0x6a31  (11 bytes)
+DATA_nombre_38:
+	defb 026h,001h,007h	; 6a26
+	defb 045h,053h,050h,045h,04ah,04fh,02ch	; 6a29
+	defb 000h	; 6a30
+
+; ----------------------------------------------------------------------
+; DATOS nombre_39: Nombre 39: VIGILANTE
+;   0x6a31..0x6a3f  (14 bytes)
+DATA_nombre_39:
+	defb 027h,001h,00ah	; 6a31
+	defb 056h,049h,047h,049h,04ch,041h,04eh,054h,045h,02ch	; 6a34  VIGILANTE,
+	defb 000h	; 6a3e
+
+; ----------------------------------------------------------------------
+; DATOS nombre_40: Nombre 40: CARTEL
+;   0x6a3f..0x6a4a  (11 bytes)
+DATA_nombre_40:
+	defb 028h,001h,007h	; 6a3f
+	defb 043h,041h,052h,054h,045h,04ch,02ch	; 6a42
+	defb 000h	; 6a49
+
+; ----------------------------------------------------------------------
+; DATOS nombre_41: Nombre 41: CAMA
+;   0x6a4a..0x6a53  (9 bytes)
+DATA_nombre_41:
+	defb 029h,001h,005h	; 6a4a
+	defb 043h,041h,04dh,041h,02ch	; 6a4d
+	defb 000h	; 6a52
+
+; ----------------------------------------------------------------------
+; DATOS nombre_42: Nombre 42: SACOS
+;   0x6a53..0x6a5d  (10 bytes)
+DATA_nombre_42:
+	defb 02ah,001h,006h	; 6a53
+	defb 053h,041h,043h,04fh,053h,02ch	; 6a56
+	defb 000h	; 6a5c
+
+; ----------------------------------------------------------------------
+; DATOS nombre_43: Nombre 43: SUELO
+;   0x6a5d..0x6a67  (10 bytes)
+DATA_nombre_43:
+	defb 02bh,001h,006h	; 6a5d
+	defb 053h,055h,045h,04ch,04fh,02ch	; 6a60
+	defb 000h	; 6a66
+
+; ----------------------------------------------------------------------
+; DATOS nombre_44: Nombre 44: ARBUSTO, MATORRAL, ZARZA
+;   0x6a67..0x6a82  (27 bytes)
+DATA_nombre_44:
+	defb 02ch,003h,017h	; 6a67
+	defb 041h,052h,042h,055h,053h,054h,04fh,02ch,04dh,041h,054h,04fh,052h,052h,041h,04ch,02ch,05ah,041h,052h,05ah,041h,02ch	; 6a6a  ARBUSTO,MATORRAL,ZARZA,
+	defb 000h	; 6a81
+
+; ----------------------------------------------------------------------
+; DATOS nombre_45: Nombre 45: CAMISA
+;   0x6a82..0x6a8d  (11 bytes)
+DATA_nombre_45:
+	defb 02dh,001h,007h	; 6a82
+	defb 043h,041h,04dh,049h,053h,041h,02ch	; 6a85
+	defb 000h	; 6a8c
+
+; ----------------------------------------------------------------------
+; DATOS nombre_46: Nombre 46: LEON
+;   0x6a8d..0x6a96  (9 bytes)
+DATA_nombre_46:
+	defb 02eh,001h,005h	; 6a8d
+	defb 04ch,045h,04fh,04eh,02ch	; 6a90
+	defb 000h	; 6a95
+
+; ----------------------------------------------------------------------
+; DATOS nombre_47: Nombre 47: BALSAMO, FIERABRAS, INGREDIENTES, POCIMA, SOPA
+;   0x6a96..0x6ac5  (47 bytes)
+DATA_nombre_47:
+	defb 02fh,005h,02bh	; 6a96
+	defb 042h,041h,04ch,053h,041h,04dh,04fh,02ch,046h,049h,045h,052h,041h,042h,052h,041h,053h,02ch,049h,04eh,047h,052h,045h,044h,049h,045h,04eh,054h,045h,053h,02ch,050h,04fh,043h,049h,04dh,041h,02ch,053h,04fh,050h,041h,02ch	; 6a99  BALSAMO,FIERABRAS,INGREDIENTES,POCIMA,SOPA,
+	defb 000h	; 6ac4
+
+; ----------------------------------------------------------------------
+; DATOS nombre_48: Nombre 48: TECHO
+;   0x6ac5..0x6acf  (10 bytes)
+DATA_nombre_48:
+	defb 030h,001h,006h	; 6ac5
+	defb 054h,045h,043h,048h,04fh,02ch	; 6ac8
+	defb 000h	; 6ace
+
+; ----------------------------------------------------------------------
+; DATOS nombre_49: Nombre 49: COLINAS, MONTES
+;   0x6acf..0x6ae2  (19 bytes)
+DATA_nombre_49:
+	defb 031h,002h,00fh	; 6acf
+	defb 043h,04fh,04ch,049h,04eh,041h,053h,02ch,04dh,04fh,04eh,054h,045h,053h,02ch	; 6ad2  COLINAS,MONTES,
+	defb 000h	; 6ae1
+
+; ----------------------------------------------------------------------
+; DATOS nombre_50: Nombre 50: VEGETACION
+;   0x6ae2..0x6af1  (15 bytes)
+DATA_nombre_50:
+	defb 032h,001h,00bh	; 6ae2
+	defb 056h,045h,047h,045h,054h,041h,043h,049h,04fh,04eh,02ch	; 6ae5  VEGETACION,
+	defb 000h	; 6af0
+
+; ----------------------------------------------------------------------
+; DATOS nombre_51: Nombre 51: CIELO
+;   0x6af1..0x6afb  (10 bytes)
+DATA_nombre_51:
+	defb 033h,001h,006h	; 6af1
+	defb 043h,049h,045h,04ch,04fh,02ch	; 6af4
+	defb 000h	; 6afa
+
+; ----------------------------------------------------------------------
+; DATOS nombre_80: Nombre 80: INGENIOSO
+;   0x6afb..0x6b09  (14 bytes)
+DATA_nombre_80:
+	defb 050h,001h,00ah	; 6afb
+	defb 049h,04eh,047h,045h,04eh,049h,04fh,053h,04fh,02ch	; 6afe  INGENIOSO,
+	defb 000h	; 6b08
+
+; ----------------------------------------------------------------------
+; DATOS nombre_81: Nombre 81: ARBOLES, ENCINAS
+;   0x6b09..0x6b1d  (20 bytes)
+DATA_nombre_81:
+	defb 051h,002h,010h	; 6b09
+	defb 041h,052h,042h,04fh,04ch,045h,053h,02ch,045h,04eh,043h,049h,04eh,041h,053h,02ch	; 6b0c  ARBOLES,ENCINAS,
+	defb 000h	; 6b1c
+
+; ----------------------------------------------------------------------
+; DATOS nombre_84: Nombre 84: PARED
+;   0x6b1d..0x6b27  (10 bytes)
+DATA_nombre_84:
+	defb 054h,001h,006h	; 6b1d
+	defb 050h,041h,052h,045h,044h,02ch	; 6b20
+	defb 000h	; 6b26
+
+; ----------------------------------------------------------------------
+; DATOS nombre_85: Nombre 85: ESTANTE
+;   0x6b27..0x6b33  (12 bytes)
+DATA_nombre_85:
+	defb 055h,001h,008h	; 6b27
+	defb 045h,053h,054h,041h,04eh,054h,045h,02ch	; 6b2a  ESTANTE,
+	defb 000h	; 6b32
+
+; ----------------------------------------------------------------------
+; DATOS nombre_86: Nombre 86: MUEBLES
+;   0x6b33..0x6b3f  (12 bytes)
+DATA_nombre_86:
+	defb 056h,001h,008h	; 6b33
+	defb 04dh,055h,045h,042h,04ch,045h,053h,02ch	; 6b36  MUEBLES,
+	defb 000h	; 6b3e
+
+; ----------------------------------------------------------------------
+; DATOS nombre_87: Nombre 87: ARMARIO
+;   0x6b3f..0x6b4b  (12 bytes)
+DATA_nombre_87:
+	defb 057h,001h,008h	; 6b3f
+	defb 041h,052h,04dh,041h,052h,049h,04fh,02ch	; 6b42  ARMARIO,
+	defb 000h	; 6b4a
+
+; ----------------------------------------------------------------------
+; DATOS nombre_88: Nombre 88: CUIDADO, CUIDADOSAMENTE, PRECAVIDAMENTE
+;   0x6b4b..0x6b75  (42 bytes)
+DATA_nombre_88:
+	defb 058h,003h,026h	; 6b4b
+	defb 043h,055h,049h,044h,041h,044h,04fh,02ch,043h,055h,049h,044h,041h,044h,04fh,053h,041h,04dh,045h,04eh,054h,045h,02ch,050h,052h,045h,043h,041h,056h,049h,044h,041h,04dh,045h,04eh,054h,045h,02ch	; 6b4e  CUIDADO,CUIDADOSAMENTE,PRECAVIDAMENTE,
+	defb 000h	; 6b74
+
+; ----------------------------------------------------------------------
+; DATOS fin_nombres: el final de la lista
+;   0x6b75..0x6b76  (1 bytes)
+DATA_fin_nombres:
+	defb 0ffh	; 6b75
+
+; ----------------------------------------------------------------------
+; DATOS verbo_1: Verbo 1: N, NORTE
+;   0x6b76..0x6b82  (12 bytes)
+
+; ----------------------------------------------------------------------
+; Los verbos, con el mismo formato.
+; ----------------------------------------------------------------------
+DATA_verbo_1:
+	defb 001h,002h,008h	; 6b76
+	defb 04eh,02ch,04eh,04fh,052h,054h,045h,02ch	; 6b79  N,NORTE,
+	defb 000h	; 6b81
+
+; ----------------------------------------------------------------------
+; DATOS verbo_2: Verbo 2: S, SUR
+;   0x6b82..0x6b8c  (10 bytes)
+DATA_verbo_2:
+	defb 002h,002h,006h	; 6b82
+	defb 053h,02ch,053h,055h,052h,02ch	; 6b85
+	defb 000h	; 6b8b
+
+; ----------------------------------------------------------------------
+; DATOS verbo_3: Verbo 3: DERECHA, E, ESTE
+;   0x6b8c..0x6b9f  (19 bytes)
+DATA_verbo_3:
+	defb 003h,003h,00fh	; 6b8c
+	defb 044h,045h,052h,045h,043h,048h,041h,02ch,045h,02ch,045h,053h,054h,045h,02ch	; 6b8f  DERECHA,E,ESTE,
+	defb 000h	; 6b9e
+
+; ----------------------------------------------------------------------
+; DATOS verbo_4: Verbo 4: O, OESTE
+;   0x6b9f..0x6bab  (12 bytes)
+DATA_verbo_4:
+	defb 004h,002h,008h	; 6b9f
+	defb 04fh,02ch,04fh,045h,053h,054h,045h,02ch	; 6ba2  O,OESTE,
+	defb 000h	; 6baa
+
+; ----------------------------------------------------------------------
+; DATOS verbo_5: Verbo 5: ARRIBA, SUBIR
+;   0x6bab..0x6bbc  (17 bytes)
+DATA_verbo_5:
+	defb 005h,002h,00dh	; 6bab
+	defb 041h,052h,052h,049h,042h,041h,02ch,053h,055h,042h,049h,052h,02ch	; 6bae  ARRIBA,SUBIR,
+	defb 000h	; 6bbb
+
+; ----------------------------------------------------------------------
+; DATOS verbo_6: Verbo 6: ABAJO, B, BAJAR
+;   0x6bbc..0x6bce  (18 bytes)
+DATA_verbo_6:
+	defb 006h,003h,00eh	; 6bbc
+	defb 041h,042h,041h,04ah,04fh,02ch,042h,02ch,042h,041h,04ah,041h,052h,02ch	; 6bbf  ABAJO,B,BAJAR,
+	defb 000h	; 6bcd
+
+; ----------------------------------------------------------------------
+; DATOS verbo_7: Verbo 7: ARRANCAR, COGER, RAPTAR
+;   0x6bce..0x6be9  (27 bytes)
+DATA_verbo_7:
+	defb 007h,003h,017h	; 6bce
+	defb 041h,052h,052h,041h,04eh,043h,041h,052h,02ch,043h,04fh,047h,045h,052h,02ch,052h,041h,050h,054h,041h,052h,02ch,000h	; 6bd1  ARRANCAR,COGER,RAPTAR,.
+	defb 000h	; 6be8
+
+; ----------------------------------------------------------------------
+; DATOS verbo_8: Verbo 8: DEJAR, ECHAR, TIRAR
+;   0x6be9..0x6bff  (22 bytes)
+DATA_verbo_8:
+	defb 008h,003h,012h	; 6be9
+	defb 044h,045h,04ah,041h,052h,02ch,045h,043h,048h,041h,052h,02ch,054h,049h,052h,041h,052h,02ch	; 6bec  DEJAR,ECHAR,TIRAR,
+	defb 000h	; 6bfe
+
+; ----------------------------------------------------------------------
+; DATOS verbo_9: Verbo 9: M, MIRAR
+;   0x6bff..0x6c0b  (12 bytes)
+DATA_verbo_9:
+	defb 009h,002h,008h	; 6bff
+	defb 04dh,02ch,04dh,049h,052h,041h,052h,02ch	; 6c02  M,MIRAR,
+	defb 000h	; 6c0a
+
+; ----------------------------------------------------------------------
+; DATOS verbo_10: Verbo 10: I, INVENTARIO, LISTAR
+;   0x6c0b..0x6c23  (24 bytes)
+DATA_verbo_10:
+	defb 00ah,003h,014h	; 6c0b
+	defb 049h,02ch,049h,04eh,056h,045h,04eh,054h,041h,052h,049h,04fh,02ch,04ch,049h,053h,054h,041h,052h,02ch	; 6c0e  I,INVENTARIO,LISTAR,
+	defb 000h	; 6c22
+
+; ----------------------------------------------------------------------
+; DATOS verbo_11: Verbo 11: ACABAR
+;   0x6c23..0x6c2e  (11 bytes)
+DATA_verbo_11:
+	defb 00bh,001h,007h	; 6c23
+	defb 041h,043h,041h,042h,041h,052h,02ch	; 6c26
+	defb 000h	; 6c2d
+
+; ----------------------------------------------------------------------
+; DATOS verbo_12: Verbo 12: MODO
+;   0x6c2e..0x6c37  (9 bytes)
+DATA_verbo_12:
+	defb 00ch,001h,005h	; 6c2e
+	defb 04dh,04fh,044h,04fh,02ch	; 6c31
+	defb 000h	; 6c36
+
+; ----------------------------------------------------------------------
+; DATOS verbo_14: Verbo 14: GRABAR, SAVE
+;   0x6c37..0x6c47  (16 bytes)
+DATA_verbo_14:
+	defb 00eh,002h,00ch	; 6c37
+	defb 047h,052h,041h,042h,041h,052h,02ch,053h,041h,056h,045h,02ch	; 6c3a  GRABAR,SAVE,
+	defb 000h	; 6c46
+
+; ----------------------------------------------------------------------
+; DATOS verbo_15: Verbo 15: LOAD, CARGAR
+;   0x6c47..0x6c57  (16 bytes)
+DATA_verbo_15:
+	defb 00fh,002h,00ch	; 6c47
+	defb 04ch,04fh,041h,044h,02ch,043h,041h,052h,047h,041h,052h,02ch	; 6c4a  LOAD,CARGAR,
+	defb 000h	; 6c56
+
+; ----------------------------------------------------------------------
+; DATOS verbo_16: Verbo 16: CONTEMPLAR, OBSERVAR, EXAMINAR
+;   0x6c57..0x6c78  (33 bytes)
+DATA_verbo_16:
+	defb 010h,003h,01dh	; 6c57
+	defb 043h,04fh,04eh,054h,045h,04dh,050h,04ch,041h,052h,02ch,04fh,042h,053h,045h,052h,056h,041h,052h,02ch,045h,058h,041h,04dh,049h,04eh,041h,052h,02ch	; 6c5a  CONTEMPLAR,OBSERVAR,EXAMINAR,
+	defb 000h	; 6c77
+
+; ----------------------------------------------------------------------
+; DATOS verbo_17: Verbo 17: AYUDAR
+;   0x6c78..0x6c83  (11 bytes)
+DATA_verbo_17:
+	defb 011h,001h,007h	; 6c78
+	defb 041h,059h,055h,044h,041h,052h,02ch	; 6c7b
+	defb 000h	; 6c82
+
+; ----------------------------------------------------------------------
+; DATOS verbo_18: Verbo 18: ENTRAR
+;   0x6c83..0x6c8e  (11 bytes)
+DATA_verbo_18:
+	defb 012h,001h,007h	; 6c83
+	defb 045h,04eh,054h,052h,041h,052h,02ch	; 6c86
+	defb 000h	; 6c8d
+
+; ----------------------------------------------------------------------
+; DATOS verbo_19: Verbo 19: LEER
+;   0x6c8e..0x6c97  (9 bytes)
+DATA_verbo_19:
+	defb 013h,001h,005h	; 6c8e
+	defb 04ch,045h,045h,052h,02ch	; 6c91
+	defb 000h	; 6c96
+
+; ----------------------------------------------------------------------
+; DATOS verbo_20: Verbo 20: ABRIR
+;   0x6c97..0x6ca1  (10 bytes)
+DATA_verbo_20:
+	defb 014h,001h,006h	; 6c97
+	defb 041h,042h,052h,049h,052h,02ch	; 6c9a
+	defb 000h	; 6ca0
+
+; ----------------------------------------------------------------------
+; DATOS verbo_21: Verbo 21: PONER
+;   0x6ca1..0x6cab  (10 bytes)
+DATA_verbo_21:
+	defb 015h,001h,006h	; 6ca1
+	defb 050h,04fh,04eh,045h,052h,02ch	; 6ca4
+	defb 000h	; 6caa
+
+; ----------------------------------------------------------------------
+; DATOS verbo_22: Verbo 22: ROMPER
+;   0x6cab..0x6cb6  (11 bytes)
+DATA_verbo_22:
+	defb 016h,001h,007h	; 6cab
+	defb 052h,04fh,04dh,050h,045h,052h,02ch	; 6cae
+	defb 000h	; 6cb5
+
+; ----------------------------------------------------------------------
+; DATOS verbo_23: Verbo 23: LUCHAR
+;   0x6cb6..0x6cc1  (11 bytes)
+DATA_verbo_23:
+	defb 017h,001h,007h	; 6cb6
+	defb 04ch,055h,043h,048h,041h,052h,02ch	; 6cb9
+	defb 000h	; 6cc0
+
+; ----------------------------------------------------------------------
+; DATOS verbo_24: Verbo 24: FACER, HACER
+;   0x6cc1..0x6cd1  (16 bytes)
+DATA_verbo_24:
+	defb 018h,002h,00ch	; 6cc1
+	defb 046h,041h,043h,045h,052h,02ch,048h,041h,043h,045h,052h,02ch	; 6cc4  FACER,HACER,
+	defb 000h	; 6cd0
+
+; ----------------------------------------------------------------------
+; DATOS verbo_25: Verbo 25: COMER
+;   0x6cd1..0x6cdb  (10 bytes)
+DATA_verbo_25:
+	defb 019h,001h,006h	; 6cd1
+	defb 043h,04fh,04dh,045h,052h,02ch	; 6cd4
+	defb 000h	; 6cda
+
+; ----------------------------------------------------------------------
+; DATOS verbo_26: Verbo 26: BEBER
+;   0x6cdb..0x6ce5  (10 bytes)
+DATA_verbo_26:
+	defb 01ah,001h,006h	; 6cdb
+	defb 042h,045h,042h,045h,052h,02ch	; 6cde
+	defb 000h	; 6ce4
+
+; ----------------------------------------------------------------------
+; DATOS verbo_27: Verbo 27: DESCANSAR, DORMIR, ESPERAR
+;   0x6ce5..0x6d02  (29 bytes)
+DATA_verbo_27:
+	defb 01bh,003h,019h	; 6ce5
+	defb 044h,045h,053h,043h,041h,04eh,053h,041h,052h,02ch,044h,04fh,052h,04dh,049h,052h,02ch,045h,053h,050h,045h,052h,041h,052h,02ch	; 6ce8  DESCANSAR,DORMIR,ESPERAR,
+	defb 000h	; 6d01
+
+; ----------------------------------------------------------------------
+; DATOS verbo_29: Verbo 29: ENCENDER
+;   0x6d02..0x6d0f  (13 bytes)
+DATA_verbo_29:
+	defb 01dh,001h,009h	; 6d02
+	defb 045h,04eh,043h,045h,04eh,044h,045h,052h,02ch	; 6d05  ENCENDER,
+	defb 000h	; 6d0e
+
+; ----------------------------------------------------------------------
+; DATOS verbo_30: Verbo 30: ATRAVESAR
+;   0x6d0f..0x6d1d  (14 bytes)
+DATA_verbo_30:
+	defb 01eh,001h,00ah	; 6d0f
+	defb 041h,054h,052h,041h,056h,045h,053h,041h,052h,02ch	; 6d12  ATRAVESAR,
+	defb 000h	; 6d1c
+
+; ----------------------------------------------------------------------
+; DATOS verbo_31: Verbo 31: CERDO, IDIOTA, MIERDA, PUTA
+;   0x6d1d..0x6d3a  (29 bytes)
+DATA_verbo_31:
+	defb 01fh,004h,019h	; 6d1d
+	defb 043h,045h,052h,044h,04fh,02ch,049h,044h,049h,04fh,054h,041h,02ch,04dh,049h,045h,052h,044h,041h,02ch,050h,055h,054h,041h,02ch	; 6d20  CERDO,IDIOTA,MIERDA,PUTA,
+	defb 000h	; 6d39
+
+; ----------------------------------------------------------------------
+; DATOS verbo_32: Verbo 32: ARRANCAR, CORTAR
+;   0x6d3a..0x6d4e  (20 bytes)
+DATA_verbo_32:
+	defb 020h,002h,010h	; 6d3a
+	defb 041h,052h,052h,041h,04eh,043h,041h,052h,02ch,043h,04fh,052h,054h,041h,052h,02ch	; 6d3d  ARRANCAR,CORTAR,
+	defb 000h	; 6d4d
+
+; ----------------------------------------------------------------------
+; DATOS verbo_33: Verbo 33: APAGAR
+;   0x6d4e..0x6d59  (11 bytes)
+DATA_verbo_33:
+	defb 021h,001h,007h	; 6d4e
+	defb 041h,050h,041h,047h,041h,052h,02ch	; 6d51
+	defb 000h	; 6d58
+
+; ----------------------------------------------------------------------
+; DATOS verbo_35: Verbo 35: ESCALAR
+;   0x6d59..0x6d65  (12 bytes)
+DATA_verbo_35:
+	defb 023h,001h,008h	; 6d59
+	defb 045h,053h,043h,041h,04ch,041h,052h,02ch	; 6d5c  ESCALAR,
+	defb 000h	; 6d64
+
+; ----------------------------------------------------------------------
+; DATOS verbo_36: Verbo 36: ARREGLAR
+;   0x6d65..0x6d72  (13 bytes)
+DATA_verbo_36:
+	defb 024h,001h,009h	; 6d65
+	defb 041h,052h,052h,045h,047h,04ch,041h,052h,02ch	; 6d68  ARREGLAR,
+	defb 000h	; 6d71
+
+; ----------------------------------------------------------------------
+; DATOS verbo_37: Verbo 37: DAR
+;   0x6d72..0x6d7a  (8 bytes)
+DATA_verbo_37:
+	defb 025h,001h,004h	; 6d72
+	defb 044h,041h,052h,02ch	; 6d75
+	defb 000h	; 6d79
+
+; ----------------------------------------------------------------------
+; DATOS verbo_41: Verbo 41: APEDREAR, GOLPEAR, MOVER
+;   0x6d7a..0x6d95  (27 bytes)
+DATA_verbo_41:
+	defb 029h,003h,017h	; 6d7a
+	defb 041h,050h,045h,044h,052h,045h,041h,052h,02ch,047h,04fh,04ch,050h,045h,041h,052h,02ch,04dh,04fh,056h,045h,052h,02ch	; 6d7d  APEDREAR,GOLPEAR,MOVER,
+	defb 000h	; 6d94
+
+; ----------------------------------------------------------------------
+; DATOS verbo_42: Verbo 42: SALTAR
+;   0x6d95..0x6da0  (11 bytes)
+DATA_verbo_42:
+	defb 02ah,001h,007h	; 6d95
+	defb 053h,041h,04ch,054h,041h,052h,02ch	; 6d98
+	defb 000h	; 6d9f
+
+; ----------------------------------------------------------------------
+; DATOS verbo_43: Verbo 43: LLAMAR, PICAR
+;   0x6da0..0x6db1  (17 bytes)
+DATA_verbo_43:
+	defb 02bh,002h,00dh	; 6da0
+	defb 04ch,04ch,041h,04dh,041h,052h,02ch,050h,049h,043h,041h,052h,02ch	; 6da3  LLAMAR,PICAR,
+	defb 000h	; 6db0
+
+; ----------------------------------------------------------------------
+; DATOS verbo_50: Verbo 50: APARTAR
+;   0x6db1..0x6dbd  (12 bytes)
+DATA_verbo_50:
+	defb 032h,001h,008h	; 6db1
+	defb 041h,050h,041h,052h,054h,041h,052h,02ch	; 6db4  APARTAR,
+	defb 000h	; 6dbc
+
+; ----------------------------------------------------------------------
+; DATOS verbo_60: Verbo 60: HABLAR
+;   0x6dbd..0x6dc8  (11 bytes)
+DATA_verbo_60:
+	defb 03ch,001h,007h	; 6dbd
+	defb 048h,041h,042h,04ch,041h,052h,02ch	; 6dc0
+	defb 000h	; 6dc7
+
+; ----------------------------------------------------------------------
+; DATOS verbo_61: Verbo 61: ESTORNUDAR, SILBAR, TOSER
+;   0x6dc8..0x6de4  (28 bytes)
+DATA_verbo_61:
+	defb 03dh,003h,018h	; 6dc8
+	defb 045h,053h,054h,04fh,052h,04eh,055h,044h,041h,052h,02ch,053h,049h,04ch,042h,041h,052h,02ch,054h,04fh,053h,045h,052h,02ch	; 6dcb  ESTORNUDAR,SILBAR,TOSER,
+	defb 000h	; 6de3
+
+; ----------------------------------------------------------------------
+; DATOS verbo_63: Verbo 63: CANTAR
+;   0x6de4..0x6def  (11 bytes)
+DATA_verbo_63:
+	defb 03fh,001h,007h	; 6de4
+	defb 043h,041h,04eh,054h,041h,052h,02ch	; 6de7
+	defb 000h	; 6dee
+
+; ----------------------------------------------------------------------
+; DATOS verbo_64: Verbo 64: MEZCLAR, REMENAR, REMOVER
+;   0x6def..0x6e0b  (28 bytes)
+DATA_verbo_64:
+	defb 040h,003h,018h	; 6def
+	defb 04dh,045h,05ah,043h,04ch,041h,052h,02ch,052h,045h,04dh,045h,04eh,041h,052h,02ch,052h,045h,04dh,04fh,056h,045h,052h,02ch	; 6df2  MEZCLAR,REMENAR,REMOVER,
+	defb 000h	; 6e0a
+
+; ----------------------------------------------------------------------
+; DATOS verbo_65: Verbo 65: CAVAR
+;   0x6e0b..0x6e15  (10 bytes)
+DATA_verbo_65:
+	defb 041h,001h,006h	; 6e0b
+	defb 043h,041h,056h,041h,052h,02ch	; 6e0e
+	defb 000h	; 6e14
+
+; ----------------------------------------------------------------------
+; DATOS verbo_80: Verbo 80: HIDALGO
+;   0x6e15..0x6e21  (12 bytes)
+DATA_verbo_80:
+	defb 050h,001h,008h	; 6e15
+	defb 048h,049h,044h,041h,04ch,047h,04fh,02ch	; 6e18  HIDALGO,
+	defb 000h	; 6e20
+
+; ----------------------------------------------------------------------
+; DATOS fin_verbos: el final de la lista
+;   0x6e21..0x6e22  (1 bytes)
+DATA_fin_verbos:
+	defb 0ffh	; 6e21
+
+; ----------------------------------------------------------------------
+; DATOS letra: La letra: 60 dibujos de 8 x 8, del espacio (0x20) en adelante,
+;   que se copian a la VRAM en 0x1000
+;   0x6e22..0x6ffd  (475 bytes)
+DATA_letra:
+	defb 000h,000h,000h,000h,000h,000h,000h,000h	; 6e22  ........
+	defb 000h,012h,036h,036h,024h,048h,000h,048h	; 6e2a  ..66$H.H
+	defb 000h,06ch,06ch,024h,048h,000h,000h,000h	; 6e32  .ll$H...
+	defb 000h,024h,0feh,024h,044h,048h,0feh,048h	; 6e3a  .$.$DH.H
+	defb 000h,008h,03eh,028h,03eh,00ah,03eh,008h	; 6e42  ..>(>.>.
+	defb 000h,046h,0ach,058h,010h,034h,06ah,0c4h	; 6e4a  .F.X.4j.
+	defb 000h,070h,0d8h,070h,070h,0dah,0ceh,07ch	; 6e52  .p.pp..|
+	defb 000h,018h,018h,008h,010h,000h,000h,000h	; 6e5a  ........
+	defb 000h,00ch,018h,030h,030h,030h,018h,00ch	; 6e62  ...000..
+	defb 000h,030h,018h,00ch,00ch,00ch,018h,030h	; 6e6a  .0.....0
+	defb 000h,000h,06ch,038h,0feh,038h,06ch,000h	; 6e72  ..l8.8l.
+	defb 000h,000h,018h,018h,07eh,018h,018h,000h	; 6e7a  ....~...
+	defb 000h,000h,000h,000h,030h,030h,010h,020h	; 6e82  ....00. 
+	defb 000h,000h,000h,000h,07eh,000h,000h,000h	; 6e8a  ....~...
+	defb 000h,000h,000h,000h,000h,000h,060h,060h	; 6e92  ......``
+	defb 000h,002h,006h,00ch,018h,030h,060h,0c0h	; 6e9a  .....0`.
+	defb 000h,078h,0cch,0d6h,0d6h,0d6h,066h,03ch	; 6ea2  .x....f<
+	defb 000h,018h,038h,018h,018h,018h,018h,07eh	; 6eaa  ..8....~
+	defb 000h,07ch,0c6h,00ch,038h,060h,0c6h,0feh	; 6eb2  .|..8`..
+	defb 000h,0feh,00ch,01ch,006h,006h,0cch,078h	; 6eba  .......x
+	defb 000h,030h,030h,06ch,06ch,0feh,00ch,00ch	; 6ec2  .00ll...
+	defb 000h,0fch,0c0h,0fch,006h,006h,0cch,078h	; 6eca  .......x
+	defb 000h,03ch,060h,0f0h,0cch,0c6h,0c6h,07ch	; 6ed2  .<`....|
+	defb 000h,0feh,0c6h,00ch,018h,018h,018h,018h	; 6eda  ........
+	defb 000h,078h,0cch,07ch,0c6h,0c6h,066h,03ch	; 6ee2  .x.|..f<
+	defb 000h,078h,0cch,0c6h,066h,03eh,006h,07ch	; 6eea  .x..f>.|
+	defb 000h,000h,000h,060h,060h,000h,060h,060h	; 6ef2  ...``.``
+	defb 000h,000h,060h,060h,000h,060h,020h,040h	; 6efa  ..``.` @
+	defb 000h,00ch,008h,030h,0e0h,030h,008h,00ch	; 6f02  ...0.0..
+	defb 000h,000h,000h,07eh,000h,07eh,000h,000h	; 6f0a  ...~.~..
+	defb 000h,060h,020h,018h,00eh,018h,020h,060h	; 6f12  .` ... `
+	defb 000h,07ch,0c6h,00ch,018h,000h,030h,030h	; 6f1a  .|....00
+	defb 000h,07ch,082h,0bah,0a2h,0bah,082h,07ch	; 6f22  .|.....|
+	defb 000h,01eh,036h,066h,066h,0feh,066h,0e6h	; 6f2a  ..6ff.f.
+	defb 000h,0f8h,06ch,06ch,0feh,066h,066h,0fch	; 6f32  ..ll.ff.
+	defb 000h,074h,0cch,0c0h,0c0h,0c0h,066h,03ch	; 6f3a  .t....f<
+	defb 000h,0f8h,06ch,066h,066h,066h,066h,0fch	; 6f42  ..lffff.
+	defb 000h,0fch,06ch,060h,0feh,060h,066h,0feh	; 6f4a  ..l`.`f.
+	defb 000h,0fch,06ch,060h,0feh,060h,060h,0e0h	; 6f52  ..l`.``.
+	defb 000h,074h,0cch,0c0h,0deh,0c6h,06eh,03ah	; 6f5a  .t....n:
+	defb 000h,0e6h,066h,066h,0feh,066h,066h,0e6h	; 6f62  ..ff.ff.
+	defb 000h,03ch,018h,018h,018h,018h,018h,03ch	; 6f6a  .<.....<
+	defb 000h,05eh,066h,006h,006h,006h,0cch,078h	; 6f72  .^f....x
+	defb 000h,0e4h,06ch,0f8h,078h,06ch,066h,0e6h	; 6f7a  ..l.xlf.
+	defb 000h,0e0h,060h,060h,060h,060h,066h,0feh	; 6f82  ..````f.
+	defb 000h,0c6h,06eh,07eh,076h,056h,046h,0c6h	; 6f8a  ..n~vVF.
+	defb 000h,0e6h,076h,076h,06eh,06eh,066h,0e6h	; 6f92  ..vvnnf.
+	defb 000h,078h,0cch,0c6h,0c6h,0c6h,066h,03ch	; 6f9a  .x....f<
+	defb 000h,0f8h,06ch,066h,066h,0fch,060h,0e0h	; 6fa2  ..lff.`.
+	defb 000h,078h,0cch,0c6h,0d6h,0deh,06eh,03eh	; 6faa  .x....n>
+	defb 000h,0f8h,06ch,066h,066h,0fch,06eh,0e6h	; 6fb2  ..lff.n.
+	defb 000h,07ch,0c0h,078h,00ch,006h,0c6h,07ch	; 6fba  .|.x...|
+	defb 000h,0feh,0d8h,018h,018h,018h,018h,038h	; 6fc2  .......8
+	defb 000h,0e6h,066h,066h,066h,066h,036h,01ch	; 6fca  ..ffff6.
+	defb 000h,0e6h,066h,066h,066h,066h,06ch,078h	; 6fd2  ..fffflx
+	defb 000h,0c6h,046h,056h,076h,07eh,06eh,0c6h	; 6fda  ..FVv~n.
+	defb 000h,0e6h,03eh,018h,03ch,066h,066h,0e6h	; 6fe2  ..>.<ff.
+	defb 000h,0e6h,062h,036h,03ch,018h,018h,038h	; 6fea  ..b6<..8
+	defb 000h,07eh,0c6h,00ch,018h,030h,066h,07eh	; 6ff2  .~...0f~
+	defb 01eh,030h,0a8h	; 6ffa

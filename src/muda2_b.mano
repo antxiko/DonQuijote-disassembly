@@ -1,0 +1,5 @@
+B d146 Los dibujos van a la RAM que queda detras del BASIC, en las paginas 0 y 1. Se paran en 0x4946; los textos no empiezan hasta 0x4AEA.
+L d146 muda_dibujos
+d149 los dibujos, donde los deja la cinta
+d14c a la pagina 0
+d14f lo que ocupan

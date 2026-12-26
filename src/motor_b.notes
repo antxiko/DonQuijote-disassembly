@@ -1,0 +1,718 @@
+# Generado por tools/anota.py a partir de src/*.mano y tools/notas_datos.py. No se edita.
+B 0x7000 El motor de la aventura: escribe, lee la frase, reconoce las palabras y lleva los objetos. El programa en BASIC lo llama por los puentes de 0xDF59.
+B 0x7000 Estos once bytes son la copia de los textos que ya hace muda1; aqui no los llama nadie.
+L 0x7000 copia_vieja
+B 0x700b Prepara el tercio de abajo de la pantalla, que es la ventana de texto: la borra, carga la letra y pone los colores.
+L 0x700b prepara_la_ventana
+B 0x702d Escribe el texto de HL letra a letra en la ultima fila, hasta un 0. El 8 borra hacia atras y cualquier otro codigo menor de 14 salta de linea.
+L 0x702d escribe
+L 0x7045 es_letra
+L 0x704b mayuscula
+L 0x7066 salto_de_linea
+L 0x7071 apunta_la_columna
+L 0x7074 letra_siguiente
+B 0x7079 Sube una linea las siete filas de arriba de la ventana y borra la ultima.
+L 0x7079 sube_la_ventana
+L 0x7081 una_fila
+L 0x7084 un_cuadro
+D 0x709e 0x70a0 cursor la columna donde toca escribir y la fila
+B 0x70a0 Escribe una ficha sin partir palabras al final de la linea: mide cada palabra y, si no cabe, salta antes.
+L 0x70a0 escribe_un_sitio
+L 0x70a3 escribe_ficha
+L 0x70a6 escribe_sin_partir
+L 0x70aa una_palabra
+L 0x70ad mide_la_palabra
+L 0x70b9 medida
+L 0x70c1 medida_lista
+L 0x70cf cabe
+L 0x70e4 no_cabe
+L 0x70f7 otra_palabra
+B 0x70fe Busca la ficha que empieza por A. La direccion de la lista se cambia dentro de la propia instruccion: las descripciones o los mensajes (0x711F).
+L 0x70fe busca_ficha
+L 0x7101 mira_ficha
+L 0x7115 ficha_encontrada
+L 0x7119 no_hay_ficha
+L 0x711f escribe_mensaje
+D 0x711a 0x711b ultima_palabra si la palabra que se escribe es la ultima del texto
+D 0x711b 0x711d un_espacio un espacio y un 0
+D 0x711d 0x711f un_salto un salto de linea y un 0
+B 0x712f Lee la frase del jugador, con un cursor que es la letra 0x3E de la tabla. Al apretar RETURN la parte en tres: la primera palabra, la segunda y la ultima.
+L 0x712f lee_frase
+L 0x713b lee_tecla
+L 0x7162 pinta_el_cursor
+L 0x717a borrar_o_return
+L 0x71b7 return
+L 0x71ec quita_espacios
+L 0x7201 mira_el_final
+L 0x721b separa_el_verbo
+L 0x7221 cuenta_el_verbo
+L 0x722d copia_el_verbo
+L 0x7240 separa_la_ultima
+L 0x724c cuenta_la_ultima
+L 0x7262 copia_la_ultima
+L 0x7270 separa_la_segunda
+L 0x7273 desde_aqui
+L 0x7276 cuenta_la_segunda
+L 0x7290 mira_si_es_corta
+L 0x7297 copia_la_segunda
+L 0x72a5 borra_palabra
+B 0x72b0 Prueba los numeros de palabra de 100 a 1 hasta que uno case con lo escrito. A devuelve el numero, o 0.
+L 0x72b0 que_verbo
+L 0x72b2 prueba_verbo
+L 0x72c2 ninguna
+L 0x72c7 esta_es
+L 0x72cd que_ultima
+L 0x72cf prueba_ultima
+L 0x72e2 que_segunda
+L 0x72e4 prueba_segunda
+B 0x72f7 Compara lo escrito (DE) con todas las palabras del numero B. Vale si coinciden enteras; en las de cinco letras o mas sobra con que falle la ultima.
+B 0x72f7 EXAMINA vale por EXAMINAR, y MIRA por MIRAR.
+L 0x72f7 busca_palabra
+L 0x72fc mira_numero
+L 0x730e numero_encontrado
+L 0x7319 compara_palabra
+L 0x731e compara_letra
+L 0x732b cuenta_letra
+L 0x7333 fin_de_palabra
+L 0x7345 cuantas_fallan
+L 0x7349 palabra_siguiente
+L 0x734f no_es_ninguna
+L 0x7354 mira_el_largo
+L 0x735c largo_bueno
+L 0x7366 palabra_corta
+L 0x736b cuenta_escrito
+L 0x736d otra_escrita
+L 0x7375 escrito_contado
+L 0x737a corta_igual
+D 0x7382 0x7384 reconocida las letras de la palabra escrita y el numero encontrado
+D 0x7384 0x7386 texto_cursor el cursor
+D 0x7386 0x7388 texto_atras un paso atras
+D 0x7388 0x7390 punteros por donde va el reparto, cuantas letras hay, donde va la siguiente y donde empieza la frase
+F 0x7388 w1
+D 0x7390 0x73b3 frase la frase escrita, desde 0x7391
+D 0x73b3 0x73e3 palabras la primera palabra, la ultima y la segunda, 16 bytes cada una
+F 0x73b3 16
+D 0x73e3 0x73f0 relleno trece bytes sin uso
+B 0x73f0 Pone cada objeto en su sitio. En la memoria cada sitio tiene una ficha: su numero y parejas de objeto y peso.
+L 0x73f0 empieza_la_partida
+L 0x7412 ficha_de_sitio
+L 0x7421 un_objeto
+L 0x7429 hueco_en_el_sitio
+L 0x7437 hueco_ocupado
+L 0x743b acaba_de_poner
+L 0x7448 busca_sitio
+L 0x744b mira_sitio
+L 0x7455 sitio_encontrado
+L 0x7457 describe
+L 0x7465 un_hueco
+L 0x746e hueco_siguiente
+B 0x7481 Escribe el nombre del objeto A. Antes del primero dice el mensaje 253 (<<Tambien puedes observar que hay>>); la lista de lo que llevas cambia ese numero.
+L 0x7481 escribe_objeto
+L 0x7496 busca_el_nombre
+L 0x749a mira_nombre
+L 0x749f salta_nombre
+L 0x74a6 fin_del_nombre
+L 0x74aa nombre_encontrado
+B 0x74ba Escribe una cadena del BASIC: USR deja en 0xF7F8 la direccion de su ficha, que es el largo y donde esta.
+L 0x74ba escribe_cadena
+L 0x74d9 esta_aqui
+L 0x74ec respuesta_aqui
+L 0x74f0 busca_en_la_ficha
+L 0x74f2 mira_hueco
+L 0x74fb hueco_encontrado
+L 0x74fc aqui_o_contigo
+L 0x7506 lo_llevas
+L 0x7512 ya_esta
+L 0x7513 si_lo_llevas
+L 0x7519 busca_en_lo_que_llevas
+L 0x751e mira_lo_que_llevas
+L 0x7527 lo_lleva
+L 0x752a orden_verbo
+L 0x7531 orden_segunda
+L 0x7538 orden_ultima
+L 0x753f orden_describe
+B 0x7546 Pasa el objeto 0xDF57 al sitio 0xDF58, este donde este: lo quita del sitio donde lo encuentre, o de lo que llevas.
+L 0x7546 traslada
+L 0x754e mira_en_este_sitio
+L 0x756b quita_del_sitio
+L 0x7577 quita_de_encima
+L 0x758a pon_en_el_sitio
+L 0x7592 busca_hueco
+L 0x759a hueco_libre
+L 0x75a4 busca_peso
+L 0x75a9 mira_peso
+L 0x75b3 peso_encontrado
+B 0x75b9 La orden INVENTARIO: la misma lista que la de un sitio, pero con el mensaje 239 (<<Llevas>>).
+L 0x75b9 orden_inventario
+L 0x75c7 una_cosa
+L 0x75d0 cosa_siguiente
+B 0x75e7 COGER: el objeto tiene que estar en el sitio y no puedes pasar de 110 de peso.
+L 0x75e7 coge
+L 0x75ef ya_lo_llevas
+L 0x7600 busca_aqui
+L 0x760a a_ver_si_cabe
+L 0x7627 hueco_encima
+L 0x762f a_la_bolsa
+L 0x7639 mensaje_ya_lo_tienes
+L 0x763f mensaje_no_esta
+L 0x7645 mensaje_demasiado
+B 0x764b DEJAR: lo contrario que COGER.
+L 0x764b deja
+L 0x7653 busca_encima
+L 0x7660 suelta
+L 0x7679 hueco_para_dejar
+L 0x7682 deja_aqui
+L 0x7691 di_mensaje
+L 0x7694 mensaje_y_salto
+D 0x769e 0x76a1 texto_punto un paso atras y un punto: tapa la ultima coma
+D 0x76a1 0x76a3 texto_coma una coma
+D 0x76a3 0x76a6 sueltas si ya se ha escrito algo de la lista, un 1 que no lee nadie y el peso del ultimo objeto
+D 0x7838 0x7839 detras un byte de mas
+C 0x7000 donde la cinta deja los textos
+C 0x7003 su sitio
+C 0x7006 no cuadra con lo que ocupan ahora los textos (9491 bytes)
+C 0x700b las ocho filas de abajo
+C 0x700e 256 cuadros
+C 0x7011 el cuadro 0: el espacio
+C 0x7015 la letra
+C 0x7018 los dibujos del tercer tercio
+C 0x701b 60 letras de 8 bytes
+C 0x7021 los colores del tercer tercio
+C 0x7024 los 2048 bytes del tercio
+C 0x7027 blanco sobre negro
+C 0x702f el 0: se acabo
+C 0x7031 HL va y vuelve de la pila con cada letra
+C 0x7034 de 14 en adelante es una letra
+C 0x7036 borrar
+C 0x7038 cualquier otro codigo bajo: linea nueva
+C 0x703f ya esta en la primera columna
+C 0x7041 una menos
+C 0x7043 sin escribir nada
+C 0x7047 ya es mayuscula
+C 0x7049 de minuscula a mayuscula
+C 0x704b la letra 0 es el espacio
+C 0x704d la letra
+C 0x704e la ultima fila de la pantalla
+C 0x7054 mas la columna
+C 0x7055 el numero de columna siempre cabe
+C 0x7057 el numero de cuadro es el de la letra
+C 0x705f 32 columnas
+C 0x7061 era la ultima
+C 0x7066 la columna 0
+C 0x706c la columna 0, para despues
+C 0x7078 fin del texto
+C 0x7079 la segunda fila de la ventana
+C 0x707c la primera
+C 0x707f siete filas
+C 0x7082 32 columnas
+C 0x7085 lo lee
+C 0x7088 HL y DE se turnan: BIOS escribe donde diga HL
+C 0x7093 siete veces
+C 0x7095 HL, la ultima fila
+C 0x7096 la ultima fila, en blanco
+C 0x70a7 todavia no es la ultima palabra
+C 0x70aa las letras de la palabra
+C 0x70ac se guarda donde empieza
+C 0x70b0 hasta un espacio
+C 0x70b3 o hasta el final
+C 0x70b9 un 0
+C 0x70ba no: era un espacio
+C 0x70bc es la ultima
+C 0x70c5 un espacio
+C 0x70c8 lo escribe
+C 0x70cb donde estaba
+C 0x70cd sigue
+C 0x70d2 lo que va escrito mas la palabra
+C 0x70d3 mas de 32: no cabe
+C 0x70d5 no cabe en la linea
+C 0x70d7 lo que habia
+C 0x70d9 un 0 detras para escribir solo la palabra
+C 0x70db se guarda
+C 0x70e1 y vuelve el espacio
+C 0x70e2 a por otra
+C 0x70e4 lo que habia
+C 0x70e6 el 0 para cortar
+C 0x70e9 el salto de linea
+C 0x70f0 el principio de la palabra
+C 0x70f2 y ahora la palabra
+C 0x70f6 y vuelve el espacio
+C 0x70fb queda texto
+C 0x70fe por defecto, las descripciones de los sitios
+C 0x7103 es esta
+C 0x7105 A se guarda en B
+C 0x7107 0xFF: no esta, y HL se queda en ese byte
+C 0x710b y vuelve
+C 0x710d el largo del texto
+C 0x7110 el 0 del final
+C 0x7113 a la ficha siguiente
+C 0x7115 se salta el numero y el largo
+C 0x711f la lista de los mensajes
+C 0x7122 la mete en la instruccion de 0x70FE
+C 0x7128 y vuelve a dejar la de los sitios
+C 0x712f el cursor
+C 0x7135 un paso atras, encima del cursor
+C 0x713f un pitido por tecla
+C 0x7143 13 o menos: RETURN o borrar
+C 0x7145 no es una letra
+C 0x7147 de la Z en adelante, no vale: hay que escribir en mayusculas
+C 0x714b la letra, a A'
+C 0x714f la linea esta llena
+C 0x7153 y vuelve
+C 0x7157 la letra, detras de las demas
+C 0x715c un 0 al final
+C 0x715e la letra recien puesta
+C 0x7162 cambia el 32 de 0x705F por 33: el cursor no salta de linea al llegar al borde
+C 0x716d vuelve a ser 32
+C 0x7178 a por otra
+C 0x717c no es borrar
+C 0x7182 no queda nada que borrar
+C 0x7187 una atras
+C 0x7189 quita la ultima letra
+C 0x718d otra vez 33 columnas
+C 0x7192 un espacio encima del cursor
+C 0x7198 y otra vez 32
+C 0x719d tres pasos: a la letra, al cursor y otra vez a la letra
+C 0x71b5 a por otra tecla
+C 0x71b7 RETURN
+C 0x71b9 ninguna otra vale
+C 0x71bb borra el cursor
+C 0x71c1 y salta de linea
+C 0x71cb un 0 al final de la frase
+C 0x71d0 sin acarreo
+C 0x71d3 cuantas letras
+C 0x71d7 para la frase siguiente se escribe otra vez desde el principio
+C 0x71da borra las tres palabras de antes
+C 0x71e0 la ultima
+C 0x71e6 y la segunda
+C 0x71f2 no hay espacios delante
+C 0x71ff mira otra vez
+C 0x7206 la ultima letra
+C 0x7208 un espacio detras
+C 0x7210 no queda nada
+C 0x7217 lo quita
+C 0x7219 mira otra vez
+C 0x721e la cuenta, a 0
+C 0x7224 hasta el primer espacio
+C 0x7232 no hay nada
+C 0x7234 16 letras o mas no caben
+C 0x7236 demasiado larga
+C 0x723e a la primera palabra
+C 0x7247 el final de la frase
+C 0x7249 la cuenta, a 0
+C 0x724f hacia atras hasta un espacio
+C 0x725d compara HL con el principio
+C 0x725e ya se ha pasado del principio
+C 0x7264 no hay nada
+C 0x7268 demasiado larga
+C 0x726a HL, su primera letra
+C 0x726b detras de la primera
+C 0x726e la ultima palabra
+C 0x7273 la cuenta, a 0
+C 0x727c hasta el final
+C 0x7288 donde acaba la frase
+C 0x728b compara HL con el final
+C 0x728c no queda mas frase: vale la que haya, aunque sea corta
+C 0x7292 menos de cuatro letras
+C 0x7294 EL, LA, DEL o CON: se salta y mira la siguiente
+C 0x7296 el final de la palabra
+C 0x7297 su primera letra
+C 0x7299 la segunda palabra que cuenta
+C 0x729e la primera letra de la frase
+C 0x72a6 el primer byte
+C 0x72aa 15 bytes mas
+C 0x72b0 del 100 al 1
+C 0x72b3 la lista de los verbos
+C 0x72bc el numero que se probaba
+C 0x72be esa es
+C 0x72c0 el siguiente
+C 0x72c7 el numero
+C 0x72cd del 100 al 1
+C 0x72d0 la lista de las demas palabras
+C 0x72db esa es
+C 0x72dd el siguiente
+C 0x72df ninguna vale
+C 0x72e2 del 100 al 1
+C 0x72e5 la lista de las demas palabras
+C 0x72f0 esa es
+C 0x72f2 el siguiente
+C 0x72f4 ninguna vale
+C 0x72f8 se guarda dentro de la instruccion de 0x734A
+C 0x72ff el numero
+C 0x7300 es este
+C 0x7303 si era 0xFF, ahora es 0
+C 0x7304 0xFF: no queda ninguna
+C 0x7308 el largo
+C 0x730b se salta el 0
+C 0x730c a la siguiente
+C 0x7310 cuantas letras se han escrito
+C 0x7316 cuantas palabras tiene
+C 0x731a A' cuenta las letras de la lista
+C 0x731c C, las que coinciden
+C 0x7321 la coma: fin de la palabra
+C 0x7325 una mas
+C 0x7327 distintas: cambia el inc c de debajo por un nop y ya no se cuenta ninguna mas
+C 0x732b esta instruccion la cambia el propio programa
+C 0x732f una letra mas en la palabra de la lista
+C 0x7331 la siguiente
+C 0x7333 repone el inc c
+C 0x7338 las letras de la palabra de la lista
+C 0x733c cinco
+C 0x733e menos de cinco letras: tienen que coincidir todas
+C 0x7340 las que han fallado
+C 0x7341 no puede salir negativo
+C 0x7347 como mucho una
+C 0x734a lo escrito, otra vez desde el principio
+C 0x734d la siguiente palabra del mismo numero
+C 0x7357 tampoco puede sobrar mas de una letra
+C 0x735e se ha escrito de mas o de menos
+C 0x7360 si es
+C 0x7367 enteras
+C 0x736b la cuenta, a 0
+C 0x737a y lo escrito tiene que medir lo mismo
+C 0x737e si, vale
+C 0x73f0 las fichas de los sitios
+C 0x73f8 1325 bytes
+C 0x73fb las borra
+C 0x73fd lo que llevas
+C 0x7405 y dieciocho mas
+C 0x7408 lo borra
+C 0x740a la lista de los sitios
+C 0x7410 cuantas fichas hay, con la del sitio 0, que es <<ninguna parte>>
+C 0x7413 el numero, al principio de su ficha
+C 0x7415 a la ficha siguiente
+C 0x741e donde empieza cada objeto
+C 0x7424 0xFF: ya estan todos
+C 0x742b hay algo: al hueco siguiente
+C 0x742e el objeto
+C 0x742f al primer hueco libre
+C 0x7432 y su peso
+C 0x7433 al lado
+C 0x743b el sitio 1
+C 0x7444 no llevas nada
+C 0x744d es este
+C 0x744f lo que ocupa una ficha
+C 0x7453 la siguiente
+C 0x7455 donde empiezan sus objetos
+C 0x745b todavia no se ha escrito ningun objeto
+C 0x7463 los huecos de la ficha
+C 0x7469 vacio
+C 0x7474 un paso atras, encima de la ultima coma
+C 0x747a y salta de linea
+C 0x7486 no es el primero
+C 0x7488 el mensaje 253; 0x75B9 lo cambia por el 239 dentro de esta instruccion
+C 0x7497 los nombres de los objetos
+C 0x749c es este
+C 0x74ae una coma
+C 0x74bd el largo
+C 0x74c2 donde estan las letras
+C 0x74c4 HL, las letras
+C 0x74c6 el byte de detras de la cadena
+C 0x74c8 se cambia por un 0
+C 0x74cd se guardan la letra y las direcciones
+C 0x74d7 y se repone
+C 0x74d9 el objeto
+C 0x74dd el sitio donde estas
+C 0x74e8 no esta: 0
+C 0x74ea esta: 1
+C 0x74f0 los huecos de la ficha
+C 0x74f4 es ese
+C 0x74fa no esta
+C 0x7503 esta aqui
+C 0x7504 ya no hace falta mirar lo que llevas
+C 0x750d lo llevas
+C 0x751c los huecos
+C 0x7520 lo llevas
+C 0x7525 no lo llevas
+C 0x7527 1: si
+C 0x7549 los sitios, uno a uno
+C 0x754e se guardan la lista, la cuenta y el objeto
+C 0x7552 su ficha
+C 0x755b aqui esta
+C 0x7564 no esta en ningun sitio: a ver si lo llevas
+C 0x7568 lo llevas
+C 0x756a ni eso: no hace nada, y el objeto no aparece
+C 0x756b el hueco, libre
+C 0x756c se quita
+C 0x756f se guarda el peso
+C 0x7573 y su peso
+C 0x7577 HL apunta al hueco, y queda libre
+C 0x757c su peso, de la lista de los objetos
+C 0x7582 lo que pesa
+C 0x7587 se descuenta
+C 0x758d la ficha de ese sitio; la primera es la del 0, que es <<ninguna parte>>
+C 0x7590 los huecos
+C 0x7594 libre
+C 0x759d el objeto
+C 0x75a2 y su peso
+C 0x75a4 la lista de los objetos
+C 0x75a7 cuantos hay
+C 0x75a9 se salta el sitio
+C 0x75ac es este
+C 0x75b4 su peso
+C 0x75bd el mensaje 239
+C 0x75bf lo mete en la instruccion de 0x7488
+C 0x75c5 los huecos
+C 0x75cb un hueco vacio
+C 0x75d5 un paso atras, encima de la ultima coma
+C 0x75e1 y vuelve a dejar el 253
+C 0x75ea los huecos
+C 0x75f1 lo llevas ya
+C 0x7602 aqui esta
+C 0x7608 no esta aqui
+C 0x760c su peso
+C 0x7610 mas lo que llevas
+C 0x7611 100: en esta parte se puede llevar menos
+C 0x7613 es demasiado
+C 0x761d deja libre el hueco del sitio
+C 0x7625 los huecos de lo que llevas
+C 0x7629 un hueco
+C 0x762e estan todos ocupados: el objeto se pierde
+C 0x7632 ahi se queda
+C 0x7633 el 254 (<<Muy bien>>): se carga y no se dice, porque donde iba la llamada hay tres nop
+C 0x7639 el 245
+C 0x763f el 252
+C 0x7645 el 248
+C 0x7651 los huecos
+C 0x7655 lo llevas
+C 0x765a el 246: no lo tienes
+C 0x7660 el hueco, libre
+C 0x7669 lo que pesa
+C 0x766d se descuenta
+C 0x7674 la ficha de este sitio
+C 0x7677 los huecos
+C 0x767b un hueco
+C 0x7681 no cabe nada mas en este sitio: el objeto se pierde
+C 0x7685 ahi se queda
+C 0x768b el 254, que tampoco se dice
+D 0x76a6 0x76c8 sitios Los numeros de los sitios (34, con el 0, que es <<ninguna parte>>), en el orden en que tienen su ficha en la memoria
+D 0x76c8 0x76cb objeto_1 UNA BACIA: todavia no esta en ninguna parte, pesa 20
+D 0x76cb 0x76ce objeto_2 UNA LLAVE: todavia no esta en ninguna parte, pesa 5
+D 0x76ce 0x76d1 objeto_3 UN POCO DE SAL: todavia no esta en ninguna parte, pesa 20
+D 0x76d1 0x76d4 objeto_4 UN POCO DE ROMERO: todavia no esta en ninguna parte, pesa 10
+D 0x76d4 0x76d7 objeto_5 UN PAPIRO: todavia no esta en ninguna parte, pesa 10
+D 0x76d7 0x76da objeto_6 UNA BOTELLA DE VINO: todavia no esta en ninguna parte, pesa 10
+D 0x76da 0x76dd objeto_7 UNA ESPADA: todavia no esta en ninguna parte, pesa 50
+D 0x76dd 0x76e0 objeto_45 UNA CAMISA: todavia no esta en ninguna parte, pesa 1
+D 0x76e0 0x76e3 objeto_8 UNA PALA: empieza en 3 (Tierras aridas), pesa 20
+D 0x76e3 0x76e6 objeto_9 UNA BOTELLA DE ACEITE: empieza en 12 (La casa), pesa 20
+D 0x76e6 0x76e9 objeto_10 UNA BOTELLA TRANSPARENTE: todavia no esta en ninguna parte, pesa 10
+D 0x76e9 0x76ec objeto_11 UNA BOTELLA VACIA: todavia no esta en ninguna parte, pesa 10
+D 0x76ec 0x76ef objeto_12 UNA RAMITA: empieza en 60 (La copa del naranjo), pesa 10
+D 0x76ef 0x76f2 objeto_13 UN CALDERO: todavia no esta en ninguna parte, pesa 200
+D 0x76f2 0x76f5 objeto_14 UNA BARRA DE PAN: todavia no esta en ninguna parte, pesa 20
+D 0x76f5 0x76f8 objeto_15 UN TROZO DE BACALAO: todavia no esta en ninguna parte, pesa 15
+D 0x76f8 0x76fb objeto_16 UNAS CUANTAS MORAS: todavia no esta en ninguna parte, pesa 10
+D 0x76fb 0x76fe objeto_17 DOS DOCENAS DE BELLOTAS: todavia no esta en ninguna parte, pesa 10
+D 0x76fe 0x7701 objeto_18 UN CLAVO: empieza en 43 (La cima), pesa 20
+D 0x7701 0x7702 fin_objetos el final de la lista
+B 0x76c8 Donde empieza cada objeto: sitio, objeto y peso.
+D 0x7702 0x770d letrero_1 Objeto 1: UNA BACIA
+F 0x7702 1,9,1
+D 0x770d 0x7718 letrero_2 Objeto 2: UNA LLAVE
+F 0x770d 1,9,1
+D 0x7718 0x7728 letrero_3 Objeto 3: UN POCO DE SAL
+F 0x7718 1,14,1
+D 0x7728 0x773b letrero_4 Objeto 4: UN POCO DE ROMERO
+F 0x7728 1,17,1
+D 0x773b 0x7746 letrero_5 Objeto 5: UN PAPIRO
+F 0x773b 1,9,1
+D 0x7746 0x775b letrero_6 Objeto 6: UNA BOTELLA DE VINO
+F 0x7746 1,19,1
+D 0x775b 0x7767 letrero_7 Objeto 7: UNA ESPADA
+F 0x775b 1,10,1
+D 0x7767 0x7771 letrero_8 Objeto 8: UNA PALA
+F 0x7767 1,8,1
+D 0x7771 0x7788 letrero_9 Objeto 9: UNA BOTELLA DE ACEITE
+F 0x7771 1,21,1
+D 0x7788 0x77a2 letrero_10 Objeto 10: UNA BOTELLA TRANSPARENTE
+F 0x7788 1,24,1
+D 0x77a2 0x77b5 letrero_11 Objeto 11: UNA BOTELLA VACIA
+F 0x77a2 1,17,1
+D 0x77b5 0x77c1 letrero_12 Objeto 12: UNA RAMITA
+F 0x77b5 1,10,1
+D 0x77c1 0x77cd letrero_13 Objeto 13: UN CALDERO
+F 0x77c1 1,10,1
+D 0x77cd 0x77df letrero_14 Objeto 14: UNA BARRA DE PAN
+F 0x77cd 1,16,1
+D 0x77df 0x77f4 letrero_15 Objeto 15: UN TROZO DE BACALAO
+F 0x77df 1,19,1
+D 0x77f4 0x7808 letrero_16 Objeto 16: UNAS CUANTAS MORAS
+F 0x77f4 1,18,1
+D 0x7808 0x7821 letrero_17 Objeto 17: DOS DOCENAS DE BELLOTAS
+F 0x7808 1,23,1
+D 0x7821 0x782b letrero_18 Objeto 18: UN CLAVO
+F 0x7821 1,8,1
+D 0x782b 0x7837 letrero_45 Objeto 45: UNA CAMISA
+F 0x782b 1,10,1
+D 0x7837 0x7838 fin_letreros el final de la lista
+B 0x7702 El nombre de cada objeto: su numero, el texto y un 0.
+C 0x703a la columna donde toca escribir
+C 0x7051 la columna donde toca escribir
+C 0x705a la columna donde toca escribir
+C 0x7069 guarda la columna donde toca escribir
+C 0x706d sube una linea la ventana de texto
+C 0x7071 guarda la columna donde toca escribir
+C 0x70a0 el numero que manda el BASIC con USR
+C 0x70a3 busca la ficha numero A
+C 0x70be guarda si la palabra es la ultima del texto
+C 0x70cf la columna donde toca escribir
+C 0x70dd escribe el texto de HL, hasta el 0
+C 0x70ec escribe el texto de HL, hasta el 0
+C 0x70f7 si la palabra es la ultima del texto
+C 0x7125 escribe la descripcion del sitio
+C 0x712b lo escribe dentro de la instruccion de 0x70FE
+C 0x7132 escribe el texto de HL, hasta el 0
+C 0x7138 escribe el texto de HL, hasta el 0
+C 0x714c la columna donde toca escribir
+C 0x7154 donde va la letra siguiente
+C 0x7159 guarda donde va la letra siguiente
+C 0x715f escribe el texto de HL, hasta el 0
+C 0x7164 lo escribe dentro de la instruccion de 0x705F
+C 0x716a escribe el texto de HL, hasta el 0
+C 0x716f lo escribe dentro de la instruccion de 0x705F
+C 0x7175 escribe el texto de HL, hasta el 0
+C 0x717e la columna donde toca escribir
+C 0x7184 donde va la letra siguiente
+C 0x718a guarda donde va la letra siguiente
+C 0x718f lo escribe dentro de la instruccion de 0x705F
+C 0x7195 escribe el texto de HL, hasta el 0
+C 0x719a lo escribe dentro de la instruccion de 0x705F
+C 0x71a0 escribe el texto de HL, hasta el 0
+C 0x71a6 escribe el texto de HL, hasta el 0
+C 0x71ac escribe el texto de HL, hasta el 0
+C 0x71b2 escribe el texto de HL, hasta el 0
+C 0x71be escribe el texto de HL, hasta el 0
+C 0x71c4 escribe el texto de HL, hasta el 0
+C 0x71c7 donde va la letra siguiente
+C 0x71cc donde empieza la frase
+C 0x71dd borra los 16 bytes de una palabra
+C 0x71e3 borra los 16 bytes de una palabra
+C 0x71e9 borra los 16 bytes de una palabra
+C 0x71ec donde va la letra siguiente
+C 0x71f5 guarda donde va la letra siguiente
+C 0x71f8 cuantas letras tiene la frase
+C 0x71fc guarda cuantas letras tiene la frase
+C 0x7201 cuantas letras tiene la frase
+C 0x720c cuantas letras tiene la frase
+C 0x7213 guarda cuantas letras tiene la frase
+C 0x721b donde va la letra siguiente
+C 0x722d guarda por donde va el reparto de la frase
+C 0x7238 donde va la letra siguiente
+C 0x723b la primera palabra de la frase
+C 0x7240 cuantas letras tiene la frase
+C 0x7244 donde va la letra siguiente
+C 0x7251 cuantas letras tiene la frase
+C 0x7259 donde empieza la frase
+C 0x7270 por donde va el reparto de la frase
+C 0x7280 donde empieza la frase
+C 0x7285 cuantas letras tiene la frase
+C 0x72a1 guarda donde va la letra siguiente
+C 0x72b6 la primera palabra de la frase
+C 0x72b9 busca la palabra con el numero B
+C 0x72c3 guarda el numero de la palabra reconocida; 0, ninguna
+C 0x72c8 guarda el numero de la palabra reconocida; 0, ninguna
+C 0x72d3 la ultima palabra
+C 0x72d6 busca la palabra con el numero B
+C 0x72e8 la segunda palabra, sin contar las cortas
+C 0x72eb busca la palabra con el numero B
+C 0x7328 lo escribe dentro de la instruccion de 0x732B
+C 0x7335 lo escribe dentro de la instruccion de 0x732B
+C 0x7350 guarda el numero de la palabra reconocida; 0, ninguna
+C 0x7354 las letras de la palabra escrita
+C 0x7362 guarda el numero de la palabra reconocida; 0, ninguna
+C 0x7376 guarda las letras de la palabra escrita
+C 0x740d las fichas de los sitios
+C 0x7426 busca la ficha del sitio A
+C 0x743d guarda aqui solo se escribe: no lo lee nadie
+C 0x7440 guarda el sitio donde estas
+C 0x7448 las fichas de los sitios
+C 0x7458 escribe la ficha numero A
+C 0x745c guarda si ya se ha escrito algo de la lista
+C 0x7460 busca la ficha del sitio A
+C 0x746b escribe el nombre de un objeto de la lista
+C 0x7477 escribe el texto de HL, hasta el 0
+C 0x747d escribe el texto de HL, hasta el 0
+C 0x7482 si ya se ha escrito algo de la lista
+C 0x748a guarda el numero que manda el BASIC con USR
+C 0x748d escribe el mensaje
+C 0x7493 escribe el texto de HL, hasta el 0
+C 0x74ab escribe el texto de HL sin partir palabras
+C 0x74b1 escribe el texto de HL, hasta el 0
+C 0x74b6 guarda si ya se ha escrito algo de la lista
+C 0x74ba el numero que manda el BASIC con USR
+C 0x74d0 escribe el texto de HL, hasta el 0
+C 0x74e0 busca la ficha del sitio A
+C 0x74e4 busca el objeto A en la ficha del sitio
+C 0x74ec guarda la respuesta para el BASIC
+C 0x74fd guarda la otra respuesta para el BASIC
+C 0x7500 mira si el objeto esta en este sitio
+C 0x7506 el numero que manda el BASIC con USR
+C 0x7509 busca el objeto A en lo que llevas
+C 0x750f guarda la respuesta para el BASIC
+C 0x7515 guarda la otra respuesta para el BASIC
+C 0x7519 lo que llevas
+C 0x752a que verbo es
+C 0x752d guarda la respuesta para el BASIC
+C 0x7531 que nombre es la segunda palabra
+C 0x7534 guarda la respuesta para el BASIC
+C 0x7538 que nombre es la ultima palabra
+C 0x753b guarda la respuesta para el BASIC
+C 0x753f el sitio donde estas
+C 0x7542 describe el sitio y lo que hay
+C 0x7546 que objeto
+C 0x7556 busca el objeto A en la ficha del sitio
+C 0x755d que objeto
+C 0x7579 que objeto
+C 0x757f el peso del objeto
+C 0x7583 lo que pesa lo que llevas
+C 0x758a a que sitio
+C 0x759a que objeto
+C 0x759f el peso del objeto
+C 0x75b5 guarda el peso del objeto
+C 0x75ba guarda si ya se ha escrito algo de la lista
+C 0x75c2 lo que llevas
+C 0x75cd escribe el nombre de un objeto de la lista
+C 0x75d8 escribe el texto de HL, hasta el 0
+C 0x75de escribe el texto de HL, hasta el 0
+C 0x75e3 lo escribe dentro de la instruccion de 0x7488
+C 0x75e7 el numero que manda el BASIC con USR
+C 0x75ec lo que llevas
+C 0x75f7 el sitio donde estas
+C 0x75fa busca la ficha del sitio A
+C 0x760d lo que pesa lo que llevas
+C 0x7615 guarda lo que pesa lo que llevas
+C 0x761a guarda que objeto
+C 0x7622 lo que llevas
+C 0x762f que objeto
+C 0x763b escribe el mensaje numero A
+C 0x7641 escribe el mensaje numero A
+C 0x7647 escribe el mensaje numero A
+C 0x764b el numero que manda el BASIC con USR
+C 0x764e lo que llevas
+C 0x765c escribe el mensaje numero A
+C 0x7663 busca cuanto pesa el objeto A
+C 0x7666 el peso del objeto
+C 0x766a lo que pesa lo que llevas
+C 0x766e guarda lo que pesa lo que llevas
+C 0x7671 el sitio donde estas
+C 0x7682 el numero que manda el BASIC con USR
+C 0x7687 el peso del objeto
+C 0x7691 guarda el numero que manda el BASIC con USR
+C 0x7694 escribe el mensaje
+C 0x769a escribe el texto de HL, hasta el 0
+C 0x7167 el cursor
+C 0x7172 un paso atras
+C 0x71a3 un paso atras
+C 0x71a9 el cursor
+C 0x71af un paso atras
+C 0x7490 un espacio y un 0
+C 0x754b Los numeros de los sitios (34, con el 0, que es <<ninguna parte>>), en el orden en que t
+C 0x75db un salto de linea y un 0
+C 0x7697 un salto de linea y un 0
+L 0x7078 letra_siguiente_1
+L 0x71b5 borrar_o_return_1
+L 0x71ef quita_espacios_1
+L 0x7207 mira_el_final_1
+L 0x72cc esta_es_1
+L 0x72e1 prueba_ultima_1
+L 0x72f6 prueba_segunda_1

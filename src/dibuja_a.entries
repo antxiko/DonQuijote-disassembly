@@ -1,0 +1,20 @@
+0xD956  # donde arranca el fichero, y USR9 (lineas 10 y 7002 del BASIC)
+0xD97E  # orden 1 de la tabla de 0xD972
+0xD997  # orden 2 de la tabla
+0xD9E6  # orden 3 de la tabla
+0xDA28  # orden 4 de la tabla
+0xDA3B  # orden 5 de la tabla
+0xDA5C  # orden 6 de la tabla
+0xDA92  # la llama 0xD3EF, que copia los dibujos (muda2)
+0xDF59  # USR0 (linea 10 del BASIC)
+0xDF67  # la llama muda1
+0xDF73  # la llaman muda1 y muda2
+0xDF79  # USR6
+0xDF83  # USR8
+0xDF8D  # USR7
+0xDF97  # USR4
+0xDFA1  # USR3
+0xDFAB  # USR5
+0xDFB5  # USR2
+0xDFBF  # USR1
+0xDFCD  # la llama el BASIC con USR0(&HDFCD)
